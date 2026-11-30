@@ -522,13 +522,13 @@
     "name": "No ISM / JOLTS / ADP / claims / NFP",
     "actual": "\u2014",
     "vs": "none of those scheduled today",
-    "note": "Fri. Early close: cash 13:00 ET; ES Globex 12:15 CT. Thin bounce still under seed PWL. This-week range NQ ~25,027\u201327,137 / ES ~6,982\u20137,343, still under seed PWL (NQ 29,904 / ES 7,707.25). Advance Goods Trade (Oct) 08:30 was on the calendar; actual not in the restamp payload. Dec hike odds last stamped ~98% 25bp."
+    "note": "Fri. Early close: cash 13:00 ET; ES Globex 12:15 CT. Thin bounce still under seed PWL. This-week range NQ ~25,027\u201327,137 / ES ~6,982\u20137,343, still under seed PWL (NQ 29,904 / ES 7,707.25). Dec hike odds last stamped ~98% 25bp."
   },
   {
-    "date": "2026-11-29",
+    "date": "2026-11-27",
     "name": "Advance Goods Trade Balance (Oct)",
     "actual": "-$149.5B",
-    "vs": "exp / prev not in restamp payload",
-    "note": "Sun restamp of Fri Nov 27 08:30 release. Actual from restamp commit 6548528c message only; consensus and prior not recovered."
+    "vs": "exp -$133B (Reuters poll) / prev -$135.1B (Census Sep)",
+    "note": "Census CB26-195 advance_report2610.pdf Table 1. -$149,478M; Sep -$135,081M. Reuters poll exp -$133B. Official 08:30 ET."
   }
 ]
