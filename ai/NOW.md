@@ -1,6 +1,6 @@
 # NOW — ledger-desk current truth
-**As of:** 2026-11-30 08:06 ET · **Maintainer:** Claude (session-partner) · **Repo:** `keatrng-cpu/ledger-desk`
-**Tree:** `main` is `6548528` (already pushed to origin). **Canary CLEAN — fully restored.**
+**As of:** 2026-11-30 09:06 ET · **Maintainer:** Claude (session-partner) · **Repo:** `keatrng-cpu/ledger-desk`
+**Tree:** `main` is `dab89e9` (already pushed to origin). **Canary CLEAN.**
 > Current truth only. History is `ai/DECISIONS.md`. Keep under 150 lines.
 
 ## Canary — resolved
@@ -16,7 +16,8 @@
 - Thu Dec 3: Claims 08:30 + ISM Services (Nov) 10:00. No multi-day swing into Fri.
 - Fri Dec 4: NFP 08:30 — the week's event. Blackout 8:15–9:00. A+ only after 10:00. Flatten into weekend.
 - Dec hike odds last stamped ~98% 25bp (CME FedWatch as of Nov 25–26).
-- **08:06 ET run (premarket):** canary checked clean, gave the file-sourced premarket brief above plus standing CLAUDE.md session constraints (Judas 09:30–09:45 fails closed without sub-15m tape, ±15m news blackout, one book, max 2/killzone, 2%/5% halts, A+ only after 10:00). Pushed a notification since canary status + the daily brief is the deliverable this routine exists to produce.
+- **08:06 ET run (premarket):** canary checked clean, gave the file-sourced premarket brief plus standing CLAUDE.md session constraints. Pushed a notification (first brief of the day).
+- **09:06 ET run (premarket repeat):** agent-sync clean (no new commits, bookmark already at HEAD). Canary re-checked clean (week-ahead.ts 956 lines, month-ahead.ts 675 lines). Re-verified today's (Mon 30) brief against week-ahead.ts and news-calendar.json — unchanged from the 08:06 run: no high-impact release today, neutral/range-build, skip-if no raid/no clear structure. No new finding, so no second notification sent.
 
 ## Live constraints
 - If copy and `src/lib/aplus/config.ts` disagree, code wins. Agents never change those numbers.

@@ -748,3 +748,14 @@ New gap found and flagged (not fixed here, narration only): `month-ahead.ts`'s `
 Why: the integrity canary is the single most valuable check this session-partner role does per CLAUDE.md; confirming it clean closes out the Nov 27 incident thread. The MonthPlan gap is logged so the next restamp (by the trader or Grok) catches it instead of month-ahead.ts silently running stale into December.
 
 Supersedes: nothing (closes the open canary watch from 2026-11-27; opens a new, separate, low-urgency gap).
+
+### 2026-11-30 — NY AM session-partner run: 09:06 ET premarket repeat — canary still clean, no new finding
+- Status: resolved (routine confirmation, nothing to flag)
+- Decided by: Claude (session-partner)
+- Source: scheduled premarket task, HEAD `dab89e9`
+
+Decision: Ran agent-sync first (bookmark already at HEAD, no new commits from Grok or the trader since the 08:06 ET run). Re-ran the integrity canary: `week-ahead.ts` 956 lines, `month-ahead.ts` 675 lines — both intact, unchanged from the 08:06 ET check. Re-verified Monday Nov 30's premarket brief against `week-ahead.ts` (`WEEK_NOV30_DEC4.days[0]`) and `news-calendar.json` — no high-impact release today, confirms with zero entries dated 2026-11-30 in the calendar. Content is identical to the 08:06 ET brief already delivered and pushed. No push notification sent this run: nothing changed (same clean canary, same brief, same open December-MonthPlan gap already flagged) — a second identical alert would be noise, not signal.
+
+Why: the task fires on an hourly cadence through the session; a repeat firing with no new state is a confirmation, not a new finding, and the push-notification tool's own guidance is to stay silent when a run comes up empty.
+
+Supersedes: nothing (routine checkpoint; the December-MonthPlan gap from the 08:06 ET entry remains open and unresolved).
