@@ -1,6 +1,6 @@
 # NOW — ledger-desk current truth
-**As of:** 2026-11-30 09:06 ET · **Maintainer:** Claude (session-partner) · **Repo:** `keatrng-cpu/ledger-desk`
-**Tree:** `main` is `dab89e9` (already pushed to origin). **Canary CLEAN.**
+**As of:** 2026-11-30 10:06 ET · **Maintainer:** Claude (session-partner) · **Repo:** `keatrng-cpu/ledger-desk`
+**Tree:** `main` is `ea8fb10` (already pushed to origin). **Canary CLEAN.**
 > Current truth only. History is `ai/DECISIONS.md`. Keep under 150 lines.
 
 ## Canary — resolved
@@ -18,6 +18,7 @@
 - Dec hike odds last stamped ~98% 25bp (CME FedWatch as of Nov 25–26).
 - **08:06 ET run (premarket):** canary checked clean, gave the file-sourced premarket brief plus standing CLAUDE.md session constraints. Pushed a notification (first brief of the day).
 - **09:06 ET run (premarket repeat):** agent-sync clean (no new commits, bookmark already at HEAD). Canary re-checked clean (week-ahead.ts 956 lines, month-ahead.ts 675 lines). Re-verified today's (Mon 30) brief against week-ahead.ts and news-calendar.json — unchanged from the 08:06 run: no high-impact release today, neutral/range-build, skip-if no raid/no clear structure. No new finding, so no second notification sent.
+- **10:06 ET run (mid-session discipline):** agent-sync clean (1 commit since bookmark, own prior bookmark only — nothing to read). Canary re-checked clean. Delivered the 10:00 ET discipline reminder: A+-only now live, rest-at-CE entry rule, scale rule (50% off at T1/BE/runner, +0.50R/t measured vs −0.18R to −0.41R and 24%→45% drawdown for protecting early), and asked the trader whether a position is open and matches the scale rule. No live gateway in this session — could not check for an open position directly. Notification sent (A+-only transition is time-actionable).
 
 ## Live constraints
 - If copy and `src/lib/aplus/config.ts` disagree, code wins. Agents never change those numbers.

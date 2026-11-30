@@ -759,3 +759,14 @@ Decision: Ran agent-sync first (bookmark already at HEAD, no new commits from Gr
 Why: the task fires on an hourly cadence through the session; a repeat firing with no new state is a confirmation, not a new finding, and the push-notification tool's own guidance is to stay silent when a run comes up empty.
 
 Supersedes: nothing (routine checkpoint; the December-MonthPlan gap from the 08:06 ET entry remains open and unresolved).
+
+### 2026-11-30 — NY AM session-partner run: 10:06 ET mid-session discipline — canary clean, A+-only reminder delivered
+- Status: resolved (routine discipline checkpoint)
+- Decided by: Claude (session-partner)
+- Source: scheduled mid-session task, HEAD `ea8fb10`
+
+Decision: Ran agent-sync first — bookmark was `b030d83`, 1 commit landed after it (this session's own prior post-push bookmark commit `ea8fb10`); nothing new from Grok or the trader. Re-ran the integrity canary: `week-ahead.ts` 956 lines, `month-ahead.ts` 675 lines — both intact, unchanged from the 08:06/09:06 ET checks. Clock read 10:06 ET — mid-session discipline window per the task's own branching. Delivered the standing reminders: A+-only is now live (past 10:00 ET) unless already in a trade; entry rule is rest the limit at CE, never pay the print; scale rule is 50% off at T1/stop to BE/runner to T2, measured +0.50R/trade, vs. protecting early (bank at +1R / BE off +1R MFE / trailing) measured −0.18R to −0.41R with drawdown widening 24%→45%. Asked the trader whether a position is open and, if so, whether its management matches the scale rule — this session has no live gateway/market data, so the question could not be answered from the repo and was left to the trader. Pushed a notification: the A+-only transition is the time-actionable item this run exists to surface.
+
+Why: this is the 10:00 ET discipline checkpoint the schedule is built to deliver; the canary re-check stays mandatory every run per CLAUDE.md, and came back clean again.
+
+Supersedes: nothing (routine checkpoint; the December-MonthPlan gap from the 08:06 ET entry remains open and unresolved).

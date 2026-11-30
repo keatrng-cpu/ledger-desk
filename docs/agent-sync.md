@@ -2,17 +2,18 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `b030d83`. Fetched origin. Local main matches origin.
+HEAD `ea8fb10`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `dab89e9`. 1 commit(s) landed after it.
-Bookmark after this run: `claude` → `b030d83`.
+Bookmark was `b030d83`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `ea8fb10`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `ea8fb10` | 2026-11-30T14:12 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `b030d83` | 2026-11-30T14:12 | Nov 30 09:06 ET premarket repeat: canary clean, no new finding | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `dab89e9` | 2026-11-30T13:09 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `87eb067` | 2026-11-30T13:08 | Nov 30 08:06 ET premarket run: canary clean, December MonthPlan gap flagged | M ai/DECISIONS.md, M ai/NOW.md |
@@ -27,7 +28,6 @@ Bookmark after this run: `claude` → `b030d83`.
 | `e2bb919` | 2026-11-27T10:45 | Restore week-ahead.ts and news-calendar.json after the Nov 27 gut | M scripts/verify-news-ipo.mjs, M src/data/news-calendar.json, M src/lib/trading/week-ahead.ts |
 | `26beabd` | 2026-11-27T15:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `5ed0bf5` | 2026-11-27T15:07 | Nov 27 10:06 ET session-partner run: canary still tripped (1hr+ unresolved), trader re-notified, sync bookmark | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
-| `216a46c` | 2026-11-27T14:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 
 ## New files in those commits
 
