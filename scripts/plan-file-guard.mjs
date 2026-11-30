@@ -57,12 +57,30 @@ export function stubHits(text) {
   return hits;
 }
 
-/** Size floors for the two files that get replaced. A one-line file fails here even when the token changes. */
+/**
+ * Size floors for all four plan files. A one-line file fails here even when the token changes.
+ * month-ahead.ts and news-calendar.json were added after 5d55d66 (Nov 27) emptied news-calendar.json:
+ * --worktree had no floor for it, so only a staged/range shrink check (skipped by API commits) could see it.
+ */
 export function floorProblems(rel, text) {
   if (text == null) return [`${rel} missing`];
   if (rel === "src/lib/trading/week-ahead.ts") {
     const n = String(text).split("\n").length;
     if (n < 500) return [`${rel} has ${n} lines (floor 500)`];
+  }
+  if (rel === "src/lib/trading/month-ahead.ts") {
+    const n = String(text).split("\n").length;
+    if (n < 300) return [`${rel} has ${n} lines (floor 300)`];
+  }
+  if (rel === "src/data/news-calendar.json") {
+    let j;
+    try {
+      j = JSON.parse(text);
+    } catch {
+      return [`${rel} does not parse`];
+    }
+    if (!Array.isArray(j)) return [`${rel} is not an array`];
+    if (j.length < 40) return [`${rel} has ${j.length} entries (floor 40)`];
   }
   if (rel === "src/data/week-prints.json") {
     let j;

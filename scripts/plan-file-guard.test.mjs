@@ -80,3 +80,16 @@ test("pre-commit hook runs the plan-file guard and is executable", () => {
   assert.ok(statSync("scripts/hooks/pre-commit").mode & 0o111);
   assert.match(execFileSync("git", ["ls-files", "-s", "scripts/hooks/pre-commit"], { encoding: "utf8" }), /^100755 /);
 });
+
+test("month-ahead and news-calendar have floors too (the Nov 27 empty news-calendar)", () => {
+  const MONTH = "src/lib/trading/month-ahead.ts";
+  const NEWS = "src/data/news-calendar.json";
+  assert.match(floorProblems(NEWS, "")[0], /does not parse/);
+  assert.match(floorProblems(NEWS, "{}")[0], /not an array/);
+  assert.match(floorProblems(NEWS, JSON.stringify([{ date: "2026-12-04" }]))[0], /floor 40/);
+  assert.equal(floorProblems(NEWS, JSON.stringify(Array.from({ length: 40 }, (_, i) => ({ i })))).length, 0);
+  assert.match(floorProblems(MONTH, "export const MONTH_PLANS = [];\n")[0], /floor 300/);
+  assert.equal(floorProblems(MONTH, "x\n".repeat(300)).length, 0);
+  assert.equal(floorProblems(MONTH, readFileSync(MONTH, "utf8")).length, 0);
+  assert.equal(floorProblems(NEWS, readFileSync(NEWS, "utf8")).length, 0);
+});
