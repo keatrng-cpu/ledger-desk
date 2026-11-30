@@ -516,7 +516,7 @@
     "actual": "\u2014",
     "vs": "no releases",
     "note": "Thu. Cash closed. Futures early halt. This-week range so far NQ ~25,027\u201327,137 / ES ~6,982\u20137,313, still under seed PWL (NQ 29,904 / ES 7,707.25). Wed prints already stamped (PCE hot core, GDP +4.3%, claims 189k). Dec hike odds ~98% 25bp. Next hard: Advance Goods Trade Fri 08:30, early close 13:00. No ISM/JOLTS/ADP/NFP."
-   },
+  },
   {
     "date": "2026-11-27",
     "name": "No ISM / JOLTS / ADP / claims / NFP",
@@ -530,5 +530,12 @@
     "actual": "-$149.5B",
     "vs": "exp -$133B (Reuters poll) / prev -$135.1B (Census Sep)",
     "note": "Census CB26-195 advance_report2610.pdf Table 1. -$149,478M; Sep -$135,081M. Reuters poll exp -$133B. Official 08:30 ET."
+  },
+  {
+    "date": "2026-11-30",
+    "name": "No ISM / JOLTS / ADP / claims / NFP",
+    "actual": "\u2014",
+    "vs": "none scheduled today",
+    "note": "Mon. Chicago PMI 57.4 vs 55 exp / 55.3 prior (medium, not stamp series). Session NQ ~26,768\u201327,238 / ES ~7,309\u20137,384, still well under seed PWL (NQ 29,904 / ES 7,707.25). Range-build inside post-breakdown. Dec hike odds ~98.9% 25bp (CME FedWatch). Next: ISM Mfg + JOLTS Tue 10:00."
   }
 ]
