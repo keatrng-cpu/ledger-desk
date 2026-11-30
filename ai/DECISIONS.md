@@ -735,3 +735,16 @@ Integrity canary re-checked: `src/lib/trading/week-ahead.ts` and `src/data/news-
 Clock: Fri 2026-11-27 10:06 ET — mid-session discipline window. Could not produce the file-sourced brief again (same reason as 09:06 ET run); gave the standing CLAUDE.md reminders instead (A+ only after 10:00 ET, rest the limit at CE, 50% off at T1/stop to BE/runner to T2) and asked whether an open position's management matches that rule — unanswered, automated run, no live user turn.
 Re-notified the trader via push at 10:06 ET: still broken 1hr+ after first alert, with the same restore commands (`git checkout c19891a -- src/lib/trading/week-ahead.ts`; `git checkout 78acde1 -- src/data/news-calendar.json`). Restoring remains the trader's call, not done here.
 Supersedes: nothing (follow-up checkpoint on the open canary lock, not a new canon decision).
+
+### 2026-11-30 — NY AM session-partner premarket run: canary clean, December MonthPlan gap flagged (Claude, scheduled)
+- Status: resolved (canary) / flagged (new gap)
+- Decided by: Claude (session-partner)
+- Source: scheduled premarket task, HEAD `6548528`
+
+Decision: Integrity canary re-checked at 08:06 ET and found clean — `week-ahead.ts` 956 lines, `month-ahead.ts` 675 lines, `news-calendar.json` 511 lines, all intact. The Nov 27 full-deletion incident (`5d55d66`) stayed restored through this run (restore landed via `e2bb919` and merges #98/#99, confirmed earlier in the week). Gave the file-sourced Monday premarket brief: Neutral/range-build, no high-impact releases today, skip-if "no raid/no clear structure," NFP week context (ISM/JOLTS Tue, ADP Wed, claims+ISM Svc Thu, NFP Fri 8:30, A+ only after 10:00 Fri). Pushed a notification to the trader with the brief, since the daily premarket brief is this routine's actual deliverable, not just an anomaly alert.
+
+New gap found and flagged (not fixed here, narration only): `month-ahead.ts`'s `MONTH_PLANS` still has no `MONTH_DEC_2026` — the Sunday Nov 29 restamp only stamped `week-prints.json` (Advance Goods Trade Oct actual). Per the Sunday-restamp protocol a new MonthPlan should swap in on the last Sunday of the prior month; that step didn't happen. Not blocking today (this week's plan already runs through Dec 4), but due before December's phase boundaries are needed.
+
+Why: the integrity canary is the single most valuable check this session-partner role does per CLAUDE.md; confirming it clean closes out the Nov 27 incident thread. The MonthPlan gap is logged so the next restamp (by the trader or Grok) catches it instead of month-ahead.ts silently running stale into December.
+
+Supersedes: nothing (closes the open canary watch from 2026-11-27; opens a new, separate, low-urgency gap).
