@@ -790,3 +790,10 @@ Decision: Ran agent-sync first — bookmark was `b030d83`, 1 commit landed after
 Why: this is the 10:00 ET discipline checkpoint the schedule is built to deliver; the canary re-check stays mandatory every run per CLAUDE.md, and came back clean again.
 
 Supersedes: nothing (routine checkpoint; the December-MonthPlan gap from the 08:06 ET entry remains open and unresolved).
+
+## 2026-12-01 — NY AM session-partner run: 09:06 ET premarket — canary clean, verified Tue brief against files directly
+Decision: Ran the integrity canary first per the task's STEP 1: `week-ahead.ts` 956 lines, `month-ahead.ts` 675 lines, `git log --oneline -8` showed normal restamp/agent-sync commits only — clean, no truncation. Clock read 09:06 ET — premarket window. Rather than relaying the memory-hook summary verbatim, pulled today's (Dec 1) entry straight from `week-ahead.ts:777-789` and cross-checked the two 10:00 ET high-impact releases (ISM Manufacturing PMI, JOLTS Job Openings) against `news-calendar.json:477-487` — both matched. Delivered: daily bias (event/selective), the two releases with times, the skip-if (no prior-week-extreme raid, no clear MSS after), the PATH note (prior week held under seed PWL, live CWH/CWL from bars), and restated the standing CLAUDE.md session constraints (Judas fail-closed window, ±15m news blackout, one book/day, max 2/killzone, 2%/5% halts, A+-only after 10:00 ET). Re-confirmed `month-ahead.ts` MONTH_PLANS (line 536) still has no `MONTH_DEC_2026` — same gap as the 08:06 ET run, not newly discovered. No live gateway in this session — narration only, no invented prices or fills. No push notification sent: nothing changed from the prior run that the trader needs to act on right now.
+
+Why: this is the 09:00 ET premarket checkpoint the schedule exists to deliver, and the canary re-check is mandatory on every run per CLAUDE.md.
+
+Supersedes: nothing (routine checkpoint; the December-MonthPlan gap remains open and unresolved, carried from the 08:06 ET entry).
