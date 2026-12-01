@@ -2,17 +2,19 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `690d1ae`. Fetched origin. Local main matches origin.
+HEAD `53eaad7`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `4074768`. 1 commit(s) landed after it.
-Bookmark after this run: `claude` → `690d1ae`.
+Bookmark was `690d1ae`. 2 commit(s) landed after it.
+Bookmark after this run: `claude` → `53eaad7`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `53eaad7` | 2026-12-01T14:07 | Dec 1 09:06 ET premarket: canary clean, verified Tue brief against files | M ai/DECISIONS.md, M ai/NOW.md |
+| `134e786` | 2026-12-01T13:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `690d1ae` | 2026-12-01T13:07 | Dec 1 08:06 ET premarket: canary clean, ISM/JOLTS brief given, December MonthPlan gap now overdue | M ai/DECISIONS.md, M ai/NOW.md |
 | `4074768` | 2026-11-30T21:52 | Resolve: keep restamp for Nov 30 no high-impact prints | — |
 | `8bfb421` | 2026-11-30T21:51 | Restamp Nov 30 2026: no ISM/JOLTS/ADP/claims/NFP; session under PWL, Sunday plan holds | M src/data/week-prints.json |
@@ -26,8 +28,6 @@ Bookmark after this run: `claude` → `690d1ae`.
 | `b030d83` | 2026-11-30T14:12 | Nov 30 09:06 ET premarket repeat: canary clean, no new finding | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `dab89e9` | 2026-11-30T13:09 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `87eb067` | 2026-11-30T13:08 | Nov 30 08:06 ET premarket run: canary clean, December MonthPlan gap flagged | M ai/DECISIONS.md, M ai/NOW.md |
-| `6548528` | 2026-11-29T16:21 | Sunday restamp: stamp Advance Goods Trade Oct actual -$149.5B (correct content) | M src/data/week-prints.json |
-| `3618d5a` | 2026-11-29T16:20 | Sunday restamp: stamp Advance Goods Trade Oct actual -$149.5B | M src/data/week-prints.json |
 
 ## New files in those commits
 
