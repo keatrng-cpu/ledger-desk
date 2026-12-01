@@ -14,6 +14,12 @@ Entry format:
 
 Scope: desk/process/canon decisions. Trading rule numbers live in `src/lib/aplus/config.ts` (code wins) and dated trader's calls in `CLAUDE.md` hard rules; they are pointed to, not copied, here.
 
+### 2026-12-01 — NY AM session-partner run: 10:06 ET mid-session discipline
+- Status: ADOPTED (routine log, not a rule change) · Decided by: scheduled session-partner task · Source: CLAUDE.md live-session-loop
+- Decision: Ran the 10:00 ET mid-session discipline check. Canary clean (week-ahead.ts 956 lines, month-ahead.ts 675 lines). Reminded the trader that A+-only is now live past 10:00 ET, restated the CE-limit entry rule and the measured scale rule (50% off at T1 → BE → runner, +0.50R/t vs −0.42/−0.07/−0.30R for rejected alternatives), and asked whether any open position's management matches that rule.
+- Why: Narration/discipline only per CLAUDE.md — no live gateway in this session, so could not verify an open position directly; left to the trader to confirm.
+- Supersedes: none.
+
 ---
 
 ### 2026-10-29 — NY AM session-partner mid-session run: 6th+ week-ahead.ts truncation still unrestored 76+ min after premarket flag (Claude, scheduled)
