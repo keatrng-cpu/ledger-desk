@@ -770,3 +770,23 @@ Decision: Ran agent-sync first — bookmark was `b030d83`, 1 commit landed after
 Why: this is the 10:00 ET discipline checkpoint the schedule is built to deliver; the canary re-check stays mandatory every run per CLAUDE.md, and came back clean again.
 
 Supersedes: nothing (routine checkpoint; the December-MonthPlan gap from the 08:06 ET entry remains open and unresolved).
+
+### 2026-12-01 — NY AM session-partner run: 08:06 ET premarket (Dec 1, NFP week day 2) — canary clean, ISM/JOLTS brief given, December MonthPlan gap now overdue
+- Status: resolved (routine premarket checkpoint; one gap re-flagged as escalated)
+- Decided by: Claude (session-partner)
+- Source: scheduled premarket task, HEAD `4074768`
+
+Decision: Ran agent-sync first — bookmark was `5337616`, 7 commits landed after it, all `week-prints.json` restamps/merges for Nov 30 (no high-impact prints) plus routine agent-sync bookmark commits; nothing new to read in code. Re-ran the integrity canary: `week-ahead.ts` 956 lines, `month-ahead.ts` 675 lines, `news-calendar.json` intact — all clean, no truncation. Gave today's (Tue Dec 1) file-sourced premarket brief from `WEEK_NOV30_DEC4.days[1]` and `news-calendar.json`: Event/selective bias, ISM Manufacturing PMI (Nov) + JOLTS Job Openings (Oct) both 10:00 ET high-impact, stand 9:45–10:15 ET, skip-if no raid of prior-week extremes / no clear MSS after. Restated standing CLAUDE.md session constraints (Judas 09:30–09:45 fails closed without live tape, ±15m news blackout, one book, max 2/killzone, daily/weekly halt 2%/5%, A+ only after 10:00 ET). Re-flagged the December MonthPlan gap from the Nov 30 08:06 ET entry: `month-ahead.ts`'s `MONTH_PLANS` still has no `MONTH_DEC_2026`, and the gap is now live/overdue rather than upcoming, since today is Dec 1 and the month has rolled without the Sunday-restamp protocol swapping in a new plan. No live gateway in this session — narration only, no position check possible. Pushed a notification with today's event-day brief plus the escalated MonthPlan gap.
+
+Why: this is the first premarket brief of a new trading day with genuine new content (different news-calendar entries, different skip-if than Monday's range-build day) — not a repeat of yesterday's state — so it clears the push-notification bar on its own; the MonthPlan gap crossing from "due before Dec" to "Dec 1 and still missing" is itself a state change worth surfacing, not just a restated old finding.
+
+Supersedes: nothing (continues the open December-MonthPlan watch opened 2026-11-30 08:06 ET; still unresolved, now escalated).
+- Status: resolved (routine discipline checkpoint)
+- Decided by: Claude (session-partner)
+- Source: scheduled mid-session task, HEAD `ea8fb10`
+
+Decision: Ran agent-sync first — bookmark was `b030d83`, 1 commit landed after it (this session's own prior post-push bookmark commit `ea8fb10`); nothing new from Grok or the trader. Re-ran the integrity canary: `week-ahead.ts` 956 lines, `month-ahead.ts` 675 lines — both intact, unchanged from the 08:06/09:06 ET checks. Clock read 10:06 ET — mid-session discipline window per the task's own branching. Delivered the standing reminders: A+-only is now live (past 10:00 ET) unless already in a trade; entry rule is rest the limit at CE, never pay the print; scale rule is 50% off at T1/stop to BE/runner to T2, measured +0.50R/trade, vs. protecting early (bank at +1R / BE off +1R MFE / trailing) measured −0.18R to −0.41R with drawdown widening 24%→45%. Asked the trader whether a position is open and, if so, whether its management matches the scale rule — this session has no live gateway/market data, so the question could not be answered from the repo and was left to the trader. Pushed a notification: the A+-only transition is the time-actionable item this run exists to surface.
+
+Why: this is the 10:00 ET discipline checkpoint the schedule is built to deliver; the canary re-check stays mandatory every run per CLAUDE.md, and came back clean again.
+
+Supersedes: nothing (routine checkpoint; the December-MonthPlan gap from the 08:06 ET entry remains open and unresolved).
