@@ -2,17 +2,19 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `53eaad7`. Fetched origin. Local main matches origin.
+HEAD `650224a`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `690d1ae`. 2 commit(s) landed after it.
-Bookmark after this run: `claude` → `53eaad7`.
+Bookmark was `53eaad7`. 2 commit(s) landed after it.
+Bookmark after this run: `claude` → `650224a`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `650224a` | 2026-12-01T15:07 | Dec 1 10:06 ET mid-session discipline: canary clean, A+-only/scale-rule reminder | M ai/DECISIONS.md, M ai/NOW.md |
+| `a860e13` | 2026-12-01T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `53eaad7` | 2026-12-01T14:07 | Dec 1 09:06 ET premarket: canary clean, verified Tue brief against files | M ai/DECISIONS.md, M ai/NOW.md |
 | `134e786` | 2026-12-01T13:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `690d1ae` | 2026-12-01T13:07 | Dec 1 08:06 ET premarket: canary clean, ISM/JOLTS brief given, December MonthPlan gap now overdue | M ai/DECISIONS.md, M ai/NOW.md |
@@ -26,8 +28,6 @@ Bookmark after this run: `claude` → `53eaad7`.
 | `5337616` | 2026-11-30T15:08 | Nov 30 10:06 ET mid-session discipline: canary clean, A+-only reminder | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `ea8fb10` | 2026-11-30T14:12 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `b030d83` | 2026-11-30T14:12 | Nov 30 09:06 ET premarket repeat: canary clean, no new finding | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
-| `dab89e9` | 2026-11-30T13:09 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `87eb067` | 2026-11-30T13:08 | Nov 30 08:06 ET premarket run: canary clean, December MonthPlan gap flagged | M ai/DECISIONS.md, M ai/NOW.md |
 
 ## New files in those commits
 
