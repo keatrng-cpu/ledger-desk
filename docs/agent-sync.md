@@ -2,17 +2,25 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `5337616`. Fetched origin. Local main matches origin.
+HEAD `690d1ae`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `ea8fb10`. 1 commit(s) landed after it.
-Bookmark after this run: `claude` → `5337616`.
+Bookmark was `4074768`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `690d1ae`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `690d1ae` | 2026-12-01T13:07 | Dec 1 08:06 ET premarket: canary clean, ISM/JOLTS brief given, December MonthPlan gap now overdue | M ai/DECISIONS.md, M ai/NOW.md |
+| `4074768` | 2026-11-30T21:52 | Resolve: keep restamp for Nov 30 no high-impact prints | — |
+| `8bfb421` | 2026-11-30T21:51 | Restamp Nov 30 2026: no ISM/JOLTS/ADP/claims/NFP; session under PWL, Sunday plan holds | M src/data/week-prints.json |
+| `c843191` | 2026-11-30T15:51 | Restamp Nov 30 2026: no ISM/JOLTS/ADP/claims/NFP; session under PWL, Sunday plan holds | M src/data/week-prints.json |
+| `d16aa84` | 2026-11-30T10:17 | Merge pull request #100 from keatrng-cpu/fix/week-prints-restore-1130 | — |
+| `b3c776e` | 2026-11-30T10:07 | Restamp Fri Nov 27 Advance Goods Trade to the Census actual | M src/data/week-prints.json |
+| `4f26dcb` | 2026-11-30T09:51 | Restore week-prints.json after the Nov 29 Sunday restamp gut | M src/data/week-prints.json |
+| `3aff33a` | 2026-11-30T15:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `5337616` | 2026-11-30T15:08 | Nov 30 10:06 ET mid-session discipline: canary clean, A+-only reminder | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `ea8fb10` | 2026-11-30T14:12 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `b030d83` | 2026-11-30T14:12 | Nov 30 09:06 ET premarket repeat: canary clean, no new finding | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
@@ -20,14 +28,6 @@ Bookmark after this run: `claude` → `5337616`.
 | `87eb067` | 2026-11-30T13:08 | Nov 30 08:06 ET premarket run: canary clean, December MonthPlan gap flagged | M ai/DECISIONS.md, M ai/NOW.md |
 | `6548528` | 2026-11-29T16:21 | Sunday restamp: stamp Advance Goods Trade Oct actual -$149.5B (correct content) | M src/data/week-prints.json |
 | `3618d5a` | 2026-11-29T16:20 | Sunday restamp: stamp Advance Goods Trade Oct actual -$149.5B | M src/data/week-prints.json |
-| `765e60d` | 2026-11-27T16:44 | Merge pull request #99 from keatrng-cpu/fix/week-prints-restore-1127b | — |
-| `a40f20f` | 2026-11-27T16:32 | Restore week-prints.json after the Nov 27 restamp gut | M src/data/week-prints.json |
-| `5fa58e0` | 2026-11-27T15:51 | restamp 2026-11-27: no ISM/JOLTS/ADP/claims/NFP; thin bounce still under seed PWL | M src/data/week-prints.json |
-| `b8946e1` | 2026-11-27T15:51 | restamp 2026-11-27: no ISM/JOLTS/ADP/claims/NFP; thin bounce still under seed PWL | M src/data/week-prints.json |
-| `e319073` | 2026-11-27T11:13 | Merge pull request #98 from keatrng-cpu/fix/plan-files-restore-1127 | — |
-| `6aae57f` | 2026-11-27T11:04 | Restamp Nov 23–27 ES high to 7,343 and add Thu ISM Services | M src/data/news-calendar.json, M src/lib/trading/week-ahead.ts |
-| `e2bb919` | 2026-11-27T10:45 | Restore week-ahead.ts and news-calendar.json after the Nov 27 gut | M scripts/verify-news-ipo.mjs, M src/data/news-calendar.json, M src/lib/trading/week-ahead.ts |
-| `26beabd` | 2026-11-27T15:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 
 ## New files in those commits
 
