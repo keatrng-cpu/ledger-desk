@@ -1,24 +1,23 @@
 # NOW — ledger-desk current truth
-**As of:** 2026-12-01 10:06 ET · **Maintainer:** Claude (session-partner) · **Repo:** `keatrng-cpu/ledger-desk`
-**Tree:** `main` is `a860e13` (already pushed to origin). **Canary CLEAN.**
+**As of:** 2026-12-02 08:06 ET · **Maintainer:** Claude (session-partner) · **Repo:** `keatrng-cpu/ledger-desk`
+**Tree:** `main` is `d305fcb` (already pushed to origin). **Canary CLEAN.**
 > Current truth only. History is `ai/DECISIONS.md`. Keep under 150 lines.
 
 ## Canary — resolved
-`week-ahead.ts` (956 lines), `month-ahead.ts` (675 lines), `news-calendar.json` intact at HEAD. No truncation on this run.
+`week-ahead.ts` (956 lines), `month-ahead.ts` (675 lines) intact at HEAD. No truncation on this run. Git log last 8 commits (through `d305fcb`) all normal: Dec 1 restamp (ISM 55.4 / JOLTS 7.74M) went out truncated and was caught and restored same day (`1581241`→`a458210`, merged `d305fcb`) — resolved on main before this run, not a live problem now.
 
-## Open gap — December MonthPlan missing (now live, not just upcoming)
-`month-ahead.ts`'s `MONTH_PLANS` is still `[MONTH_NOV_2026, MONTH_OCT_2026, MONTH_SEP_2026]` — no `MONTH_DEC_2026`. Overdue per the Sunday-restamp protocol since the month rolled Dec 1. Re-flagged again this run, unchanged since the 08:06 ET check.
+## Open gap — December MonthPlan missing (now 2 days overdue)
+`month-ahead.ts`'s `MONTH_PLANS` is still `[MONTH_NOV_2026, MONTH_OCT_2026, MONTH_SEP_2026]` (line 536) — no `MONTH_DEC_2026`. Overdue per the Sunday-restamp protocol since the month rolled Dec 1. Re-flagged again this run, unchanged since Dec 1.
 
 ## Current week — Nov 30 – Dec 4, NFP week
 - Mon 30: Neutral / range-build, no high-impact. Ran clean.
-- **Tue Dec 1 (today):** Event/selective. ISM Manufacturing PMI (Nov) + JOLTS Job Openings (Oct), both 10:00 ET high-impact. Stand 9:45–10:15 ET. Skip-if: no raid of prior-week extremes, no clear MSS after. Mechanical only on prior-week H/L raid + MSS after prints.
-- Wed Dec 2: ADP (Nov) 08:15 ET. Blackout 8:00–8:45.
-- Thu Dec 3: Claims 08:30 + ISM Services (Nov) 10:00. No multi-day swing into Fri.
+- Tue Dec 1: ISM Mfg (Nov) + JOLTS (Oct), both 10:00 ET. Ran per plan.
+- **Wed Dec 2 (today):** Event/selective. ADP Employment (Nov) 08:15 ET high-impact — blackout 8:00–8:45 ET, already in effect at this run's 08:06 ET timestamp. Trade: ADP blackout 8:00–8:45, A+ only after second impulse. Skip-if: no entry 8:00–8:45, no clear MSS after the print, no multi-day swing into Fri NFP.
+- Thu Dec 3: Claims 08:30 (medium) + ISM Services (Nov) 10:00 (high). No multi-day swing into Fri.
 - Fri Dec 4: NFP 08:30 — the week's event. Blackout 8:15–9:00. A+ only after 10:00. Flatten into weekend.
 - Dec hike odds last stamped ~98% 25bp (CME FedWatch as of Nov 25–26) — not refreshed since.
 - Prior week (Nov 23–27) stayed under Oct 26–30 seed PWL (NQ ~25,027–27,137 / ES ~6,982–7,343).
-- **09:06 ET run (premarket, Dec 1):** canary re-checked clean (956/675 lines, 8 recent commits all normal restamp/sync activity). Verified today's brief directly against week-ahead.ts:777-789 and news-calendar.json:477-487 (ISM + JOLTS both 10:00 ET) rather than from memory alone. Confirmed MONTH_PLANS still has no MONTH_DEC_2026 (month-ahead.ts:536). Gave file-sourced premarket brief + standing CLAUDE.md session constraints. No live gateway — narration only. No new finding vs the 08:06 ET run; no notification sent (nothing changed).
-- **10:06 ET run (mid-session, Dec 1):** canary re-checked clean (956/675 lines; git log last 8 commits = agent-sync bookmarks + the 08:06/09:06 ET entries, nothing abnormal). Gave the A+-only-after-10:00 reminder, restated entry rule (rest limit at CE, never pay print) and scale rule (+0.50R/t measured vs −0.42/−0.07/−0.30R for the rejected alternatives), and asked whether an open position's management matches 50%-off-at-T1/stop-to-BE/runner-to-T2. No live gateway — could not check an actual open position myself, so left that question to the trader. No new finding vs 09:06 ET; no notification sent (nothing changed).
+- **08:06 ET run (pre-premarket, Dec 2):** canary clean (956/675 lines). Verified Wed brief directly against week-ahead.ts:795-801 and news-calendar.json:488-493 (ADP 08:15 ET high). Confirmed December MonthPlan gap still open (month-ahead.ts:536, unchanged since Dec 1). No live gateway — narration only. No new finding vs Dec 1 runs; no notification sent (nothing changed, and ADP blackout timing is expected/already-known, not a surprise).
 
 ## Live constraints
 - If copy and `src/lib/aplus/config.ts` disagree, code wins. Agents never change those numbers.
@@ -29,6 +28,7 @@
 No open Dual Desk issue tracked right now. Next restamp due: December MonthPlan (now overdue, month has rolled) — whenever the trader or Grok gets to it.
 
 ## Last decisions
+## 2026-12-02 — NY AM session-partner run: 08:06 ET pre-premarket — canary clean, ADP blackout brief given, Dec MonthPlan gap re-flagged (2 days overdue)
 ## 2026-12-01 — NY AM session-partner run: 10:06 ET mid-session — canary clean, A+-only/scale-rule reminder given
 ## 2026-12-01 — NY AM session-partner run: 09:06 ET premarket — canary clean, verified Tue brief against files directly
 ## 2026-11-27 — NY AM session-partner run: 08:06 ET premarket — canary clean, Friday early-close brief given

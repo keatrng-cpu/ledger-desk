@@ -803,3 +803,14 @@ Decision: Ran the integrity canary first per the task's STEP 1: `week-ahead.ts` 
 Why: this is the 09:00 ET premarket checkpoint the schedule exists to deliver, and the canary re-check is mandatory on every run per CLAUDE.md.
 
 Supersedes: nothing (routine checkpoint; the December-MonthPlan gap remains open and unresolved, carried from the 08:06 ET entry).
+
+### 2026-12-02 — NY AM session-partner run: 08:06 ET pre-premarket (Dec 2, NFP week day 3) — canary clean, ADP blackout brief given, December MonthPlan gap re-flagged (2 days overdue)
+- Status: resolved (routine checkpoint; one gap re-flagged, unresolved)
+- Decided by: Claude (session-partner)
+- Source: scheduled pre-premarket task, HEAD `d305fcb`
+
+Decision: Ran agent-sync first — bookmark was already at `a860e13` with 8 commits ahead, all normal: the Dec 1 restamp (ISM Mfg 55.4 / JOLTS 7.74M) went out with a gutted `week-prints.json` (`dcbab35`→`1581241`) and was caught and restored same day (`a458210`, merged `d305fcb`) — resolved on main before this run, not a live problem. Bookmark re-synced to `d305fcb`, nothing left unread. Re-ran the integrity canary: `week-ahead.ts` 956 lines, `month-ahead.ts` 675 lines — both intact, clean, no truncation. Clock read 08:06 ET on Wed Dec 2 — before the 09:20 ET premarket slot but the ADP Employment (Nov) 08:15 ET blackout (8:00–8:45) is already in effect at this timestamp. Verified today's brief directly against `week-ahead.ts:795-801` (Wed Dec 2 day entry: event/selective, ADP blackout 8:00–8:45, A+ only after second impulse, skip-if no entry during blackout / no clear MSS after / no multi-day swing into Fri NFP) and `news-calendar.json:488-493` (ADP Employment (Nov), 08:15 ET, high). Re-confirmed `month-ahead.ts` MONTH_PLANS (line 536) still has no `MONTH_DEC_2026` — same gap as every Dec 1 run, now one day further overdue. No live gateway in this session — narration only, no invented prices or fills, no position check possible. No push notification sent: the ADP blackout timing was already documented and expected (not a surprise), and the MonthPlan gap is a repeat of an already-surfaced finding, not a new one.
+
+Why: this run falls before the task's own ~09:00 ET premarket branch point, but matches the cadence of the prior 08:06 ET runs (treated as the first canary/brief checkpoint of the day); the canary re-check stays mandatory every run per CLAUDE.md, and came back clean again.
+
+Supersedes: nothing (continues the open December-MonthPlan watch opened 2026-11-30 08:06 ET; still unresolved, now 2 days overdue).
