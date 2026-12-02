@@ -2,17 +2,22 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `650224a`. Fetched origin. Local main matches origin.
+HEAD `d305fcb`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `53eaad7`. 2 commit(s) landed after it.
-Bookmark after this run: `claude` → `650224a`.
+Bookmark was `650224a`. 5 commit(s) landed after it.
+Bookmark after this run: `claude` → `d305fcb`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `d305fcb` | 2026-12-01T16:49 | Merge pull request #101 from keatrng-cpu/fix/week-prints-restore-1201 | — |
+| `a458210` | 2026-12-01T16:37 | Restore week-prints.json after the Dec 1 restamp gut | M src/data/week-prints.json |
+| `1581241` | 2026-12-01T15:51 | Fix restamp: full week-prints.json with Dec 1 ISM 55.4 and JOLTS 7.74M | M src/data/week-prints.json |
+| `dcbab35` | 2026-12-01T15:51 | Restamp 2026-12-01: stamp ISM Mfg 55.4 and JOLTS 7.74M actuals | M src/data/week-prints.json |
+| `d565c1c` | 2026-12-01T15:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `650224a` | 2026-12-01T15:07 | Dec 1 10:06 ET mid-session discipline: canary clean, A+-only/scale-rule reminder | M ai/DECISIONS.md, M ai/NOW.md |
 | `a860e13` | 2026-12-01T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `53eaad7` | 2026-12-01T14:07 | Dec 1 09:06 ET premarket: canary clean, verified Tue brief against files | M ai/DECISIONS.md, M ai/NOW.md |
@@ -23,11 +28,6 @@ Bookmark after this run: `claude` → `650224a`.
 | `c843191` | 2026-11-30T15:51 | Restamp Nov 30 2026: no ISM/JOLTS/ADP/claims/NFP; session under PWL, Sunday plan holds | M src/data/week-prints.json |
 | `d16aa84` | 2026-11-30T10:17 | Merge pull request #100 from keatrng-cpu/fix/week-prints-restore-1130 | — |
 | `b3c776e` | 2026-11-30T10:07 | Restamp Fri Nov 27 Advance Goods Trade to the Census actual | M src/data/week-prints.json |
-| `4f26dcb` | 2026-11-30T09:51 | Restore week-prints.json after the Nov 29 Sunday restamp gut | M src/data/week-prints.json |
-| `3aff33a` | 2026-11-30T15:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `5337616` | 2026-11-30T15:08 | Nov 30 10:06 ET mid-session discipline: canary clean, A+-only reminder | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
-| `ea8fb10` | 2026-11-30T14:12 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `b030d83` | 2026-11-30T14:12 | Nov 30 09:06 ET premarket repeat: canary clean, no new finding | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 
 ## New files in those commits
 
