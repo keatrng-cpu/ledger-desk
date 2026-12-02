@@ -715,10 +715,10 @@ export const WEEK_NOV30_DEC4: WeekPlan = {
   headline:
     "NFP week. ISM Mfg Tue 10:00, JOLTS Tue 10:00, ADP Wed 8:15, claims Thu 8:30, ISM Services Thu 10:00, NFP Fri 8:30. No multi-day swing into Friday.",
   htfBias:
-    "Prior week (Nov 23–27) tape stayed under Oct 26–30 seed PWL (NQ ~25,027–27,137 / ES ~6,982–7,343). Opens inside the post-breakdown range. Dec hike odds last stamped ~98% 25bp (CME FedWatch as of Nov 25-26). Do not invent CWH/CWL.",
+    "Prior week (Nov 23–27) tape stayed under Oct 26–30 seed PWL (NQ ~25,027–27,137 / ES ~6,982–7,343). This week so far NQ ~26,768–27,613, still well under seed PWL 29,904. Opens inside the post-breakdown range. Dec hike odds last ~96% 25bp (CME FedWatch ~Nov 30; some later reads lower but still pricing hike). Do not invent CWH/CWL.",
   po3: "Mon range-build. Tue ISM/JOLTS. Wed ADP. Thu claims + ISM Services. Fri NFP is the week’s event.",
   macro:
-    "Mon no high-impact. Tue ISM Manufacturing PMI (Nov) 10:00 high + JOLTS Job Openings (Oct) 10:00 high. Wed ADP Employment (Nov) 08:15 high. Thu Initial Jobless Claims 08:30 medium + ISM Services PMI (Nov) 10:00 high. Fri NFP / Employment Situation (Nov) 08:30 high. No prints yet. Dec hike odds last stamped ~98% 25bp (CME FedWatch as of Nov 25-26). Live CWH/CWL from bars. Prior week NQ ~25,027–27,137 / ES ~6,982–7,343, still under seed PWL.",
+    "Mon no high-impact. Tue ISM Manufacturing PMI (Nov) 10:00 high printed 55.4 + JOLTS Job Openings (Oct) 10:00 high printed 7.739M. Wed ADP Employment (Nov) 08:15 high. Thu Initial Jobless Claims 08:30 medium + ISM Services PMI (Nov) 10:00 high. Fri NFP / Employment Situation (Nov) 08:30 high. Dec hike odds ~96% 25bp (CME FedWatch as of ~Nov 30). Live CWH/CWL from bars. This-week NQ so far ~26,768–27,613 / prior week ES ~6,982–7,343, still under seed PWL.",
   asymmetry:
     "A+ into the prints. Flatten before NFP unless already BE. blake_mech longs stay paper.",
   nq: {
@@ -730,7 +730,7 @@ export const WEEK_NOV30_DEC4: WeekPlan = {
     eq: 30500,
     drawUp: "Prior seed 31,095 then next BSL — only if tape is already there",
     drawDown: "Prior-week lows under ~25,027 then next SSL",
-    note: "PWH/PWL = Oct 26–30 seed (already broken). Prior week (Nov 23–27) NQ ~25,027–27,137, still under. Live CWH/CWL from bars. Do not hardcode a take into the seed.",
+    note: "PWH/PWL = Oct 26–30 seed (already broken). Prior week (Nov 23–27) NQ ~25,027–27,137. This week so far ~26,768–27,613, still well under seed PWL 29,904. Live CWH/CWL from bars. Do not hardcode a take into the seed.",
   },
   es: {
     settle: 7000,
@@ -779,13 +779,14 @@ export const WEEK_NOV30_DEC4: WeekPlan = {
       dailyBias: "Event / selective",
       kind: "event",
       news: [
-        { timeEt: "10:00", name: "ISM Manufacturing PMI (Nov)", impact: "high", note: "" },
-        { timeEt: "10:00", name: "JOLTS Job Openings (Oct)", impact: "high", note: "" },
+        { timeEt: "10:00", name: "ISM Manufacturing PMI (Nov)", impact: "high", note: "Printed 55.4", actual: "55.4", vs: "exp 55.0 (Reuters) / prev 55.5" },
+        { timeEt: "10:00", name: "JOLTS Job Openings (Oct)", impact: "high", note: "Printed 7.739M", actual: "7.739M", vs: "exp ~7.45M / prev 7.525M rev" },
       ],
-      likelyTape: "ISM + JOLTS at 10:00. Post-breakdown selective. Stand 9:45–10:15. Do not invent the print.",
+      likelyTape: "ISM 55.4 (near 4yr high, beat). JOLTS 7.739M beat. Session NQ ~27.0k-27.6k, still well under seed PWL. Post-breakdown selective held.",
       trade: "Stand 9:45–10:15. Mechanical only on prior-week H/L raid + MSS after.",
       skipIf: "No raid of prior-week extremes. No clear MSS after the prints.",
-      pathNote: "Prior week stayed under seed PWL. Live CWH/CWL from bars. No HTF trend invented.",
+      pathNote: "Prior week stayed under seed PWL. This-week so far higher (NQ ~26.8k-27.6k) but still under. Live CWH/CWL from bars. No HTF trend invented.",
+      printed: true,
     },
     {
       date: "2026-12-02",
