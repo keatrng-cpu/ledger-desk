@@ -2,17 +2,19 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `d305fcb`. Fetched origin. Local main matches origin.
+HEAD `6900c61`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `650224a`. 5 commit(s) landed after it.
-Bookmark after this run: `claude` → `d305fcb`.
+Bookmark was `d305fcb`. 2 commit(s) landed after it.
+Bookmark after this run: `claude` → `6900c61`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `6900c61` | 2026-12-02T13:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
+| `bf35d01` | 2026-12-02T13:08 | Dec 2 08:06 ET pre-premarket: canary clean, ADP blackout brief given, Dec MonthPlan gap re-flagged | M ai/DECISIONS.md, M ai/NOW.md |
 | `d305fcb` | 2026-12-01T16:49 | Merge pull request #101 from keatrng-cpu/fix/week-prints-restore-1201 | — |
 | `a458210` | 2026-12-01T16:37 | Restore week-prints.json after the Dec 1 restamp gut | M src/data/week-prints.json |
 | `1581241` | 2026-12-01T15:51 | Fix restamp: full week-prints.json with Dec 1 ISM 55.4 and JOLTS 7.74M | M src/data/week-prints.json |
@@ -26,8 +28,6 @@ Bookmark after this run: `claude` → `d305fcb`.
 | `4074768` | 2026-11-30T21:52 | Resolve: keep restamp for Nov 30 no high-impact prints | — |
 | `8bfb421` | 2026-11-30T21:51 | Restamp Nov 30 2026: no ISM/JOLTS/ADP/claims/NFP; session under PWL, Sunday plan holds | M src/data/week-prints.json |
 | `c843191` | 2026-11-30T15:51 | Restamp Nov 30 2026: no ISM/JOLTS/ADP/claims/NFP; session under PWL, Sunday plan holds | M src/data/week-prints.json |
-| `d16aa84` | 2026-11-30T10:17 | Merge pull request #100 from keatrng-cpu/fix/week-prints-restore-1130 | — |
-| `b3c776e` | 2026-11-30T10:07 | Restamp Fri Nov 27 Advance Goods Trade to the Census actual | M src/data/week-prints.json |
 
 ## New files in those commits
 
