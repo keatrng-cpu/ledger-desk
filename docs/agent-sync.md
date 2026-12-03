@@ -2,17 +2,21 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `6900c61`. Fetched origin. Local main matches origin.
+HEAD `d95e7b1`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `d305fcb`. 2 commit(s) landed after it.
-Bookmark after this run: `claude` → `6900c61`.
+Bookmark was `6900c61`. 4 commit(s) landed after it.
+Bookmark after this run: `claude` → `d95e7b1`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `d95e7b1` | 2026-12-02T21:52 | fix restamp 2026-12-02: correct ADP +76k stamp and week-ahead update; restore from bad placeholder push | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
+| `20449a8` | 2026-12-02T15:51 | restamp 2026-12-02: ADP +76k mild miss (exp +80k / Oct rev +67k); Sunday under-PWL plan holds; hike odds ~91% 25bp | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
+| `60421ac` | 2026-12-02T13:18 | week-ahead: stamp Tue ISM/JOLTS actuals, note this-week NQ range under PWL | M src/lib/trading/week-ahead.ts |
+| `ad4b464` | 2026-12-02T13:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `6900c61` | 2026-12-02T13:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `bf35d01` | 2026-12-02T13:08 | Dec 2 08:06 ET pre-premarket: canary clean, ADP blackout brief given, Dec MonthPlan gap re-flagged | M ai/DECISIONS.md, M ai/NOW.md |
 | `d305fcb` | 2026-12-01T16:49 | Merge pull request #101 from keatrng-cpu/fix/week-prints-restore-1201 | — |
@@ -24,10 +28,6 @@ Bookmark after this run: `claude` → `6900c61`.
 | `a860e13` | 2026-12-01T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `53eaad7` | 2026-12-01T14:07 | Dec 1 09:06 ET premarket: canary clean, verified Tue brief against files | M ai/DECISIONS.md, M ai/NOW.md |
 | `134e786` | 2026-12-01T13:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `690d1ae` | 2026-12-01T13:07 | Dec 1 08:06 ET premarket: canary clean, ISM/JOLTS brief given, December MonthPlan gap now overdue | M ai/DECISIONS.md, M ai/NOW.md |
-| `4074768` | 2026-11-30T21:52 | Resolve: keep restamp for Nov 30 no high-impact prints | — |
-| `8bfb421` | 2026-11-30T21:51 | Restamp Nov 30 2026: no ISM/JOLTS/ADP/claims/NFP; session under PWL, Sunday plan holds | M src/data/week-prints.json |
-| `c843191` | 2026-11-30T15:51 | Restamp Nov 30 2026: no ISM/JOLTS/ADP/claims/NFP; session under PWL, Sunday plan holds | M src/data/week-prints.json |
 
 ## New files in those commits
 

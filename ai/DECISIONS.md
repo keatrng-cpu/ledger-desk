@@ -814,3 +814,14 @@ Decision: Ran agent-sync first — bookmark was already at `a860e13` with 8 comm
 Why: this run falls before the task's own ~09:00 ET premarket branch point, but matches the cadence of the prior 08:06 ET runs (treated as the first canary/brief checkpoint of the day); the canary re-check stays mandatory every run per CLAUDE.md, and came back clean again.
 
 Supersedes: nothing (continues the open December-MonthPlan watch opened 2026-11-30 08:06 ET; still unresolved, now 2 days overdue).
+
+### 2026-12-03 — NY AM session-partner run: 08:06 ET pre-premarket (Dec 3, NFP week day 4) — canary clean, Thu claims/ISM Services brief given, December MonthPlan gap re-flagged (3 days overdue)
+- Status: resolved (routine checkpoint; one gap re-flagged, unresolved)
+- Decided by: Claude (session-partner)
+- Source: scheduled pre-premarket task, HEAD `d95e7b1`
+
+Decision: Ran the integrity canary first: `week-ahead.ts` 958 lines, `month-ahead.ts` 675 lines — both intact, clean, no truncation. `git log --oneline -8` showed normal restamp traffic only, through `d95e7b1`. Ran agent-sync next — bookmark was at `6900c61` with 4 commits ahead (Dec 2 ADP restamp `20449a8` plus a same-day fix `d95e7b1` correcting a bad placeholder push on `week-prints.json`/`week-ahead.ts` — resolved on main before this run, not a live problem); bookmark re-synced to `d95e7b1`, nothing left unread. Clock read 08:06 ET Thu Dec 3 — pre-premarket, matching the cadence of prior 08:06 ET checkpoint runs. Verified today's brief directly against `week-ahead.ts:803-816` (Thu Dec 3 day entry: two-way/selective, claims 08:30 ET medium + ISM Services PMI (Nov) 10:00 ET high, trade A+ only after 8:30 / ISM Services stand 9:45–10:15, skip-if no multi-day swing into Fri NFP) and `news-calendar.json:495-505` — both releases matched exactly. Restated the standing CLAUDE.md session constraints (Judas fail-closed window, ±15m news blackout, one book/day, max 2/killzone, 2%/5% halts, A+-only after 10:00 ET). Re-confirmed `month-ahead.ts` MONTH_PLANS (line 536) still has no `MONTH_DEC_2026` — same gap as every prior Dec run, now 3 days overdue. No live gateway in this session — narration only, no invented prices or fills, no position check possible. No push notification sent: today's releases were already documented and expected (not a surprise), and the MonthPlan gap is a repeat of an already-surfaced finding, not a new one.
+
+Why: this is the pre-premarket checkpoint the schedule exists to deliver, matching the cadence of the prior 08:06 ET runs; the canary re-check stays mandatory every run per CLAUDE.md, and came back clean again.
+
+Supersedes: nothing (continues the open December-MonthPlan watch opened 2026-11-30 08:06 ET; still unresolved, now 3 days overdue).
