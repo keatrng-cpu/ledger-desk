@@ -2,17 +2,18 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `3459df5`. Fetched origin. Local main matches origin.
+HEAD `9a40e57`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `d23541d`. 1 commit(s) landed after it.
-Bookmark after this run: `claude` → `3459df5`.
+Bookmark was `3459df5`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `9a40e57`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `9a40e57` | 2026-12-03T14:08 | Dec 3 09:06 ET premarket: canary clean, Thu brief re-verified (dup of 08:06 ET run), Dec MonthPlan gap re-flagged (3 days overdue) | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `3459df5` | 2026-12-03T13:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `d23541d` | 2026-12-03T13:08 | Dec 3 08:06 ET pre-premarket: canary clean, Thu claims/ISM Services brief given, Dec MonthPlan gap re-flagged (3 days overdue) | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `d95e7b1` | 2026-12-02T21:52 | fix restamp 2026-12-02: correct ADP +76k stamp and week-ahead update; restore from bad placeholder push | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
@@ -27,7 +28,6 @@ Bookmark after this run: `claude` → `3459df5`.
 | `dcbab35` | 2026-12-01T15:51 | Restamp 2026-12-01: stamp ISM Mfg 55.4 and JOLTS 7.74M actuals | M src/data/week-prints.json |
 | `d565c1c` | 2026-12-01T15:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `650224a` | 2026-12-01T15:07 | Dec 1 10:06 ET mid-session discipline: canary clean, A+-only/scale-rule reminder | M ai/DECISIONS.md, M ai/NOW.md |
-| `a860e13` | 2026-12-01T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 
 ## New files in those commits
 
