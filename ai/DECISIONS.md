@@ -825,3 +825,14 @@ Decision: Ran the integrity canary first: `week-ahead.ts` 958 lines, `month-ahea
 Why: this is the pre-premarket checkpoint the schedule exists to deliver, matching the cadence of the prior 08:06 ET runs; the canary re-check stays mandatory every run per CLAUDE.md, and came back clean again.
 
 Supersedes: nothing (continues the open December-MonthPlan watch opened 2026-11-30 08:06 ET; still unresolved, now 3 days overdue).
+
+### 2026-12-03 — NY AM session-partner run: 09:06 ET premarket — canary clean, Thu brief re-verified (duplicate of today's 08:06 ET run), December MonthPlan gap re-flagged (3 days overdue)
+- Status: resolved (routine checkpoint; duplicate brief, one gap re-flagged, unresolved)
+- Decided by: Claude (session-partner)
+- Source: scheduled pre-premarket task, HEAD `3459df5`
+
+Decision: Ran agent-sync first (`git fetch origin main` + `node scripts/agent-sync.mjs --agent claude`) — bookmark was at `d23541d` with 1 commit ahead, which was Claude's own prior agent-sync bookmark commit; nothing from Grok left unread, bookmark re-synced to `3459df5`. Ran the integrity canary: `week-ahead.ts` 958 lines, `month-ahead.ts` 675 lines — both intact, clean, no truncation. `git log --oneline -8` showed normal agent-sync/restamp traffic only. Clock read 09:06 ET Thu Dec 3 — premarket, same session as the 08:06 ET run earlier today. Re-verified today's brief directly against `week-ahead.ts:803-816` (Thu Dec 3: two-way/selective, claims 08:30 ET medium + ISM Services PMI (Nov) 10:00 ET high, trade A+ only after 8:30 / ISM Services stand 9:45–10:15, skip-if no multi-day swing into Fri NFP) and `news-calendar.json:495-505` — both releases matched exactly, identical to the 08:06 ET verification. Restated the standing CLAUDE.md session constraints (Judas fail-closed window, ±15m news blackout, one book/day, max 2/killzone, 2%/5% halts, A+-only after 10:00 ET). Re-confirmed `month-ahead.ts` MONTH_PLANS (line 536) still has no `MONTH_DEC_2026` — same gap, still 3 days overdue, unchanged since the 08:06 ET run. No live gateway in this session — narration only, no invented prices or fills, no position check possible. No push notification sent: this run duplicates the brief already delivered to the trader at 08:06 ET today with no new information.
+
+Why: the scheduled task fired again before the next branch point (10:00 ET mid-session); the canary re-check and agent-sync stay mandatory on every run per CLAUDE.md, and both came back clean with nothing new to report.
+
+Supersedes: nothing (continues the open December-MonthPlan watch opened 2026-11-30 08:06 ET; still unresolved, now 3 days overdue).
