@@ -2,17 +2,18 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `589b2c7`. Fetched origin. Local main matches origin.
+HEAD `7d3285f`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `9a40e57`. 5 commit(s) landed after it.
-Bookmark after this run: `claude` → `589b2c7`.
+Bookmark was `589b2c7`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `7d3285f`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `7d3285f` | 2026-12-04T13:07 | Dec 4 08:05 ET premarket: canary clean, Fri NFP brief given, Dec MonthPlan gap re-flagged (4 days overdue) | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `589b2c7` | 2026-12-03T21:52 | Restamp 2026-12-03: claims 181k (lowest since 1969), ISM Services 55.8; Sunday under-PWL holds (NQ/ES still well under seed PWL) | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
 | `fe663e1` | 2026-12-03T15:51 | Restamp 2026-12-03 prints: claims 181k, ISM Services 55.8 | M src/data/week-prints.json |
 | `ef1767b` | 2026-12-03T15:51 | Restamp 2026-12-03: claims 181k (lowest since 1969), ISM Services 55.8; Sunday under-PWL holds (NQ/ES still well under seed PWL) | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
@@ -27,7 +28,6 @@ Bookmark after this run: `claude` → `589b2c7`.
 | `ad4b464` | 2026-12-02T13:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `6900c61` | 2026-12-02T13:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `bf35d01` | 2026-12-02T13:08 | Dec 2 08:06 ET pre-premarket: canary clean, ADP blackout brief given, Dec MonthPlan gap re-flagged | M ai/DECISIONS.md, M ai/NOW.md |
-| `d305fcb` | 2026-12-01T16:49 | Merge pull request #101 from keatrng-cpu/fix/week-prints-restore-1201 | — |
 
 ## New files in those commits
 
