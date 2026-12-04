@@ -1,10 +1,10 @@
 # NOW — ledger-desk current truth
-**As of:** 2026-12-04 08:05 ET · **Maintainer:** Claude (session-partner) · **Repo:** `keatrng-cpu/ledger-desk`
-**Tree:** `main` is `589b2c7` (already pushed to origin). **Canary CLEAN.**
+**As of:** 2026-12-04 09:05 ET · **Maintainer:** Claude (session-partner) · **Repo:** `keatrng-cpu/ledger-desk`
+**Tree:** `main` is `2761eb0` (already pushed to origin). **Canary CLEAN.**
 > Current truth only. History is `ai/DECISIONS.md`. Keep under 150 lines.
 
 ## Canary — resolved
-`week-ahead.ts` (959 lines), `month-ahead.ts` (675 lines) intact at HEAD. No truncation on this run. Git log last 8 commits (through `589b2c7`) all normal: Dec 3 restamps (claims 181k, ISM Services 55.8) plus agent-sync bookmark commits. Agent-sync: 5 commits landed since last bookmark (`9a40e57` → `589b2c7`), all already-seen restamp/bookmark pattern, nothing from Grok.
+`week-ahead.ts` (959 lines), `month-ahead.ts` (675 lines) intact at HEAD. No truncation on this run. Git log last 8 commits (through `2761eb0`) all normal: Dec 3 restamps plus agent-sync bookmark commits. Agent-sync bookmark already current (only the prior run's own bookmark commit was new since last check) — nothing unread from Grok.
 
 ## Open gap — December MonthPlan missing (now 4 days overdue)
 `month-ahead.ts`'s `MONTH_PLANS` is still `[MONTH_NOV_2026, MONTH_OCT_2026, MONTH_SEP_2026]` (line 536) — no `MONTH_DEC_2026`. Overdue per the Sunday-restamp protocol since the month rolled Dec 1. Re-flagged again this run, unchanged since Dec 1.
@@ -18,6 +18,7 @@
 - Dec hike odds last stamped ~91% 25bp (CME FedWatch, post-ADP Dec 2) — not refreshed since.
 - Prior week (Nov 23–27) stayed under Oct 26–30 seed PWL (NQ ~25,027–27,137 / ES ~6,982–7,343). This week NQ ~26,768–27,793, still under seed PWL.
 - **08:05 ET run (premarket, Dec 4):** canary clean (959/675 lines). Agent-sync ran first: 5 new commits since bookmark, all Dec 3 restamps already reflected above, nothing unread from Grok. Delivered today's NFP premarket brief (first run of the day) plus full session-constraint restatement. Confirmed December MonthPlan gap still open, now 4 days overdue. No live gateway — narration only, no print invented.
+- **09:05 ET run (premarket, Dec 4, 2nd run of day):** canary clean (959/675 lines). Agent-sync bookmark current, nothing unread from Grok. Re-verified NFP brief directly against week-ahead.ts/news-calendar.json (exact match, NFP still unprinted) ahead of the 09:30 Judas window; restated session constraints. Dec MonthPlan gap re-flagged, still 4 days overdue. No live gateway — narration only.
 
 ## Live constraints
 - If copy and `src/lib/aplus/config.ts` disagree, code wins. Agents never change those numbers.
@@ -28,6 +29,7 @@
 No open Dual Desk issue tracked right now. Next restamp due: December MonthPlan (now overdue, month has rolled) — whenever the trader or Grok gets to it.
 
 ## Last decisions
+## 2026-12-04 — NY AM session-partner run: 09:05 ET premarket (2nd run) — canary clean, Fri NFP brief re-verified ahead of Judas, Dec MonthPlan gap re-flagged (4 days overdue)
 ## 2026-12-04 — NY AM session-partner run: 08:05 ET premarket — canary clean, Fri NFP brief given (first run of the day), Dec MonthPlan gap re-flagged (4 days overdue)
 ## 2026-12-03 — NY AM session-partner run: 09:06 ET premarket — canary clean, Thu brief re-verified (duplicate of 08:06 ET run), Dec MonthPlan gap re-flagged (3 days overdue)
 ## 2026-12-03 — NY AM session-partner run: 08:06 ET pre-premarket — canary clean, Thu claims/ISM Services brief given, Dec MonthPlan gap re-flagged (3 days overdue)

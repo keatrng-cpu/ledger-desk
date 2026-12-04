@@ -847,3 +847,14 @@ Decision: Ran the integrity canary first: `week-ahead.ts` 959 lines, `month-ahea
 Why: the scheduled task fired for the day's premarket checkpoint; the canary re-check and agent-sync stay mandatory on every run per CLAUDE.md, and both came back clean. NFP day plus a now-4-day-overdue standing gap warranted the notification.
 
 Supersedes: nothing (continues the open December-MonthPlan watch opened 2026-11-30 08:06 ET; still unresolved, now 4 days overdue).
+
+### 2026-12-04 — NY AM session-partner run: 09:05 ET premarket (2nd run) — canary clean, Fri NFP brief re-verified ahead of Judas, December MonthPlan gap re-flagged (4 days overdue)
+- Status: resolved (routine checkpoint; duplicate brief re-verified, one gap re-flagged, unresolved)
+- Decided by: Claude (session-partner)
+- Source: scheduled premarket task, HEAD `2761eb0`
+
+Decision: Ran the integrity canary first: `week-ahead.ts` 959 lines, `month-ahead.ts` 675 lines — both intact, clean, no truncation. `git log --oneline -8` showed only normal agent-sync/restamp traffic through `2761eb0`. Fetched origin and checked the agent-sync bookmark (`docs/agent-sync.json`): head was at `7d3285f` with one commit ahead (`2761eb0`, Claude's own prior bookmark commit) — nothing from Grok left unread, so the full sync script did not need to move anything further. Clock read 09:05 ET Fri Dec 4 — still premarket, before the 09:30 Judas window. Re-verified today's brief directly against `week-ahead.ts:815-828` and `news-calendar.json:507-511`: Fri Dec 4 is Event/A+-only, NFP / Employment Situation (Nov) 08:30 ET high, not yet printed, the week's only scheduled release, exact match between both files. Restated blackout 8:15–9:00, A+ only after 10:00, short only on BSL raid + MSS if offered, flatten into weekend, plus the standing CLAUDE.md session constraints (Judas fail-closed window, ±15m news blackout, one book/day, max 2/killzone, 2%/5% halts). Re-confirmed `month-ahead.ts` MONTH_PLANS still has no `MONTH_DEC_2026` — same gap, still 4 days overdue, unchanged since the 08:05 ET run. No live gateway in this session — narration only, no invented prices, fills, or NFP print. No push notification sent: this run duplicates the brief already delivered at 08:05 ET today with no new information and no trade or canary event to flag.
+
+Why: the scheduled task fired again before the next branch point (09:30 Judas / 10:00 ET mid-session); the canary re-check and agent-sync stay mandatory on every run per CLAUDE.md, and both came back clean with nothing new to report.
+
+Supersedes: nothing (continues the open December-MonthPlan watch opened 2026-11-30 08:06 ET; still unresolved, now 4 days overdue).
