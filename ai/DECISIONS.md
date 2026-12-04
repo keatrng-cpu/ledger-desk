@@ -836,3 +836,14 @@ Decision: Ran agent-sync first (`git fetch origin main` + `node scripts/agent-sy
 Why: the scheduled task fired again before the next branch point (10:00 ET mid-session); the canary re-check and agent-sync stay mandatory on every run per CLAUDE.md, and both came back clean with nothing new to report.
 
 Supersedes: nothing (continues the open December-MonthPlan watch opened 2026-11-30 08:06 ET; still unresolved, now 3 days overdue).
+
+### 2026-12-04 — NY AM session-partner run: 08:05 ET premarket — canary clean, Fri NFP brief given, December MonthPlan gap re-flagged (4 days overdue)
+- Status: resolved (routine checkpoint; NFP-day brief delivered, one gap re-flagged, unresolved)
+- Decided by: Claude (session-partner)
+- Source: scheduled premarket task, HEAD `589b2c7`
+
+Decision: Ran the integrity canary first: `week-ahead.ts` 959 lines, `month-ahead.ts` 675 lines — both intact, clean, no truncation. `git log --oneline -8` showed only normal Dec 3 restamp/agent-sync traffic. Ran agent-sync (`git fetch origin main` + `node scripts/agent-sync.mjs --agent claude`) — bookmark was at `9a40e57` with 5 commits ahead (the Dec 3 restamps: claims 181k, ISM Services 55.8), nothing from Grok left unread, bookmark re-synced to `589b2c7`. Clock read 08:05 ET Fri Dec 4 — the first run of the day, before the 09:00 ET premarket branch point. Delivered today's brief from `week-ahead.ts:818-828` and `news-calendar.json:507-511` (cross-checked, exact match, single release): Fri Dec 4 is Event/A+-only — NFP / Employment Situation (Nov) 08:30 ET high, not yet printed, the week's event; blackout 8:15–9:00, A+ only after 10:00, short only on BSL raid + MSS if offered, flatten into weekend. Restated the standing CLAUDE.md session constraints (Judas fail-closed window, ±15m news blackout, one book/day, max 2/killzone, 2%/5% halts, A+-only after 10:00 ET). Re-confirmed `month-ahead.ts` MONTH_PLANS (line 536) still has no `MONTH_DEC_2026` — same gap, now 4 days overdue. No live gateway in this session — narration only, no invented prices, fills, or NFP print. Sent a push notification: this is the day's first delivered brief and today carries the week's event (NFP) with its own blackout/A+-only rules, worth surfacing before the 08:30 print even though the underlying plan content isn't new.
+
+Why: the scheduled task fired for the day's premarket checkpoint; the canary re-check and agent-sync stay mandatory on every run per CLAUDE.md, and both came back clean. NFP day plus a now-4-day-overdue standing gap warranted the notification.
+
+Supersedes: nothing (continues the open December-MonthPlan watch opened 2026-11-30 08:06 ET; still unresolved, now 4 days overdue).
