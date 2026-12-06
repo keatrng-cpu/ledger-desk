@@ -830,7 +830,130 @@ export const WEEK_NOV30_DEC4: WeekPlan = {
   ],
 };
 
-const WEEK_PLANS: WeekPlan[] = [WEEK_NOV30_DEC4, WEEK_NOV23_NOV27, WEEK_NOV16_NOV20, WEEK_NOV9_NOV13, WEEK_NOV2_NOV6, WEEK_OCT26_OCT30];
+
+/** Week of Dec 7 – Dec 11 2026. FOMC Wed + CPI Thu. Post-soft-NFP. */
+export const WEEK_DEC7_DEC11: WeekPlan = {
+  id: "2026-12-07",
+  weekLabel: "Dec 7 – Dec 11, 2026",
+  weekStart: "2026-12-07",
+  weekEnd: "2026-12-11",
+  headline:
+    "FOMC + CPI week. Trade/productivity Tue 8:30, FOMC Wed 14:00 + SEP + presser, CPI Nov + claims Thu 8:30. No multi-day swing into CPI. Post-soft-NFP (-6k).",
+  htfBias:
+    "Prior week (Nov 30–Dec 4) tape stayed well under Oct 26–30 seed PWL after soft NFP -6k (NQ ~26,883–27,737 / ES ~7,308–7,420). Opens inside the post-breakdown range. Dec hike odds ~95–100% (CME FedWatch ~95.6% 25bp / ~4.4% 50bp as of Dec 6). Soft NFP does not invalidate under-PWL. Do not invent CWH/CWL.",
+  po3: "Mon range-build. Tue trade/productivity. Wed FOMC is the event. Thu CPI is the secondary. Fri digest.",
+  macro:
+    "Mon no high-impact. Tue International Trade (Oct) + Nonfarm Productivity/ULC (Q3) 08:30 medium. Wed FOMC Rate Decision 14:00 + Press Conference 14:30 high (SEP). Thu CPI (Nov) 08:30 high + Initial Jobless Claims 08:30 medium. Fri light. Dec hike odds ~95–100% 25bp (CME FedWatch Dec 6 ~95.6% 25bp / 4.4% 50bp). Live CWH/CWL from bars. Prior-week NQ ~26.9k–27.7k / ES ~7.31k–7.42k, still under seed PWL 29,904 / 7,707.25.",
+  asymmetry:
+    "A+ into the prints. Flatten before FOMC and before CPI unless already BE. blake_mech longs stay paper.",
+  nq: {
+    settle: 27200,
+    rangeLo: 26883,
+    rangeHi: 31095,
+    pwh: 31095,
+    pwl: 29904,
+    eq: 30500,
+    drawUp: "Prior seed 31,095 then next BSL — only if tape is already there",
+    drawDown: "Prior-week lows under ~26,883 then next SSL",
+    note: "PWH/PWL = Oct 26–30 seed (already broken). Prior week (Nov 30–Dec 4) NQ ~26,883–27,737. Live CWH/CWL from bars. Do not hardcode a take into the seed.",
+  },
+  es: {
+    settle: 7350,
+    rangeLo: 7308,
+    rangeHi: 7849,
+    pwh: 7848.5,
+    pwl: 7707.25,
+    eq: 7778,
+    drawUp: "Prior seed 7,848.50",
+    drawDown: "Prior-week lows under ~7,308 then next SSL",
+    note: "PWH/PWL = Oct 26–30 seed. Prior week ES ~7,308–7,420. Live CWH/CWL from bars. No fake live prints.",
+  },
+  filters: [
+    "±15 min: Trade/productivity Tue 08:30 · FOMC Wed 14:00 · CPI Thu 08:30 · claims Thu 08:30",
+    "No entry 8:00–8:45 Thu",
+    "Flatten before 13:45 Wed",
+    "Judas on. One book. PATH floor 0.65.",
+  ],
+  ops: [
+    "Mon stand unless clean raid",
+    "Tue stand 9:45–10:15 after 8:30 cluster",
+    "Wed flatten 13:45; A+ only after presser if structure",
+    "Thu CPI blackout 8:15–9:00; A+ only after 10:00",
+  ],
+  outcomes: [
+    { p: 40, name: "Hawkish FOMC + hot CPI", detail: "Hike delivered + hot CPI. NQ-lead lower. Short after BSL raid + MSS. Do not fade strength into Thursday." },
+    { p: 35, name: "In-line hike + in-line CPI", detail: "Two-way after prior-week under-PWL. Stand unless A+. Soft NFP already priced; CPI is the swing." },
+    { p: 25, name: "Soft CPI after hike", detail: "Squeeze. Long only SSL in discount + MSS. Still flatten into the next print." },
+  ],
+  days: [
+    {
+      date: "2026-12-07",
+      weekday: "Mon",
+      dailyBias: "Neutral / range-build",
+      kind: "range_build",
+      news: [],
+      likelyTape: "Opens after soft NFP under seed PWL. No high-impact. Range-build expected.",
+      trade: "Mechanical only on prior-week H/L raid + MSS.",
+      skipIf: "No raid of prior extremes.",
+      pathNote: "Sunday post-soft-NFP under-PWL holds. Live CWH/CWL from bars.",
+    },
+    {
+      date: "2026-12-08",
+      weekday: "Tue",
+      dailyBias: "Neutral / two-way",
+      kind: "two_way",
+      news: [
+        { timeEt: "08:30", name: "International Trade (Oct)", impact: "medium", note: "" },
+        { timeEt: "08:30", name: "Nonfarm Productivity / ULC (Q3)", impact: "medium", note: "" },
+      ],
+      likelyTape: "Trade and productivity at 8:30. Still under seed PWL expected.",
+      trade: "Stand 9:45–10:15 unless A+ after the cluster.",
+      skipIf: "No clear MSS after the prints.",
+      pathNote: "Post-soft-NFP under-PWL context intact. Live CWH/CWL from bars. No HTF trend invented.",
+    },
+    {
+      date: "2026-12-09",
+      weekday: "Wed",
+      dailyBias: "Event / selective",
+      kind: "event",
+      news: [
+        { timeEt: "14:00", name: "FOMC Rate Decision + SEP", impact: "high", note: "" },
+        { timeEt: "14:30", name: "FOMC Press Conference", impact: "high", note: "" },
+      ],
+      likelyTape: "FOMC hike expected (~95%+ 25bp). Tape under seed PWL. Delivery after presser, not 14:01.",
+      trade: "Flatten before 13:45. A+ only after second impulse post-presser if structure.",
+      skipIf: "Anything open at 13:45. No entry into the first impulse without MSS.",
+      pathNote: "Post-soft-NFP under-PWL holds. Live CWH/CWL from bars. No HTF trend invented.",
+    },
+    {
+      date: "2026-12-10",
+      weekday: "Thu",
+      dailyBias: "Event / A+ only",
+      kind: "a_plus_only",
+      news: [
+        { timeEt: "08:30", name: "CPI (Nov)", impact: "high", note: "" },
+        { timeEt: "08:30", name: "Initial Jobless Claims", impact: "medium", note: "" },
+      ],
+      likelyTape: "CPI Nov at 8:30 after FOMC. Under seed PWL context. No PWH/PWL take expected.",
+      trade: "Blackout 8:15–9:00. A+ only after 10:00. Stand unless clear structure.",
+      skipIf: "No entry 8:15–9:00. No multi-day. No fade of first impulse without MSS.",
+      pathNote: "Post-FOMC under-PWL holds. Live CWH/CWL from bars. Soft NFP does not invalidate. Flatten into weekend if no structure.",
+    },
+    {
+      date: "2026-12-11",
+      weekday: "Fri",
+      dailyBias: "Selective / digest",
+      kind: "selective",
+      news: [],
+      likelyTape: "Post-CPI digest. Still under seed PWL. Two-way unless A+.",
+      trade: "A+ only on clean raid + MSS. Stand otherwise.",
+      skipIf: "No clean structure. No multi-day swing.",
+      pathNote: "Sunday under-PWL story holds into Fri close. Live CWH/CWL from bars. Flatten into weekend.",
+    },
+  ],
+};
+
+const WEEK_PLANS: WeekPlan[] = [WEEK_DEC7_DEC11, WEEK_NOV30_DEC4, WEEK_NOV23_NOV27, WEEK_NOV16_NOV20, WEEK_NOV9_NOV13, WEEK_NOV2_NOV6, WEEK_OCT26_OCT30];
 
 function addDays(dateKey: string, n: number): string {
   const [y, m, d] = dateKey.split("-").map(Number);

@@ -533,7 +533,146 @@ export const MONTH_NOV_2026: MonthPlan = {
   ],
 };
 
-const MONTH_PLANS: MonthPlan[] = [MONTH_NOV_2026, MONTH_OCT_2026, MONTH_SEP_2026];
+
+/** December 2026 — FOMC + CPI then PCE. Visible from Sun Dec 6. */
+export const MONTH_DEC_2026: MonthPlan = {
+  id: "2026-12",
+  monthLabel: "December 2026",
+  monthStart: "2026-12-01",
+  monthEnd: "2026-12-31",
+  headline:
+    "FOMC then CPI then PCE. Not a clean trend. News is liquidity, not a directional call.",
+  thesis:
+    "Conditional two-way. Nov NFP printed soft (-6k, UR 4.0%). Opens after post-NFP under-PWL. Dec 9 FOMC (SEP) is the decision; CPI Nov Thu 10 is the inflation check.",
+  htfBias:
+    "Prior weeks cash stayed under Oct 26–30 seed PWL (Nov 30–Dec 4 NQ ~26,883–27,737). ES similarly under. Soft NFP does not invalidate under-PWL. Do not invent CMH/CML.",
+  fed: "Funds 3.75–4.00% after Oct 28 hold. Dec 8–9 is the decision + SEP (statement 14:00, presser 14:30). CME FedWatch Dec 6 ~95.6% 25bp / ~4.4% 50bp. Base case +25 hike. CPI follows next day.",
+  seasonality:
+    "December tendency is mixed into year-end. Not a setup. Size down into FOMC and CPI. Demand A / A+.",
+  nq: {
+    settle: 27200,
+    pwh: 31095,
+    pwl: 29904,
+    ath: 31095,
+    eq: 30500,
+    drawUp: "Prior seed 31,095 then next BSL — only if tape is already there. Do not pre-buy.",
+    drawDown: "Prior-week lows under ~26,883 then next SSL if that goes.",
+    note: "PWH/PWL = Oct 26–30 seed. Live CMH/CML from bars. Prior month plans left untouched.",
+  },
+  es: {
+    settle: 7350,
+    pwh: 7848.5,
+    pwl: 7707.25,
+    ath: 7848.5,
+    eq: 7778,
+    drawUp: "Prior seed 7,848.50",
+    drawDown: "Prior-week lows under ~7,308 then next SSL",
+    note: "PWH/PWL = Oct 26–30 seed. Live CMH/CML from bars. No fake live prints.",
+  },
+  liqNq: {
+    bsl: ["Prior seed 31,095"],
+    irl: ["EQ ~30,500"],
+    ssl: ["Prior-week lows ~26,883", "Seed PWL 29,904"],
+  },
+  liqEs: {
+    bsl: ["Prior seed 7,848.50"],
+    irl: ["Seed settle ~7,350"],
+    ssl: ["Prior-week lows ~7,308"],
+  },
+  rules: [
+    "One book per day. MNQ or ES, not both same bias.",
+    "Judas 9:30–9:45 ET every day. No entry 8:15–9:00 on CPI. Flatten before 13:45 on FOMC.",
+    "After 10:00 ET, A+ only on event days.",
+    "blake_mech longs stay paper / B+ until WR recovers.",
+    "Primary: mechanical + SMT/TJR companion.",
+    "PATH floor 0.65. Month cap ~9 — after 9, A+ only or stand. 6–9 is the cap not the goal.",
+    "Soft-data longs you skipped that paid are still process wins.",
+    "A+ size 2% until A+ sample n≥20 and WR≥65%.",
+  ],
+  ops: [
+    "8:20 CDT brief. 8:30–8:44 Judas. 8:45–9:00 pulses. After 10:00 ET on event days, A+ only.",
+    "Blackouts ±15m: 12/8 8:30 · 12/9 13:45–15:00 · 12/10 8:30 · 12/15 8:30 · 12/16 8:30 · 12/23 8:30.",
+    "Journal skips on FOMC open with no MSS and CPI open with no MSS as process wins.",
+    "Sunday night: restamp this file if levels, odds, or actuals drifted. Do not invent fills.",
+  ],
+  phases: [
+    {
+      id: "fomc",
+      label: "FOMC + CPI",
+      start: "2026-12-01",
+      end: "2026-12-11",
+      character: "Soft NFP already printed. FOMC Wed is the raid; CPI Thu follows.",
+      dailyBias: "Stand into the decision. Delivery after presser, then CPI second impulse.",
+      pathQuota: "0–1 PATH before 14:00 Wed. After: A+ only.",
+      book: "MNQ primary. Flatten before 13:45 Wed.",
+      strategy:
+        "Mon range-build. Tue trade/productivity 8:30 stand. Wed FOMC 14:00 + SEP + presser 14:30 — flatten 13:45, A+ only after structure. Thu CPI 8:30 blackout 8:15–9:00, A+ after 10:00. Fri digest. Hot CPI after hike = further NQ-lead weakness. Soft CPI = squeeze only after SSL in discount + MSS.",
+      skipIf: "Anything open at 13:45 Wed. No MSS + IFVG by 10:15 Thu. No multi-day into CPI.",
+      blackouts: "Tue 8:30 · Wed 13:45–15:00 · Thu 8:30",
+    },
+    {
+      id: "digest",
+      label: "Digest",
+      start: "2026-12-14",
+      end: "2026-12-18",
+      character: "Post-FOMC/CPI quiet stretch before year-end. Mechanical if range clean.",
+      dailyBias: "Normal PATH if FOMC/CPI resolved the range. Two-way if not.",
+      pathQuota: "Normal PATH. Do not force the month quota.",
+      book: "MNQ primary. Use post-event CMH/CML.",
+      strategy:
+        "PPI Tue 8:30. Retail sales Wed 8:30. Claims Thu. If FOMC/CPI resolved, HTF draw is that extreme. Else still inside prior box.",
+      skipIf: "No clean raid. Do not swing into year-end.",
+      blackouts: "Tue 8:30 PPI · Wed 8:30 retail (medium)",
+    },
+    {
+      id: "pce",
+      label: "PCE + GDP",
+      start: "2026-12-21",
+      end: "2026-12-23",
+      character: "Year-end inflation look. GDP 3rd + PCE Nov 8:30. Thin.",
+      dailyBias: "A+ into the prints. No multi-day into holiday.",
+      pathQuota: "A+ only.",
+      book: "MNQ primary.",
+      strategy:
+        "Wed GDP Q3 3rd + PCE Nov 8:30. Same 8:00–8:45 blackout. Mechanical after second impulse only. Flatten into Christmas.",
+      skipIf: "No MSS after print. Do not carry into holiday.",
+      blackouts: "Wed 8:30 GDP/PCE",
+    },
+    {
+      id: "holiday_cpi",
+      label: "Holiday",
+      start: "2026-12-24",
+      end: "2026-12-31",
+      character: "Christmas thin. Early close Eve, closed Day. No HTF.",
+      dailyBias: "Stand. Thin Globex not HTF.",
+      pathQuota: "0. Stand.",
+      book: "None. Flatten.",
+      strategy:
+        "Thu early close. Fri closed. No PATH. Do not treat Asia/Globex as HTF.",
+      skipIf: "Any entry. Thin is not a setup.",
+      blackouts: "Thu early close · Fri closed",
+    },
+  ],
+  outcomes: [
+    {
+      p: 40,
+      name: "Hawkish FOMC + hot CPI",
+      detail: "Hike delivered. Hot CPI. NQ draws lower under prior PWL. SMT short if ES holds.",
+    },
+    {
+      p: 35,
+      name: "In-line hike + in-line CPI",
+      detail: "Two-way under prior PWL. Best PATH: post-FOMC second impulse or post-CPI.",
+    },
+    {
+      p: 25,
+      name: "Soft CPI after hike",
+      detail: "Squeeze. Raid lows then squeeze. Long only SSL in discount + MSS. Do not buy strength.",
+    },
+  ],
+};
+
+const MONTH_PLANS: MonthPlan[] = [MONTH_DEC_2026, MONTH_NOV_2026, MONTH_OCT_2026, MONTH_SEP_2026];
 
 export function resolveMonthAhead(now = new Date()): MonthAheadRead | null {
   const dateKey = etDateKey(now);

@@ -508,5 +508,41 @@
     "timeEt": "08:30",
     "name": "NFP / Employment Situation (Nov)",
     "impact": "high"
+  },
+  {
+    "date": "2026-12-08",
+    "timeEt": "08:30",
+    "name": "International Trade (Oct)",
+    "impact": "medium"
+  },
+  {
+    "date": "2026-12-08",
+    "timeEt": "08:30",
+    "name": "Nonfarm Productivity / ULC (Q3)",
+    "impact": "medium"
+  },
+  {
+    "date": "2026-12-09",
+    "timeEt": "14:00",
+    "name": "FOMC Rate Decision + SEP",
+    "impact": "high"
+  },
+  {
+    "date": "2026-12-09",
+    "timeEt": "14:30",
+    "name": "FOMC Press Conference",
+    "impact": "high"
+  },
+  {
+    "date": "2026-12-10",
+    "timeEt": "08:30",
+    "name": "CPI (Nov)",
+    "impact": "high"
+  },
+  {
+    "date": "2026-12-10",
+    "timeEt": "08:30",
+    "name": "Initial Jobless Claims",
+    "impact": "medium"
   }
 ]
