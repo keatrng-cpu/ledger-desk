@@ -2,17 +2,18 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `a09065f`. Fetched origin. Local main matches origin.
+HEAD `6d2ce88`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `521d396`. 1 commit(s) landed after it.
-Bookmark after this run: `claude` → `a09065f`.
+Bookmark was `a09065f`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `6d2ce88`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `6d2ce88` | 2026-12-07T15:07 | Dec 7 10:06 ET mid-session: canary clean, A+-only-now-live + entry/scale rules restated | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `a09065f` | 2026-12-07T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `521d396` | 2026-12-07T14:07 | Dec 7 09:05 ET premarket (2nd run): canary re-verified clean, Mon range-build brief re-verified ahead of 09:30 Judas window | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `a7d2791` | 2026-12-07T13:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
@@ -27,7 +28,6 @@ Bookmark after this run: `claude` → `a09065f`.
 | `fe663e1` | 2026-12-03T15:51 | Restamp 2026-12-03 prints: claims 181k, ISM Services 55.8 | M src/data/week-prints.json |
 | `ef1767b` | 2026-12-03T15:51 | Restamp 2026-12-03: claims 181k (lowest since 1969), ISM Services 55.8; Sunday under-PWL holds (NQ/ES still well under seed PWL) | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
 | `51af0fd` | 2026-12-03T15:51 | Restamp 2026-12-03: claims 181k, ISM Services 55.8; Sunday under-PWL holds | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
-| `366b3ba` | 2026-12-03T14:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 
 ## New files in those commits
 
