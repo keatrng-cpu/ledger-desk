@@ -1,7 +1,7 @@
-# Graph Report - ledger-desk  (2026-12-06)
+# Graph Report - ledger-desk  (2026-12-07)
 
 ## Corpus Check
-- 1245 files · ~2,190,144 words
+- 1245 files · ~2,190,436 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 62 file(s) not represented in the graph (top: .patch 22, (none) 10, .service 7)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `18d3d3e9`
+- Built from commit: `a7d2791e`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -1853,8 +1853,8 @@ Cohesion: 0.18
 Nodes (10): 1. Why the desk had no actionable card (proven only from log rows), 2. Score-influence backtest (ES+NQ 1m 2010-07 → 2026-10-16, closed bars, cost 0.5/1.5 pt), 3. Real Grok (grok-4.20-0309-non-reasoning, knowledge pack + 1m–4h context, JSON mode) on the 122 moments, 4. Claude (claude-sonnet-5): BLOCKED, 5. Claude (claude-sonnet-5) vs Grok vs the scan (added 12:40 CT), 6. Why Grok turned setups down: logged replies joined to outcomes (added 12:55 CT, $0 new spend), §7 Advisor prompt v2 — offline backtest on the same 122 moments (2026-10-16, $0.41), Bottom line (+2 more)
 
 ### Community 363 - "NOW — ledger-desk current truth"
-Cohesion: 0.15
-Nodes (12): 2026-12-02 — NY AM session-partner run: 08:06 ET pre-premarket — canary clean, ADP blackout brief given, Dec MonthPlan gap re-flagged (2 days overdue), 2026-12-03 — NY AM session-partner run: 08:06 ET pre-premarket — canary clean, Thu claims/ISM Services brief given, Dec MonthPlan gap re-flagged (3 days overdue), 2026-12-03 — NY AM session-partner run: 09:06 ET premarket — canary clean, Thu brief re-verified (duplicate of 08:06 ET run), Dec MonthPlan gap re-flagged (3 days overdue), 2026-12-04 — NY AM session-partner run: 08:05 ET premarket — canary clean, Fri NFP brief given (first run of the day), Dec MonthPlan gap re-flagged (4 days overdue), 2026-12-04 — NY AM session-partner run: 09:05 ET premarket (2nd run) — canary clean, Fri NFP brief re-verified ahead of Judas, Dec MonthPlan gap re-flagged (4 days overdue), Canary — resolved, Current week — Nov 30 – Dec 4, NFP week, Last decisions (+4 more)
+Cohesion: 0.17
+Nodes (11): 2026-12-03 — NY AM session-partner run: 09:06 ET premarket — canary clean, Thu brief re-verified (duplicate of 08:06 ET run), Dec MonthPlan gap re-flagged (3 days overdue), 2026-12-04 — NY AM session-partner run: 08:05 ET premarket — canary clean, Fri NFP brief given (first run of the day), Dec MonthPlan gap re-flagged (4 days overdue), 2026-12-04 — NY AM session-partner run: 09:05 ET premarket (2nd run) — canary clean, Fri NFP brief re-verified ahead of Judas, Dec MonthPlan gap re-flagged (4 days overdue), 2026-12-07 — NY AM session-partner run: 08:05 ET premarket — canary clean, Dec MonthPlan gap confirmed closed (Sunday restamp), Mon range-build brief given ahead of FOMC/CPI week, Canary — resolved, Current week — Dec 7–11, FOMC + CPI week, Gap closed — December MonthPlan landed, Last decisions (+3 more)
 
 ### Community 366 - "narration.test.mjs"
 Cohesion: 0.06
@@ -2097,8 +2097,8 @@ Cohesion: 0.53
 Nodes (4): liveWf(), pendingWf(), read(), wf()
 
 ### Community 455 - "2026-12-01 — NY AM session-partner run: 09:06 ET premarket — canary clean, verified Tue brief against files directly"
-Cohesion: 0.33
-Nodes (6): 2026-12-01 — NY AM session-partner run: 09:06 ET premarket — canary clean, verified Tue brief against files directly, 2026-12-02 — NY AM session-partner run: 08:06 ET pre-premarket (Dec 2, NFP week day 3) — canary clean, ADP blackout brief given, December MonthPlan gap re-flagged (2 days overdue), 2026-12-03 — NY AM session-partner run: 08:06 ET pre-premarket (Dec 3, NFP week day 4) — canary clean, Thu claims/ISM Services brief given, December MonthPlan gap re-flagged (3 days overdue), 2026-12-03 — NY AM session-partner run: 09:06 ET premarket — canary clean, Thu brief re-verified (duplicate of today's 08:06 ET run), December MonthPlan gap re-flagged (3 days overdue), 2026-12-04 — NY AM session-partner run: 08:05 ET premarket — canary clean, Fri NFP brief given, December MonthPlan gap re-flagged (4 days overdue), 2026-12-04 — NY AM session-partner run: 09:05 ET premarket (2nd run) — canary clean, Fri NFP brief re-verified ahead of Judas, December MonthPlan gap re-flagged (4 days overdue)
+Cohesion: 0.29
+Nodes (7): 2026-12-01 — NY AM session-partner run: 09:06 ET premarket — canary clean, verified Tue brief against files directly, 2026-12-02 — NY AM session-partner run: 08:06 ET pre-premarket (Dec 2, NFP week day 3) — canary clean, ADP blackout brief given, December MonthPlan gap re-flagged (2 days overdue), 2026-12-03 — NY AM session-partner run: 08:06 ET pre-premarket (Dec 3, NFP week day 4) — canary clean, Thu claims/ISM Services brief given, December MonthPlan gap re-flagged (3 days overdue), 2026-12-03 — NY AM session-partner run: 09:06 ET premarket — canary clean, Thu brief re-verified (duplicate of today's 08:06 ET run), December MonthPlan gap re-flagged (3 days overdue), 2026-12-04 — NY AM session-partner run: 08:05 ET premarket — canary clean, Fri NFP brief given, December MonthPlan gap re-flagged (4 days overdue), 2026-12-04 — NY AM session-partner run: 09:05 ET premarket (2nd run) — canary clean, Fri NFP brief re-verified ahead of Judas, December MonthPlan gap re-flagged (4 days overdue), 2026-12-07 — NY AM session-partner run: 08:05 ET premarket — canary clean, December MonthPlan gap confirmed closed, Mon range-build brief given ahead of FOMC/CPI week
 
 ## Knowledge Gaps
 - **55 isolated node(s):** `probot`, `pg`, `@radix-ui/react-accordion`, `@radix-ui/react-alert-dialog`, `@radix-ui/react-avatar` (+50 more)
