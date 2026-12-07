@@ -2,17 +2,20 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `98297d9`. Fetched origin. Local main matches origin.
+HEAD `18d3d3e`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `7d3285f`. 2 commit(s) landed after it.
-Bookmark after this run: `claude` → `98297d9`.
+Bookmark was `98297d9`. 3 commit(s) landed after it.
+Bookmark after this run: `claude` → `18d3d3e`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `18d3d3e` | 2026-12-06T22:16 | Sunday restamp: add Dec 7–11 FOMC/CPI week plan + Dec month plan | M src/data/news-calendar.json, M src/lib/trading/month-ahead.ts, M src/lib/trading/week-ahead.ts |
+| `82c388e` | 2026-12-04T22:02 | restamp: stamp Fri NFP -6k actual; Sunday under-PWL plan holds | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
+| `8b0934a` | 2026-12-04T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `98297d9` | 2026-12-04T14:07 | Dec 4 09:05 ET premarket (2nd run): canary clean, Fri NFP brief re-verified ahead of Judas, Dec MonthPlan gap re-flagged (4 days overdue) | M ai/DECISIONS.md, M ai/NOW.md |
 | `2761eb0` | 2026-12-04T13:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `7d3285f` | 2026-12-04T13:07 | Dec 4 08:05 ET premarket: canary clean, Fri NFP brief given, Dec MonthPlan gap re-flagged (4 days overdue) | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
@@ -25,9 +28,6 @@ Bookmark after this run: `claude` → `98297d9`.
 | `3459df5` | 2026-12-03T13:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `d23541d` | 2026-12-03T13:08 | Dec 3 08:06 ET pre-premarket: canary clean, Thu claims/ISM Services brief given, Dec MonthPlan gap re-flagged (3 days overdue) | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `d95e7b1` | 2026-12-02T21:52 | fix restamp 2026-12-02: correct ADP +76k stamp and week-ahead update; restore from bad placeholder push | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
-| `20449a8` | 2026-12-02T15:51 | restamp 2026-12-02: ADP +76k mild miss (exp +80k / Oct rev +67k); Sunday under-PWL plan holds; hike odds ~91% 25bp | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
-| `60421ac` | 2026-12-02T13:18 | week-ahead: stamp Tue ISM/JOLTS actuals, note this-week NQ range under PWL | M src/lib/trading/week-ahead.ts |
-| `ad4b464` | 2026-12-02T13:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 
 ## New files in those commits
 

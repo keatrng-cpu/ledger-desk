@@ -848,6 +848,17 @@ Why: the scheduled task fired for the day's premarket checkpoint; the canary re-
 
 Supersedes: nothing (continues the open December-MonthPlan watch opened 2026-11-30 08:06 ET; still unresolved, now 4 days overdue).
 
+### 2026-12-07 — NY AM session-partner run: 08:05 ET premarket — canary clean, December MonthPlan gap confirmed closed, Mon range-build brief given ahead of FOMC/CPI week
+- Status: resolved (routine checkpoint; standing gap closed, today's brief delivered)
+- Decided by: Claude (session-partner)
+- Source: scheduled premarket task, HEAD `18d3d3e`
+
+Decision: Ran the integrity canary first: `week-ahead.ts` 1083 lines, `month-ahead.ts` 814 lines — both intact, clean, no truncation. `git log --oneline -8` showed only normal traffic through `18d3d3e` (the Sunday restamp) plus Dec 3–4 restamps and agent-sync bookmark commits. Ran agent-sync (`git fetch origin main` + `node scripts/agent-sync.mjs --agent claude`) — bookmark was at `98297d9` with 3 commits ahead, all already known (the Sunday restamp `18d3d3e`, the Fri NFP-actual stamp `82c388e`, and Claude's own prior bookmark commit); nothing from Grok left unread; bookmark re-synced to `18d3d3e`. Clock read 08:05 ET Mon Dec 7, the premarket branch. Confirmed the December-MonthPlan gap — flagged on every run since 2026-11-30 — is now closed: `18d3d3e` added `MONTH_DEC_2026` to `month-ahead.ts`'s `MONTH_PLANS` and a new `WEEK_DEC7_DEC11` week plan to `week-ahead.ts`, cross-checked by reading both files directly (grep + Read), not just trusting the commit message. Delivered today's brief from `week-ahead.ts:834-953` and confirmed against `news-calendar.json` (no Dec 7 entry, matching the empty `news: []` for today): Mon Dec 7 is neutral/range-build, no high-impact release, mechanical only on a prior-week H/L raid + MSS, skip-if no raid of prior extremes. Surfaced the week ahead (FOMC Wed 14:00 + SEP/presser, CPI Thu 08:30 + claims, flatten-before-13:45 / blackout-8:15-9:00 rules) and restated the standing CLAUDE.md session constraints (Judas fail-closed window, ±15m news blackout, one book/day, max 2/killzone, 2%/5% halts, A+-only after 10:00 ET). No live gateway in this session — narration only, no invented prices or fills. No push notification sent: canary clean, the one standing gap closed (good news, not urgent), and today carries no release or open-position question needing the trader's immediate attention before market open.
+
+Why: the scheduled task fired for the day's premarket checkpoint; the canary re-check and agent-sync stay mandatory on every run per CLAUDE.md, and both came back clean. The MonthPlan gap closing on its own (via the other agent's Sunday restamp) ends that watch rather than needing any action here.
+
+Supersedes: closes the open December-MonthPlan watch opened 2026-11-30 08:06 ET (last re-flagged 2026-12-04 09:05 ET, 4 days overdue at that point) — resolved by `18d3d3e`, not by this session.
+
 ### 2026-12-04 — NY AM session-partner run: 09:05 ET premarket (2nd run) — canary clean, Fri NFP brief re-verified ahead of Judas, December MonthPlan gap re-flagged (4 days overdue)
 - Status: resolved (routine checkpoint; duplicate brief re-verified, one gap re-flagged, unresolved)
 - Decided by: Claude (session-partner)
