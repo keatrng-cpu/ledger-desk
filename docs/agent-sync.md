@@ -2,17 +2,18 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `df8f78e`. Fetched origin. Local main matches origin.
+HEAD `a7d2791`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `18d3d3e`. 1 commit(s) landed after it.
-Bookmark after this run: `claude` → `df8f78e`.
+Bookmark was `df8f78e`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `a7d2791`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `a7d2791` | 2026-12-07T13:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `df8f78e` | 2026-12-07T13:07 | Dec 7 08:05 ET premarket: canary clean, Dec MonthPlan gap confirmed closed, Mon range-build brief given ahead of FOMC/CPI week | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `18d3d3e` | 2026-12-06T22:16 | Sunday restamp: add Dec 7–11 FOMC/CPI week plan + Dec month plan | M src/data/news-calendar.json, M src/lib/trading/month-ahead.ts, M src/lib/trading/week-ahead.ts |
 | `82c388e` | 2026-12-04T22:02 | restamp: stamp Fri NFP -6k actual; Sunday under-PWL plan holds | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
@@ -27,7 +28,6 @@ Bookmark after this run: `claude` → `df8f78e`.
 | `366b3ba` | 2026-12-03T14:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `9a40e57` | 2026-12-03T14:08 | Dec 3 09:06 ET premarket: canary clean, Thu brief re-verified (dup of 08:06 ET run), Dec MonthPlan gap re-flagged (3 days overdue) | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `3459df5` | 2026-12-03T13:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `d23541d` | 2026-12-03T13:08 | Dec 3 08:06 ET pre-premarket: canary clean, Thu claims/ISM Services brief given, Dec MonthPlan gap re-flagged (3 days overdue) | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 
 ## New files in those commits
 

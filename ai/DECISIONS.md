@@ -869,3 +869,8 @@ Decision: Ran the integrity canary first: `week-ahead.ts` 959 lines, `month-ahea
 Why: the scheduled task fired again before the next branch point (09:30 Judas / 10:00 ET mid-session); the canary re-check and agent-sync stay mandatory on every run per CLAUDE.md, and both came back clean with nothing new to report.
 
 Supersedes: nothing (continues the open December-MonthPlan watch opened 2026-11-30 08:06 ET; still unresolved, now 4 days overdue).
+
+### 2026-12-07 — NY AM session-partner run: 09:05 ET premarket (2nd run)
+- Status: ADOPTED · Decided by: Claude (session-partner, scheduled task) · Source: scheduled premarket job
+- Decision: Re-ran integrity canary (week-ahead.ts 1083 lines, month-ahead.ts 814 lines, both clean) and agent-sync (HEAD advanced to a7d2791, own bookmark commit, nothing unread from Grok). Re-verified Mon Dec 7 premarket brief against src/lib/trading/week-ahead.ts, month-ahead.ts and src/data/news-calendar.json directly: neutral/range-build, no high-impact today, skip-if no raid of prior extremes, mechanical-only on prior-week H/L raid + MSS. Restated session constraints (Judas 09:30-09:45 blocked until resolution, news blackout, one book, max 2/killzone, daily/weekly halts, A+ only after 10:00) ahead of the Judas window.
+- Why: standing scheduled-task duty (integrity canary + premarket brief); confirms no drift between the 08:05 and 09:05 runs.
