@@ -2,17 +2,18 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `7fc4e83`. Fetched origin. Local main matches origin.
+HEAD `ea01a19`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `6d2ce88`. 2 commit(s) landed after it.
-Bookmark after this run: `claude` → `7fc4e83`.
+Bookmark was `7fc4e83`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `ea01a19`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `ea01a19` | 2026-12-08T13:07 | Dec 8 08:05 ET premarket: canary clean, Tue two-way brief given ahead of FOMC/CPI week | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `7fc4e83` | 2026-12-07T21:51 | restamp Dec 7: no high-impact prints; NQ/ES expanded under prior-week lows, under-PWL holds; hike odds ~99% | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
 | `86ae5d9` | 2026-12-07T15:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `6d2ce88` | 2026-12-07T15:07 | Dec 7 10:06 ET mid-session: canary clean, A+-only-now-live + entry/scale rules restated | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
@@ -27,7 +28,6 @@ Bookmark after this run: `claude` → `7fc4e83`.
 | `2761eb0` | 2026-12-04T13:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `7d3285f` | 2026-12-04T13:07 | Dec 4 08:05 ET premarket: canary clean, Fri NFP brief given, Dec MonthPlan gap re-flagged (4 days overdue) | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `589b2c7` | 2026-12-03T21:52 | Restamp 2026-12-03: claims 181k (lowest since 1969), ISM Services 55.8; Sunday under-PWL holds (NQ/ES still well under seed PWL) | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
-| `fe663e1` | 2026-12-03T15:51 | Restamp 2026-12-03 prints: claims 181k, ISM Services 55.8 | M src/data/week-prints.json |
 
 ## New files in those commits
 
