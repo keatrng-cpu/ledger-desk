@@ -1,6 +1,6 @@
 # NOW — ledger-desk current truth
-**As of:** 2026-12-08 09:06 ET · **Maintainer:** Claude (session-partner) · **Repo:** `keatrng-cpu/ledger-desk`
-**Tree:** `main` is `4eed73e` + this run's agent-sync bookmark (pushed to origin). **Canary CLEAN.**
+**As of:** 2026-12-08 10:05 ET · **Maintainer:** Claude (session-partner) · **Repo:** `keatrng-cpu/ledger-desk`
+**Tree:** `main` is `05a5173` + this run's agent-sync bookmark (pushed to origin). **Canary CLEAN.**
 > Current truth only. History is `ai/DECISIONS.md`. Keep under 150 lines.
 
 ## Canary — resolved
@@ -18,6 +18,7 @@ The MonthPlan gap flagged on every run since Dec 1 (overdue through 4+ days) is 
 - Context: seed PWH/PWL NQ 31,095/29,904, ES 7,848.50/7,707.25. Dec hike odds ~97% 25bp / ~3% >25bp per CME FedWatch (Dec 8 morning stamp, `4eed73e`; was ~99-100% 25bp Dec 7). Soft NFP (-6k) does not invalidate under-PWL. Live CWH/CWL from bars only — not hardcoded.
 - **08:05 ET run (premarket, Tue Dec 8):** canary clean (1083/814 lines), HEAD `7fc4e83`. Delivered today's premarket brief ahead of the 09:30 Judas window.
 - **09:06 ET run (premarket, 2nd, Tue Dec 8):** canary re-verified clean (1083/814 lines), HEAD advanced to `4eed73e` (Dec 8 odds restamp landed between runs — hike odds ticked down to ~97%/~3%). Re-verified today's Tue two-way brief (Int'l Trade + productivity, both 08:30 medium, stand 9:45–10:15 unless A+) directly against `week-ahead.ts` and `news-calendar.json`, plus full session-constraint restatement. No live gateway — narration only, no print invented.
+- **10:05 ET run (mid-session discipline, Tue Dec 8):** canary re-verified clean (1083/814 lines), HEAD at `05a5173` (no code change since 09:06, only that run's own agent-sync bookmark). Delivered the 10:00 ET job: A+-only-now-live, entry rule (CE limit, never chase), scale rule (50% off at T1 → BE → runner, +0.50R/t vs −0.18R to −0.41R/t and 24%→45% drawdown for abandoning it, verified against `entry-ticket.ts:25-29`). Asked the trader whether an open position's management matches the rule — no live gateway/DB in this session, could not check one directly. Pushed a notification (matches Dec 7's same-slot precedent — lands inside active NY AM hours, time-sensitive question).
 
 ## Live constraints
 - If copy and `src/lib/aplus/config.ts` disagree, code wins. Agents never change those numbers.
@@ -28,6 +29,7 @@ The MonthPlan gap flagged on every run since Dec 1 (overdue through 4+ days) is 
 No open Dual Desk issue tracked right now. No restamp gap open. Next restamp: whenever Dec 7–11 week prints land (Wed FOMC, Thu CPI/claims) or the trader/Grok refreshes hike odds.
 
 ## Last decisions
+## 2026-12-08 — NY AM session-partner run: 10:05 ET mid-session discipline — canary clean, A+-only-now-live + entry/scale rules restated (scale figure re-verified against entry-ticket.ts), asked trader about open-position management, pushed notification
 ## 2026-12-08 — NY AM session-partner run: 09:06 ET premarket (2nd) — canary re-verified clean at new HEAD `4eed73e` (Dec hike odds restamped ~99%→~97%/~3%), Tue two-way brief re-verified against files directly
 ## 2026-12-08 — NY AM session-partner run: 08:05 ET premarket — canary clean, Tue two-way brief given (Int'l Trade + productivity 08:30 medium), session constraints restated ahead of Judas
 ## 2026-12-07 — NY AM session-partner run: 10:06 ET mid-session discipline — canary clean, A+-only-now-live + entry/scale rules restated, asked trader about open-position management, pushed notification
