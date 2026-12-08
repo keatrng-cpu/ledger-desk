@@ -586,5 +586,12 @@
     "actual": "\u2014",
     "vs": "none scheduled today",
     "note": "Mon. Light: NFIB, Consumer Credit, auctions. Session NQ ~26,374\u201327,120 / ES ~7,210\u20137,331, expanded under prior-week lows (NQ ~26,883 / ES ~7,308) but still well under seed PWL (NQ 29,904 / ES 7,707.25). Range-build failed; under-PWL holds. Dec hike odds ~99% 25bp (CME FedWatch). Next: Trade/productivity Tue 8:30, FOMC Wed 14:00."
+  },
+  {
+    "date": "2026-12-08",
+    "name": "No ISM / JOLTS / ADP / claims / NFP",
+    "actual": "\u2014",
+    "vs": "none scheduled today (pre-8:30 Trade/Productivity)",
+    "note": "Tue. Pre-8:30 cluster (International Trade Oct + Productivity/ULC Q3). No stamp series. This-week range so far NQ ~26,374\u201327,120 / ES ~7,210\u20137,331, expanded under prior-week lows (NQ ~26,883 / ES ~7,308) but still well under seed PWL (NQ 29,904 / ES 7,707.25). Under-PWL holds. Dec hike odds ~97% 25bp / ~3% >25bp (CME FedWatch Dec 8 morning). Next: FOMC Wed 14:00, CPI+claims Thu 8:30."
   }
 ]

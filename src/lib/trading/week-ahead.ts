@@ -840,10 +840,10 @@ export const WEEK_DEC7_DEC11: WeekPlan = {
   headline:
     "FOMC + CPI week. Trade/productivity Tue 8:30, FOMC Wed 14:00 + SEP + presser, CPI Nov + claims Thu 8:30. No multi-day swing into CPI. Post-soft-NFP (-6k).",
   htfBias:
-    "Prior week (Nov 30–Dec 4) tape stayed well under Oct 26–30 seed PWL after soft NFP -6k (NQ ~26,883–27,737 / ES ~7,308–7,420). Opens inside the post-breakdown range. Dec hike odds ~99% 25bp (CME FedWatch ~99% 25bp / ~1% >25bp as of Dec 7). Soft NFP does not invalidate under-PWL. Do not invent CWH/CWL.",
+    "Prior week (Nov 30–Dec 4) tape stayed well under Oct 26–30 seed PWL after soft NFP -6k (NQ ~26,883–27,737 / ES ~7,308–7,420). Opens inside the post-breakdown range. Dec hike odds ~97% 25bp / ~3% >25bp (CME FedWatch as of Dec 8 morning; was ~99-100% 25bp on Dec 7). Soft NFP does not invalidate under-PWL. Do not invent CWH/CWL.",
   po3: "Mon range-build. Tue trade/productivity. Wed FOMC is the event. Thu CPI is the secondary. Fri digest.",
   macro:
-    "Mon no high-impact. Tue International Trade (Oct) + Nonfarm Productivity/ULC (Q3) 08:30 medium. Wed FOMC Rate Decision 14:00 + Press Conference 14:30 high (SEP). Thu CPI (Nov) 08:30 high + Initial Jobless Claims 08:30 medium. Fri light. Dec hike odds ~99% 25bp (CME FedWatch Dec 7 ~99% 25bp / 1% >25bp). Live CWH/CWL from bars. Prior-week NQ ~26.9k–27.7k / ES ~7.31k–7.42k, still under seed PWL 29,904 / 7,707.25.",
+    "Mon no high-impact. Tue International Trade (Oct) + Nonfarm Productivity/ULC (Q3) 08:30 medium. Wed FOMC Rate Decision 14:00 + Press Conference 14:30 high (SEP). Thu CPI (Nov) 08:30 high + Initial Jobless Claims 08:30 medium. Fri light. Dec hike odds ~97% 25bp / ~3% >25bp (CME FedWatch Dec 8 morning; prior close ~100% 25bp). Live CWH/CWL from bars. This-week so far NQ ~26,374–27,120 / ES ~7,210–7,331, expanded under prior-week lows, still well under seed PWL 29,904 / 7,707.25.",
   asymmetry:
     "A+ into the prints. Flatten before FOMC and before CPI unless already BE. blake_mech longs stay paper.",
   nq: {
@@ -920,7 +920,7 @@ export const WEEK_DEC7_DEC11: WeekPlan = {
         { timeEt: "14:00", name: "FOMC Rate Decision + SEP", impact: "high", note: "" },
         { timeEt: "14:30", name: "FOMC Press Conference", impact: "high", note: "" },
       ],
-      likelyTape: "FOMC hike expected (~99% 25bp). Tape under seed PWL. Delivery after presser, not 14:01.",
+      likelyTape: "FOMC hike expected (~97% 25bp / ~3% >25bp). Tape under seed PWL. Delivery after presser, not 14:01.",
       trade: "Flatten before 13:45. A+ only after second impulse post-presser if structure.",
       skipIf: "Anything open at 13:45. No entry into the first impulse without MSS.",
       pathNote: "Post-soft-NFP under-PWL holds. Live CWH/CWL from bars. No HTF trend invented.",
