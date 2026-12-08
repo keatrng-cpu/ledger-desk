@@ -2,17 +2,20 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `ea01a19`. Fetched origin. Local main matches origin.
+HEAD `ed6ac0c`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `7fc4e83`. 1 commit(s) landed after it.
-Bookmark after this run: `claude` → `ea01a19`.
+Bookmark was `4eed73e`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `ed6ac0c`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `ed6ac0c` | 2026-12-08T14:07 | Dec 8 09:06 ET premarket (2nd run): canary re-verified clean, Tue two-way brief re-verified against files directly | M ai/DECISIONS.md, M ai/NOW.md |
+| `4eed73e` | 2026-12-08T13:13 | week-ahead: restamp Dec 8 odds and range notes | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
+| `15ca9eb` | 2026-12-08T13:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `ea01a19` | 2026-12-08T13:07 | Dec 8 08:05 ET premarket: canary clean, Tue two-way brief given ahead of FOMC/CPI week | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `7fc4e83` | 2026-12-07T21:51 | restamp Dec 7: no high-impact prints; NQ/ES expanded under prior-week lows, under-PWL holds; hike odds ~99% | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
 | `86ae5d9` | 2026-12-07T15:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
@@ -25,9 +28,6 @@ Bookmark after this run: `claude` → `ea01a19`.
 | `82c388e` | 2026-12-04T22:02 | restamp: stamp Fri NFP -6k actual; Sunday under-PWL plan holds | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
 | `8b0934a` | 2026-12-04T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `98297d9` | 2026-12-04T14:07 | Dec 4 09:05 ET premarket (2nd run): canary clean, Fri NFP brief re-verified ahead of Judas, Dec MonthPlan gap re-flagged (4 days overdue) | M ai/DECISIONS.md, M ai/NOW.md |
-| `2761eb0` | 2026-12-04T13:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `7d3285f` | 2026-12-04T13:07 | Dec 4 08:05 ET premarket: canary clean, Fri NFP brief given, Dec MonthPlan gap re-flagged (4 days overdue) | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
-| `589b2c7` | 2026-12-03T21:52 | Restamp 2026-12-03: claims 181k (lowest since 1969), ISM Services 55.8; Sunday under-PWL holds (NQ/ES still well under seed PWL) | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
 
 ## New files in those commits
 
