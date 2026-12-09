@@ -1,17 +1,17 @@
 # Graph Report - ledger-desk  (2026-12-09)
 
 ## Corpus Check
-- 1245 files · ~2,192,215 words
+- 1245 files · ~2,192,361 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 62 file(s) not represented in the graph (top: .patch 22, (none) 10, .service 7)
 
 ## Summary
-- 14454 nodes · 35999 edges · 442 communities (407 shown, 35 thin omitted)
+- 14454 nodes · 35999 edges · 445 communities (409 shown, 36 thin omitted)
 - Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 1068 edges (avg confidence: 0.9)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `2dc559db`
+- Built from commit: `6eb7cc26`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -20,51 +20,51 @@
 - watcher-fills.ts
 - board.ts
 - meeting.ts
-- json
+- trades.py
 - universe.ts
 - paper-manager.ts
 - predict-server.ts
 - index.tsx
 - rh-journal-panel.tsx
 - school-brief.ts
-- cn
+- setup-scanner.tsx
 - signal-engine.ts
 - live-talk.ts
 - pandas
 - structure.ts
 - pm-analyzer.tsx
 - FloorScene
-- score-drivers.ts
-- management.ts
-- smc.py
-- sessions.ts
+- seats.ts
+- news.ts
+- test_trade_charts.py
+- floor-props.ts
 - verify-room.mjs
 - trading-floor-tab.tsx
 - dbguard.py
 - floor-screens.ts
 - shadow-book.ts
 - mayPlaceAfterReview
-- seats.ts
+- agents.ts
 - path-alarm.ts
 - verify-invest-book.mjs
 - jsonResponse
 - package.json
-- live-world.ts
+- room-engine.ts
 - hi-alert.ts
 - sys
 - verify-predict.mjs
 - kill-watch.ts
 - verify-curriculum.mjs
-- LEDGER-DESK — ONE BUILD PLAN FROM SEVEN REPORTS
-- room-engine.ts
+- smc-master.ts
+- @tanstack/react-start
 - floor-scene.ts
 - Code index
-- loss-guards.ts
-- ladder-grade.ts
+- card-plan.ts
+- ladder.ts
 - build-hit-odds.mjs
-- session-backtest.ts
+- options-swing-panel.tsx
 - dependencies
-- mcp-server.ts
+- db.ts
 - os
 - setup-chart-panel.tsx
 - advisor.ts
@@ -93,18 +93,18 @@
 - databento_live_gateway.py
 - reader.ts
 - FloorSound
-- OhlcBar
+- build-desk.ts
 - ref_node_assert
 - live-types.ts
 - mead-hall-layout.ts
 - trading/evidence.ts
 - floor_ao.py
 - verify-rh-cycle.mjs
-- manager-feed.ts
+- manager-room-feed.ts
 - verify-rh-desk-job.mjs
-- options-swing-panel.tsx
+- session-hud.tsx
 - paper-backfill.ts
-- smc-canon.ts
+- session-backtest.ts
 - spoken-form.ts
 - Transition Only What Changes
 - measure-room-ev.mjs
@@ -112,14 +112,14 @@
 - INTEGRATION-D — Phase C (evidence)
 - prediction-market-feed.ts
 - live_trades.py
-- watcher-fills.test.mjs
+- databento.ts
 - mead-screens.ts
 - rh-reconcile.ts
 - verify-desk-enhancements.mjs
 - floor-voice.ts
 - apex-sim.ts
 - sweep-regimes.mjs
-- entry-trigger.ts
+- smc-shared.test.mjs
 - order-intent.ts
 - auth/server.ts
 - journal/analytics.ts
@@ -134,19 +134,19 @@
 - exit-safety.ts
 - room-step.ts
 - measure-model-claims.mjs
-- ticket-facts.ts
+- option-ticket.tsx
 - trading/scanner.ts
-- @tanstack/react-start
+- getSql
 - log-trade.mjs
-- spot-cross.ts
-- verify-floor-voice.mjs
+- OhlcBar
+- fix1016.ts
 - tape
-- chart-timeframes.ts
+- .follow
 - hall-lite.ts
-- gate.py
+- fills.py
 - analytics-panel.tsx
 - time
-- react
+- cn
 - direction-book.py
 - mtf-context.ts
 - verify-news-ipo.mjs
@@ -165,7 +165,7 @@
 - build_office
 - suggest.ts
 - figures.ts
-- build-desk.ts
+- buildTradingDesk
 - render.py
 - verify-hit-odds.mjs
 - Avatar
@@ -177,13 +177,13 @@
 - verify-detectors.mjs
 - verify-all.mjs
 - plan-file-guard.mjs
-- replay-drill.ts
+- replay-drill.tsx
 - snapshot.ts
 - capture-signals.mjs
 - manager-account.ts
 - hit-odds.ts
 - verify-tf-ladder.mjs
-- db.ts
+- rh-mcp.ts
 - devDependencies
 - alpaca.ts
 - measure-tf-tiers.mjs
@@ -193,17 +193,17 @@
 - calibration-panel.tsx
 - verify-card-freshness.mjs
 - invest-firm.ts
-- test_ff.py
-- ladder.ts
-- profit-path.ts
+- json
+- premarket-map.ts
+- smc-canon.ts
 - verify-mead-hall.mjs
 - snapshot-review.tsx
 - verify-race-talk.mjs
-- verify-trade-plan.mjs
+- Dress
 - month-contract.ts
 - crew-year-backtest.py
 - claude-server.ts
-- ManagerFeed
+- floor-proto-avatars.ts
 - preview-glb.mjs
 - verify-mead-talk.mjs
 - learning.ts
@@ -215,20 +215,20 @@
 - rule1.ts
 - card-journal.ts
 - live-voices-mead.ts
-- getSql
-- candlestick-pane.tsx
+- paper-server.ts
+- DeskPayload
 - compilerOptions
 - features.ts
 - measure-exit-plan.mjs
-- manager-live-loop.ts
+- book.ts
 - check-research-sources.mjs
 - measure-micro-entry.mjs
 - capture-1m-history.mjs
-- crew-years.ts
-- fills.py
+- session-brief.ts
+- verify-room-snapshot.mjs
 - month-ahead.ts
 - detectors.ts
-- ladder-conflict.ts
+- exposure.ts
 - intent.ts
 - ladder.test.mjs
 - verify-live-lesson.mjs
@@ -240,7 +240,7 @@
 - verify-setup-memory.mjs
 - exec-server.ts
 - .path
-- news.ts
+- q-v2.ts
 - mead-fixture.mjs
 - agent-sync.mjs
 - feed.ts
@@ -250,14 +250,14 @@
 - Refined UI (product chrome and overlays)
 - verify-options-live-ticket.mjs
 - evaluateOptionsDesk
-- recalibrate-band.mts
+- time-odds.ts
 - invest-office.ts
 - week-ahead.ts
 - setup-memory.ts
 - invest-panel.tsx
 - setup-chart.tsx
 - verify-gateway-window.mjs
-- assignVoices
+- analytics-server.ts
 - floor_pack.py
 - execStep
 - floor-locomotion.ts
@@ -275,16 +275,16 @@
 - exec-flatten.mjs
 - build_walls
 - overnight-swing.ts
-- setup-mini-chart.tsx
+- discretion.ts
 - thesis-server.ts
 - startup.sh
-- .constructor
+- ManagerFeed
 - use-current-user.ts
-- verify-entry-alarm.mjs
+- mead-world.mjs
 - Surfaces
 - PanelBoundary
 - verify-shadow-book.mjs
-- agents.ts
+- The desk job: the close does not need a chat open (2026-10-08, ITEM 19)
 - verify-hi-alert-brain.mjs
 - source-check.ts
 - watcher-tab.tsx
@@ -292,7 +292,7 @@
 - news/actuals.ts
 - 2026-11-12 — NY AM session-partner run: 10:06 ET mid-session — canary STILL FAILED (4th check), A+-only discipline reminder given
 - verify-floor-locomotion.mjs
-- journal/weekly-cost.ts
+- grok-search.ts
 - floor-ik.ts
 - Animations
 - orchestrator.ts
@@ -300,12 +300,12 @@
 - measure-news-bias.mjs
 - learning-stats.ts
 - NY AM Session Brief — Tuesday, October 6, 2026
-- judas-window.ts
+- smt-lift.mts
 - floor-cues.ts
 - Phase B integration notes — B4 alerts, B5 schedules, B6 snapshot review
 - verify-kill-watch.mjs
-- startDay
-- verify-rh-autofire-gates.mjs
+- verify-goal.mjs
+- manager-feed.ts
 - Floor plan: 25 upgrades to the 3D floor (look, build, people, walking, viewing)
 - brainlab/bars.py
 - trade-log.ts
@@ -329,12 +329,12 @@
 - verify-floor-feet.mjs
 - substep
 - Research INDEX — ledger-desk
-- browser-smoke.mjs
+- floor-presence.ts
 - Ledger Masterplace
 - veteran-brain.ts
-- funnel.ts
-- shock.ts
-- card-geometry.ts
+- marks-server.ts
+- verify-sponsored-gap.mjs
+- learningReport
 - LazyPGliteDriver
 - Desk data — where a number comes from
 - Contextual Icon Animations
@@ -355,7 +355,7 @@
 - GROK.md
 - Codex on the Ledger Desk
 - minute-gapfill.test.mjs
-- setup-anticipation.ts
+- t1-freeze.ts
 - learning-backfill.mts
 - learn-tab.tsx
 - 2026-12-01 — NY AM session-partner run: 09:06 ET premarket — canary clean, verified Tue brief against files directly
@@ -377,13 +377,13 @@
 - Validation: push path SHADOW (overnight-1016 #3)
 - narration.test.mjs
 - verify-exit-rules.mjs
-- walkthroughs.tsx
+- verify-rh-dispatch.mjs
 - verify-overnight.mjs
 - floor-brains.tsx
 - The Floor — 66 fixes, by category (2026-10-05)
-- .tickOwnerManager
+- verify-school-gate.mjs
 - trade-log-audit.mts
-- desk-alert.ts
+- watcher-fills.test.mjs
 - q_v2 (shadow) — design, walk-forward fit and review (2026-10-15, times CT)
 - grok-reader.test.mjs
 - start-on-boot.sh
@@ -405,8 +405,8 @@
 - DECISIONS — ledger-desk (append-only)
 - 2026-10-23 — NY AM session-partner run: 5th week-ahead.ts truncation, caught and fixed same morning before this check (Claude, scheduled)
 - router.tsx
-- trade-plan.ts
-- simulateOrder
+- draw.ts
+- replay-drill.ts
 - export-brain-vault.mjs
 - canon.ts
 - gates.tsx
@@ -422,7 +422,7 @@
 - Validation: Rule 1 SHADOW fire lane (overnight-1016 #2)
 - xpulse.ts
 - Auth
-- ROADMAP v2 — from "a desk that helps if you look" to "a desk that runs"
+- Share cards, favicon, and app icons
 - options-swing.ts
 - xAI API (Grok)
 - verify-sleeve-sizing.mjs
@@ -431,22 +431,25 @@
 - capture-intrabar.mjs
 - ReplayDrill
 - charts-tab.tsx
-- Band recalibration — making A+ reachable and meaningful
+- four-facts-board.tsx
 - verify-focus-pick.mjs
 - popup.server.ts
 - _hair_keep
 - bar
 - desk-atlas.ts
 - check
-- case_1300.mjs
+- ltf-arm.ts
 - glb-stats.mjs
-- ev-calibrate.mjs
-- live-lessons.tsx
+- build-learn-cases.mjs
+- live-lesson.ts
 - ref_node_fs
-- dump-desk-fvgs.mjs
+- verify-freshness-gate.mjs
 - 2026-11-27 — NY AM session-partner run: 10:06 ET mid-session — canary still tripped, trader re-notified
 - System map
-- measure-target-odds.mjs
+- bucket
+- verify-brain-nerve.mjs
+- longAt
+- check
 - verify-tooling-guards.mjs
 
 ## God Nodes (most connected - your core abstractions)
@@ -470,17 +473,17 @@
   INTEGRATION-P1.md → src/components/desk/setup-scanner.tsx
 - `1. Mount `ReplayReport` in the Lab section` --references--> `ReplayReport()`  [INFERRED]
   INTEGRATION-P2.md → src/components/lab/replay-report.tsx
-- `Unlock ladder (ROADMAP Phase 4)` --references--> `computeMetrics()`  [INFERRED]
-  docs/ENGINE_BRIDGE.md → src/lib/aplus/analytics.ts
+- `Raising alerts from the trading path` --references--> `sendAlert()`  [INFERRED]
+  INTEGRATION-C.md → src/lib/alerts/send-server.ts
 
 ## Import Cycles
 - 3-file cycle: `src/lib/predict/predict-server.ts -> src/lib/predict/signal-engine.ts -> src/lib/predict/prediction-market-feed.ts -> src/lib/predict/predict-server.ts`
 
-## Communities (442 total, 35 thin omitted)
+## Communities (445 total, 36 thin omitted)
 
 ### Community 0 - "learn.py"
 Cohesion: 0.06
-Nodes (35): crosscheck_fvg(), frame(), _library(), library_fvgs(), main(), Learning loop (shadow), ops/charts — automatic SMC trade charts + shadow learning loop, Review fixes (PR #25) (+27 more)
+Nodes (36): crosscheck_fvg(), frame(), _library(), library_fvgs(), main(), Learning loop (shadow), ops/charts — automatic SMC trade charts + shadow learning loop, Review fixes (PR #25) (+28 more)
 
 ### Community 1 - "watcher-fills.ts"
 Cohesion: 0.05
@@ -492,19 +495,19 @@ Nodes (121): BTN, c(), CARD, cents(), GameCard(), H3, INPUT, JournalCard() (+113
 
 ### Community 3 - "meeting.ts"
 Cohesion: 0.07
-Nodes (101): funded, shelf, PeopleCards(), rhSpendable(), lastScored(), rankTitle(), recordLine(), relationWord() (+93 more)
+Nodes (102): funded, shelf, rhSpendable(), lastScored(), rankTitle(), recordLine(), relationWord(), gateRecord() (+94 more)
 
-### Community 4 - "json"
-Cohesion: 0.06
-Nodes (33): connect(), _on_message(), parse_quote(), Field mapping (engine journal vocabulary → desk columns), _export(), _sidecar(), test_end_to_end_synthetic(), test_learn_refuses_without_voids() (+25 more)
+### Community 4 - "trades.py"
+Cohesion: 0.13
+Nodes (18): Field mapping (engine journal vocabulary → desk columns), test_parse_csv(), test_ratios_and_regimes(), test_term_structure_closed_days_only(), fetch(), parse_csv(), ratios(), term_structure() (+10 more)
 
 ### Community 5 - "universe.ts"
-Cohesion: 0.04
-Nodes (95): VERDICT_CLS, Fact(), LongBoard(), SLEEVE_LABEL, stateClass(), Judged, ResearchCard(), Col (+87 more)
+Cohesion: 0.05
+Nodes (76): pct(), VERDICT_CLS, Judged, ResearchCard(), Col, COLS, ScreenTable(), SHORT (+68 more)
 
 ### Community 6 - "paper-manager.ts"
-Cohesion: 0.06
-Nodes (72): 0. The B1 decision, stated once, 1. `src/components/journal/log-setup-dialog.tsx` — feed the gate real facts, 2. `src/routes/index.tsx` — pass the draw into the management tick (B3), 3. `src/components/desk/paper-book-panel.tsx` — surface the new fields, 6. `desk_trades.strategy` (migration 0008) is still unwritten, 7. Build state at hand-off, 8. Tuning note (read before changing a threshold), INTEGRATION-B — wiring left for the integrator (+64 more)
+Cohesion: 0.03
+Nodes (121): 0. The B1 decision, stated once, 1. `src/components/journal/log-setup-dialog.tsx` — feed the gate real facts, 2. `src/routes/index.tsx` — pass the draw into the management tick (B3), 3. `src/components/desk/paper-book-panel.tsx` — surface the new fields, 6. `desk_trades.strategy` (migration 0008) is still unwritten, 7. Build state at hand-off, 8. Tuning note (read before changing a threshold), INTEGRATION-B — wiring left for the integrator (+113 more)
 
 ### Community 7 - "predict-server.ts"
 Cohesion: 0.07
@@ -512,7 +515,7 @@ Nodes (44): polySlug(), anySignal(), boardCache, extrasCache, extrasFor(), FEED_
 
 ### Community 8 - "index.tsx"
 Cohesion: 0.03
-Nodes (132): book(), desk(), ChatTradesPanel(), Resp, Row, EntryTriggerPanel(), PATH_BANDS, pendingFillToast() (+124 more)
+Nodes (123): 1 · Mount in `src/routes/index.tsx`, 2 · Trigger on scanner cards (`src/components/desk/setup-scanner.tsx`), 4 · Props contracts (stable — other phases code against these), 5 · Server-fn call shapes, INTEGRATION-P1 — Journal + active risk governor, What shipped, fails, T0 (+115 more)
 
 ### Community 9 - "rh-journal-panel.tsx"
 Cohesion: 0.25
@@ -520,11 +523,11 @@ Nodes (14): Agg, Analysis, emptyAgg(), emptyAnalysis(), etTime(), held(), Journa
 
 ### Community 10 - "school-brief.ts"
 Cohesion: 0.06
-Nodes (40): Release Watch: default OFF, bare, line, missing, on, BiasRead, BRIEF_AS_OF, BRIEF_SOURCE (+32 more)
+Nodes (37): Release Watch: default OFF, HiCtx, BiasRead, BRIEF_AS_OF, BRIEF_SOURCE, BriefFacet, CheckState, Def (+29 more)
 
-### Community 11 - "cn"
-Cohesion: 0.04
-Nodes (105): ago(), BridgeStatus(), DOT, Health, LABEL, byKey(), EvidenceTiles(), MiniBar() (+97 more)
+### Community 11 - "setup-scanner.tsx"
+Cohesion: 0.03
+Nodes (99): k(), control, H, results, SYMS, fails, m15, minute (+91 more)
 
 ### Community 12 - "signal-engine.ts"
 Cohesion: 0.04
@@ -536,67 +539,63 @@ Nodes (77): ceg, news, pack, smci, talk, voice, HALL_TALK_MAX_SEC, esc() (+69 mo
 
 ### Community 14 - "pandas"
 Cohesion: 0.04
-Nodes (51): agree(), bump_pts(), row(), st(), bars(), review_and_trade(), scan(), stats() (+43 more)
+Nodes (52): agree(), bump_pts(), row(), st(), bars(), review_and_trade(), scan(), stats() (+44 more)
 
 ### Community 15 - "structure.ts"
-Cohesion: 0.04
-Nodes (72): 1. Session-correct levels (already live, no wiring needed), 3. Ladder — replace levelsFrom, 4. News gate — mount the chip, 5. Config note, Phase 3 integration notes (signal quality), B, F, KZ0 (+64 more)
+Cohesion: 0.06
+Nodes (52): 1. Session-correct levels (already live, no wiring needed), 3. Ladder — replace levelsFrom, 4. News gate — mount the chip, 5. Config note, Phase 3 integration notes (signal quality), B, F, KZ0 (+44 more)
 
 ### Community 16 - "pm-analyzer.tsx"
 Cohesion: 0.05
 Nodes (53): readHallRecord(), createSignalHallFeed(), crowdLabel(), EMPTY_FEED, hallStateFromBoard(), hallViewFor(), IDLE_HALL, nextHallState() (+45 more)
 
-### Community 17 - "FloorScene"
-Cohesion: 0.08
-Nodes (5): A. Navigation and interactivity, fallbackPiece(), FloorScene, screenLabel(), seeThrough()
+### Community 18 - "seats.ts"
+Cohesion: 0.05
+Nodes (65): emptyCounters(), ledgerOfCounters(), rollCountersOf(), htfAligned(), entriesOpen(), GoalSpec, policyOf(), GhostPos (+57 more)
 
-### Community 18 - "score-drivers.ts"
-Cohesion: 0.11
-Nodes (24): bestFit(), fails, near(), NO_BONUS, ok(), DeskLevelKind, COMPONENT_KEYS, CHANNEL_RANK (+16 more)
+### Community 19 - "news.ts"
+Cohesion: 0.04
+Nodes (38): 4. Live positions are still unmanaged, 5. Hooks for B4 (alerts) / B5 (cron) — owned by another agent, history, stride, inWin, outWin, live, now (+30 more)
 
-### Community 19 - "management.ts"
-Cohesion: 0.11
-Nodes (20): 4. Live positions are still unmanaged, 5. Hooks for B4 (alerts) / B5 (cron) — owned by another agent, flat(), FlattenDecision, FlattenReason, hold(), KILLZONE_FLATTEN_LEAD_MIN, ManagedPosition (+12 more)
+### Community 20 - "test_trade_charts.py"
+Cohesion: 0.05
+Nodes (44): 1) The 2-trade daily entry cap is deleted, 2) Grade smoothing (`fastChain.gradeSmoothing`). The edges are unchanged: A+ 0.75, A 0.68, A- 0.65, B+ 0.60, 3) HTF agree (`fastChain.htfReversal`), 4) Live lesson 10/15 13:02–13:05 CT (ES long B+ q 0.6499, sig-85e8feddd99efe46, SPY 770C, stopped at 13:04:55 for −$36), Rebased onto #22 d2053f43 (spent fix) — 13:20 CT, Replay 10/13 → 10/15 ~13:10 CT (`replay_unblock2.py` → `replay-unblock2-results.json`), unblock-2-1015 (merged; was stacked on #22 `fix/fire-bugs-live-1015`, now on main), _export() (+36 more)
 
-### Community 20 - "smc.py"
-Cohesion: 0.06
-Nodes (33): 1) The 2-trade daily entry cap is deleted, 2) Grade smoothing (`fastChain.gradeSmoothing`). The edges are unchanged: A+ 0.75, A 0.68, A- 0.65, B+ 0.60, 3) HTF agree (`fastChain.htfReversal`), 4) Live lesson 10/15 13:02–13:05 CT (ES long B+ q 0.6499, sig-85e8feddd99efe46, SPY 770C, stopped at 13:04:55 for −$36), Rebased onto #22 d2053f43 (spent fix) — 13:20 CT, Replay 10/13 → 10/15 ~13:10 CT (`replay_unblock2.py` → `replay-unblock2-results.json`), unblock-2-1015 (merged; was stacked on #22 `fix/fire-bugs-live-1015`, now on main), frame() (+25 more)
-
-### Community 21 - "sessions.ts"
+### Community 21 - "floor-props.ts"
 Cohesion: 0.03
-Nodes (109): canvasTex(), Ctx, cupTag(), drawBanner(), drawKillzoneClock(), drawManagerBook(), drawManagerCall(), drawScars() (+101 more)
+Nodes (105): canvasTex(), Ctx, cupTag(), drawBanner(), drawKillzoneClock(), drawManagerBook(), drawManagerCall(), drawScars() (+97 more)
 
 ### Community 22 - "verify-room.mjs"
 Cohesion: 0.03
 Nodes (68): argsQ, at(), atr8, bad, badEv, blind, boardTable, calNeg (+60 more)
 
 ### Community 23 - "trading-floor-tab.tsx"
-Cohesion: 0.06
-Nodes (56): openPredictAt(), BED_LAYERS, BedLayer, BedState, loadBedMutes(), loadSoundPref(), saveSoundPref(), frameIsEvent() (+48 more)
+Cohesion: 0.05
+Nodes (77): openPredictAt(), BED_LAYERS, BedLayer, BedState, loadBedMutes(), loadSoundPref(), saveSoundPref(), eventText() (+69 more)
 
 ### Community 24 - "dbguard.py"
-Cohesion: 0.12
-Nodes (15): cache_path(), CostAbort, guard(), GuardRefused, pull(), _ts(), Client, Meta (+7 more)
+Cohesion: 0.11
+Nodes (17): cache_path(), CostAbort, guard(), GuardRefused, pull(), _ts(), Client, Meta (+9 more)
 
 ### Community 25 - "floor-screens.ts"
 Cohesion: 0.09
 Nodes (76): BAND_COLOR, C, ChartSeries, clear(), CREW_COLOR, CREW_ORDER, Ctx, cuesOfFrame() (+68 more)
 
 ### Community 26 - "shadow-book.ts"
-Cohesion: 0.12
-Nodes (30): analyzeShadow(), applyRange(), bucket(), close(), etTime(), FILL_WINDOW_BARS, isTerminal(), MAX_HOLD_BARS (+22 more)
+Cohesion: 0.14
+Nodes (26): analyzeShadow(), applyRange(), bucket(), close(), etDayKey(), etTime(), FILL_WINDOW_BARS, MAX_HOLD_BARS (+18 more)
 
 ### Community 27 - "mayPlaceAfterReview"
-Cohesion: 0.07
-Nodes (45): 2026-10-06 — Merge path and standing guards, 2026-10-13 — auto-memory protocol adopted, 2026-10-13 — fireFix live set, fixed $650 debit on every grade, spreads off, gateHand desk parity, fast:geometry, 2026-10-13 — gateHand cut held on the live ask; brain whitelist; htf parity (Accuracy BLOCK on ac6c36ee), 2026-10-13 — gateHand cut: one trigger set, debit cap halved, watcher honors the desk sizeCut (Accuracy BLOCK on 5211b6e0), 2026-10-15: intraday option tickets are 0DTE ATM; 1DTE+ is swing-only; late day blocks, 2026-10-15 — restamp agents edit, never rewrite; every clone sets core.hooksPath, 2026-10-16 — Floor full screen includes the camera row (+37 more)
+Cohesion: 0.08
+Nodes (45): 2026-10-13 — auto-memory protocol adopted, 2026-10-13 — fireFix live set, fixed $650 debit on every grade, spreads off, gateHand desk parity, fast:geometry, 2026-10-13 — gateHand cut held on the live ask; brain whitelist; htf parity (Accuracy BLOCK on ac6c36ee), 2026-10-13 — gateHand cut: one trigger set, debit cap halved, watcher honors the desk sizeCut (Accuracy BLOCK on 5211b6e0), 2026-10-15: intraday option tickets are 0DTE ATM; 1DTE+ is swing-only; late day blocks, 2026-10-15 — restamp agents edit, never rewrite; every clone sets core.hooksPath, 2026-10-16 — Floor full screen includes the camera row, 2026-10-16 — Shadow brand: no purple, A+ is weight and a ring (+37 more)
 
-### Community 28 - "seats.ts"
-Cohesion: 0.04
-Nodes (151): CycleArgs, applyVoids(), calendarFor(), refreshRace(), runLiveCycle(), Situation, LadderInput, roomRungs() (+143 more)
+### Community 28 - "agents.ts"
+Cohesion: 0.03
+Nodes (120): Cap: no-trade vs step-down, Rule 1: SHADOW Δ0.7 0DTE ticket (overnight-1016 item 1), Validation (`validate_d70.py`, closed bars, all TFs 30s–1D), Rule 1: SHADOW fire lane, persist-exempt (overnight-1016 item 2), Validation (`validate_lane.py`, closed bars, all TFs 30s–1D) → `validation.md`, CycleArgs, FloorScreens, Activity (+112 more)
 
 ### Community 29 - "path-alarm.ts"
-Cohesion: 0.09
-Nodes (47): lucide-react, CopyClaudeHandoff(), LiveSessionCard(), PathAlarmBar(), buildCoachNotes(), TradingCoach(), VoiceCard(), alarmKey() (+39 more)
+Cohesion: 0.06
+Nodes (63): LiveSessionCard(), PathAlarmBar(), BookCol(), bookForSymbol(), DrawLine(), PricePathBoard(), pricePathHudLine(), pricePathVerdict() (+55 more)
 
 ### Community 30 - "verify-invest-book.mjs"
 Cohesion: 0.03
@@ -604,23 +603,23 @@ Nodes (54): again, allVti, aug, big, cap, chart, check(), clean (+46 more)
 
 ### Community 31 - "jsonResponse"
 Cohesion: 0.07
-Nodes (84): 4. Web Push (B4) — zero new dependencies, Raising alerts from the trading path, 3 · build-desk checklist "risk" item + scanner suppression, @tanstack/react-router, authorizeCronRequest(), CronAuthResult, CronRunResult, cronSecret() (+76 more)
+Nodes (76): 3 · build-desk checklist "risk" item + scanner suppression, @tanstack/react-router, authorizeCronRequest(), CronAuthResult, CronRunResult, cronSecret(), cronUserId(), envValue() (+68 more)
 
 ### Community 32 - "package.json"
 Cohesion: 0.03
 Nodes (62): pg, name, overrides, nf3, private, sideEffects, type, class-variance-authority (+54 more)
 
-### Community 33 - "live-world.ts"
-Cohesion: 0.04
-Nodes (96): Code map, Cap: no-trade vs step-down, Rule 1: SHADOW Δ0.7 0DTE ticket (overnight-1016 item 1), Validation (`validate_d70.py`, closed bars, all TFs 30s–1D), Rule 1: SHADOW fire lane, persist-exempt (overnight-1016 item 2), Validation (`validate_lane.py`, closed bars, all TFs 30s–1D) → `validation.md`, order(), raceScreenOf() (+88 more)
+### Community 33 - "room-engine.ts"
+Cohesion: 0.03
+Nodes (140): Code map, src/lib/room, execAfterCycle(), RaceScreen, pullHall(), ageOf(), applyVoids(), askShockExplain() (+132 more)
 
 ### Community 34 - "hi-alert.ts"
-Cohesion: 0.09
-Nodes (34): Delivery, barsAfter(), Call, callOf(), deliveryOf(), explainHiAlert(), gradeHiAlert(), HI_ALERT_CAP (+26 more)
+Cohesion: 0.10
+Nodes (32): Delivery, barsAfter(), Call, callOf(), deliveryOf(), explainHiAlert(), gradeHiAlert(), HI_ALERT_CAP (+24 more)
 
 ### Community 35 - "sys"
 Cohesion: 0.04
-Nodes (39): card_at(), main(), parse_issue(), render(), safe_text(), build(), evr(), key() (+31 more)
+Nodes (38): card_at(), main(), parse_issue(), render(), safe_text(), build(), evr(), key() (+30 more)
 
 ### Community 36 - "verify-predict.mjs"
 Cohesion: 0.03
@@ -634,53 +633,53 @@ Nodes (34): host(), KillWatchPanel(), go(), emit(), judgeKill(), KILL_STORE_EVEN
 Cohesion: 0.10
 Nodes (17): all, broke, clean, conceptModules, drifted, empties, moduleIds, mustAppear (+9 more)
 
-### Community 39 - "LEDGER-DESK — ONE BUILD PLAN FROM SEVEN REPORTS"
-Cohesion: 0.15
-Nodes (12): 0. COVERAGE CHECK, 1. BUILD ORDER, 3.1 ITEM 4 — holding 1 DTE past 15:30. **REFUSE AS WRITTEN.** The rh-cycle group is right and this is the clearest call in the set., 3. CONTRADICTIONS AND DANGERS, 5. WHAT CANNOT BE DONE WITH WHAT IS ON DISK, 6. THE SMALLEST SAFE FIRST WAVE, LEDGER-DESK — ONE BUILD PLAN FROM SEVEN REPORTS, The 25-item work order: one build plan (+4 more)
+### Community 39 - "smc-master.ts"
+Cohesion: 0.04
+Nodes (51): 2026-10-13 — Complete plans or watch rows; ring counts what q counts; raise-only band edges (Keaton) — branch feat/full-plan-cards, 1. Mount `ReplayReport` in the Lab section, 3. Extending the scanner pre-score with detectors (future step), 4. Replay harness — API surface for the standalone automation project, INTEGRATION-P2 — wiring instructions for the desk/scanner integrator, What shipped, all, card (+43 more)
 
-### Community 40 - "room-engine.ts"
+### Community 40 - "@tanstack/react-start"
 Cohesion: 0.05
-Nodes (73): execAfterCycle(), pullHall(), eventText(), GoalForm(), money(), OWNER_COLOR, pctSmall(), RacePanel() (+65 more)
+Nodes (46): @tanstack/react-start, zod, assertSameSiteRequest(), CrossSiteRequestError, authMiddleware, backtestSchema, biasSchema, DbRow (+38 more)
 
 ### Community 41 - "floor-scene.ts"
-Cohesion: 0.05
-Nodes (45): What exists today (checked in the code, so nothing below re-does it), HALL_LAYER, Anchor, angleLerp(), AnimKey, BALCONY, basePose(), CameraPreset (+37 more)
+Cohesion: 0.07
+Nodes (34): What exists today (checked in the code, so nothing below re-does it), HALL_LAYER, Anchor, AnimKey, BALCONY, basePose(), CameraPreset, CatMode (+26 more)
 
 ### Community 42 - "Code index"
 Cohesion: 0.04
 Nodes (46): Code index, src/components/bridge, src/components/charts, src/components/created-with-grok-banner.tsx, src/components/dashboard, src/components/desk, src/components/invest, src/components/journal (+38 more)
 
-### Community 43 - "loss-guards.ts"
-Cohesion: 0.14
-Nodes (22): bars(), ctx(), HO, opt(), P, sim(), sum(), T (+14 more)
+### Community 43 - "card-plan.ts"
+Cohesion: 0.07
+Nodes (37): 0b. UNOWNED / MULTI-CLAIMED FILES — ONE AGENT EACH, 2.1 The single plan object (item 16 / 1) — `card-plan.ts`, owner 2B, 2.2 Detectors (owner 1A), 2.3 Pipeline (owner 2A), 2.4 Canon / master (owner 2B), 2.5 Replay (owner 4), 2.6 Exec (owner 1B), 2.7 Options chain (owner 3A) and freshness / news (owner 1C) (+29 more)
 
-### Community 44 - "ladder-grade.ts"
-Cohesion: 0.23
-Nodes (11): bandFor(), gradeBook(), gradeEntry(), gradeSide(), LADDER_GRADE, LadderBand, LadderBookGrade, LadderGrade (+3 more)
+### Community 44 - "ladder.ts"
+Cohesion: 0.04
+Nodes (67): B, books, brier, brierBySession, Cell, days, fit, [hM, dM, hE, dE] (+59 more)
 
 ### Community 45 - "build-hit-odds.mjs"
 Cohesion: 0.05
 Nodes (48): BARS, byDay, cache, calib, calibration(), cards, causalDaily(), cvLambda() (+40 more)
 
-### Community 46 - "session-backtest.ts"
-Cohesion: 0.03
-Nodes (100): 3. C3 handoff — `strategyVerdict` replaces the hardcoded blake demotion, layers, plan, riskDollars(), RiskGrade, riskGradeFromScore(), riskPctForGrade(), riskPctForScore() (+92 more)
+### Community 46 - "options-swing-panel.tsx"
+Cohesion: 0.11
+Nodes (33): OptionsSwingPanel(), QuoteSheet(), SleeveBudgetBar(), usd(), verdictClass(), StateWord(), SYNAPSE_TABS, SynapseChip() (+25 more)
 
 ### Community 47 - "dependencies"
 Cohesion: 0.04
 Nodes (56): dependencies, better-auth, class-variance-authority, clsx, cmdk, date-fns, @electric-sql/pglite, @hookform/resolvers (+48 more)
 
-### Community 48 - "mcp-server.ts"
-Cohesion: 0.08
-Nodes (36): card, names, sse, Spike, attachGrokReport(), fromRow(), GROK_STATUSES, GrokReport (+28 more)
+### Community 48 - "db.ts"
+Cohesion: 0.05
+Nodes (60): [cmd, arg], rows, card, names, sse, createNeonSql(), createPgliteSql(), createSql() (+52 more)
 
 ### Community 49 - "os"
-Cohesion: 0.04
-Nodes (63): day_dirs(), dir_size(), enforce_retention(), main(), load_bars(), main(), run(), base() (+55 more)
+Cohesion: 0.05
+Nodes (51): day_dirs(), dir_size(), enforce_retention(), main(), load_bars(), main(), run(), globex_open() (+43 more)
 
 ### Community 50 - "setup-chart-panel.tsx"
-Cohesion: 0.06
-Nodes (45): fails, T0, ChartLegend(), GROUPS, Mark, Swatch(), Cell(), ExpectedPath() (+37 more)
+Cohesion: 0.05
+Nodes (67): plan, ChartLegend(), GROUPS, Mark, Swatch(), EntryTriggerPanel(), PATH_BANDS, pendingFillToast() (+59 more)
 
 ### Community 51 - "advisor.ts"
 Cohesion: 0.08
@@ -703,8 +702,8 @@ Cohesion: 0.06
 Nodes (37): ALL_YEARS, anyhour, argv, atrAt(), atrCache, BARS, BASE, chosen (+29 more)
 
 ### Community 56 - "goal.ts"
-Cohesion: 0.05
-Nodes (64): Rung, arrivalPmf(), bisect(), Cell, Collision, collisions(), contractsFor(), dateOf() (+56 more)
+Cohesion: 0.07
+Nodes (48): Rung, arrivalPmf(), bisect(), Cell, Collision, collisions(), contractsFor(), dateOf() (+40 more)
 
 ### Community 57 - "grok-advisor-replay.mts"
 Cohesion: 0.07
@@ -712,19 +711,19 @@ Nodes (32): ALL, bookAt(), CAP, cardOf(), DRY, est, EV, jobs (+24 more)
 
 ### Community 58 - "policy.ts"
 Cohesion: 0.07
-Nodes (47): 1. A figure comes from a page, with a date, 2. Check it by machine, not by confidence, 3. Arithmetic runs in code, 4. Verify the verifier, 5. Claims about an edge, 6. What gets said, 7. Skills installed on this machine: what each may do here, Desk accuracy (+39 more)
+Nodes (48): 1. A figure comes from a page, with a date, 2. Check it by machine, not by confidence, 3. Arithmetic runs in code, 4. Verify the verifier, 5. Claims about an edge, 6. What gets said, 7. Skills installed on this machine: what each may do here, Desk accuracy (+40 more)
 
 ### Community 59 - "rh-autofire.ts"
-Cohesion: 0.08
-Nodes (45): maskAccount(), num(), RH_AGENTIC_DESK_READ, RH_DESK_ACCOUNT_SNAPSHOT, rhAccountFromPortfolio(), LATE_PNL_LIMIT_SLIP, RH_ALLOWED_OFFSETS, RH_BP_MAX_AGE_MS (+37 more)
+Cohesion: 0.06
+Nodes (61): 2026-10-06 — Merge path and standing guards, maskAccount(), num(), RH_AGENTIC_DESK_READ, RH_DESK_ACCOUNT_SNAPSHOT, rhAccountFromPortfolio(), contractsForScore(), evaluateRhAutofireGates() (+53 more)
 
 ### Community 60 - "hi-alert-brain.ts"
-Cohesion: 0.16
-Nodes (30): hhmm(), recordEvents(), remember(), seenLately(), fuelBrains(), noteNerve(), learnCrewYears(), absorbAtlas() (+22 more)
+Cohesion: 0.14
+Nodes (26): hhmm(), recordEvents(), remember(), seenLately(), CREW_STUDY, CrewHalf, CrewPerson, learnCrewYears() (+18 more)
 
 ### Community 61 - "cases.ts"
-Cohesion: 0.04
-Nodes (60): all, card, dayChangePct(), deskAt(), history, rows, t0, dayChangePct() (+52 more)
+Cohesion: 0.06
+Nodes (46): dayChangePct(), dayKey(), history, rows, top, argv, HIST, rows (+38 more)
 
 ### Community 62 - "scripts"
 Cohesion: 0.04
@@ -739,12 +738,12 @@ Cohesion: 0.10
 Nodes (31): aligned(), assert_figure(), atr(), bear_structure_before(), et(), fig(), find_against(), find_breakout() (+23 more)
 
 ### Community 65 - ".tick"
-Cohesion: 0.14
-Nodes (5): ambientFor(), etHourOf(), smoothstep(), wingPose(), FloorLight
+Cohesion: 0.11
+Nodes (9): ambientFor(), angleLerp(), Cat, damp(), etHourOf(), smoothstep(), wingPose(), yawTo() (+1 more)
 
 ### Community 66 - "verify-setup-anticipation.mjs"
 Cohesion: 0.05
-Nodes (48): aArr, aDsp, all, armedShort, arrPrinted, aSweep, awaitedAll, bare (+40 more)
+Nodes (41): aArr, aDsp, all, armedShort, arrPrinted, aSweep, awaitedAll, bare (+33 more)
 
 ### Community 67 - "apex-sim-panel.tsx"
 Cohesion: 0.07
@@ -755,24 +754,24 @@ Cohesion: 0.05
 Nodes (41): badModel, base, board, candles, cheap, cheapM, check(), closed (+33 more)
 
 ### Community 69 - "store.ts"
-Cohesion: 0.14
-Nodes (36): InvestEntry, isDate(), order(), previewSale(), replay(), appendInvestLedger, LedgerPull, listInvestLedger (+28 more)
+Cohesion: 0.09
+Nodes (54): addDays(), anniversary(), BuyEntry, BuySource, buyWashWarning(), DividendEntry, EntryBase, InvestEntry (+46 more)
 
 ### Community 70 - "engine.ts"
-Cohesion: 0.03
-Nodes (90): all, args, book, chunk(), days, args, at(), B (+82 more)
+Cohesion: 0.04
+Nodes (84): all, args, book, chunk(), days, args, at(), B (+76 more)
 
 ### Community 71 - "capture-history.mjs"
 Cohesion: 0.05
 Nodes (29): argv, bars, counts, done, fetchMonth(), fetchMonthOnce(), INTERVAL_MIN, iso() (+21 more)
 
 ### Community 72 - "rh-dispatch.ts"
-Cohesion: 0.03
-Nodes (95): Arm and kill switch, Before it is switched on, It cannot open — four independent layers, One wick, one close, Stale or synthetic feed, Still missing, The desk job: the close does not need a chat open (2026-10-08, ITEM 19), What it closes (+87 more)
+Cohesion: 0.05
+Nodes (50): It cannot open — four independent layers, contractId(), etParts(), ids, liveExpiry(), OptionMark, readOptionMarks(), tooling() (+42 more)
 
 ### Community 73 - "options-desk.ts"
-Cohesion: 0.04
-Nodes (66): confidenceFloorFor(), contractsAfterEvent(), rhSizeCutContracts(), LessonCtx, etfFromFuture(), latePnlCheck(), latePnlPendingOk(), ArrayRead (+58 more)
+Cohesion: 0.05
+Nodes (57): rhSizeCutContracts(), etfFromFuture(), ArrayRead, ArrayState, brakeIsClock(), CHAIN_MAX_AGE_MS, ContractAim, contractsWithinRisk() (+49 more)
 
 ### Community 74 - "databento_live_gateway.py"
 Cohesion: 0.06
@@ -783,16 +782,16 @@ Cohesion: 0.07
 Nodes (43): addProposal(), addSuggestion(), ArrayLite, atr(), BAND_ORDER, bandAtLeast(), Bear15Gap, budget (+35 more)
 
 ### Community 76 - "FloorSound"
-Cohesion: 0.15
-Nodes (4): FloorEvent, FloorSound, loadCast(), saveBedMutes()
+Cohesion: 0.12
+Nodes (9): FloorEvent, englishVoices(), FloorSound, loadCast(), saveBedMutes(), saveCast(), isNaturalVoice(), setVoiceQuality() (+1 more)
 
-### Community 77 - "OhlcBar"
+### Community 77 - "build-desk.ts"
 Cohesion: 0.03
-Nodes (119): runawayPrice, stoppedPrice, store, T0, aggregateBars(), frontQuarterly(), MONTH_CODE, thirdFriday() (+111 more)
+Nodes (131): Accuracy review fixes (reviews/2026-10-15-deep-audit-pr19.md), Per item, withBudget(), hasDatabentoKey(), quoteFromDatabentoSeries(), budgetedLeg(), BudgetLeg, DESK_BUDGET_MS (+123 more)
 
 ### Community 78 - "ref_node_assert"
 Cohesion: 0.03
-Nodes (56): #7 gates (gates.log 4,784 rows, cards.log 4,081 strategy polls, 10/13–10/15), tsx, ms(), seed(), base, card, card, card (+48 more)
+Nodes (54): #7 gates (gates.log 4,784 rows, cards.log 4,081 strategy polls, 10/13–10/15), tsx, base, card, card, card, T0, quiet (+46 more)
 
 ### Community 79 - "live-types.ts"
 Cohesion: 0.06
@@ -814,25 +813,25 @@ Nodes (22): bake(), _bake_mesh(), _build_bvh(), build_floors(), build_walls(), c
 Cohesion: 0.04
 Nodes (64): armed, armedCall, beAfter, beBefore, beRunning, dispatchIntact, dispatchPlan(), dispatchStopped (+56 more)
 
-### Community 84 - "manager-feed.ts"
-Cohesion: 0.06
-Nodes (47): Manager feed → live loop (Design Atelier, Keaton-approved 2026-10-06), verifyManagerLiveLoop(), ArmSnap, baseSnaps(), buildState(), CallAction, CallSide, CloseReason (+39 more)
+### Community 84 - "manager-room-feed.ts"
+Cohesion: 0.08
+Nodes (32): Manager feed → live loop (Design Atelier, Keaton-approved 2026-10-06), Risk envelope (Keaton 2026-10-06), The cycle (Keaton 2026-10-07), LiveRead, ManagerRhAccount, RhConnectorAccountRow, RhConnectorPortfolio, ManagerRoomStateAgree (+24 more)
 
 ### Community 85 - "verify-rh-desk-job.mjs"
-Cohesion: 0.06
-Nodes (12): NOW, card(), livePos, manager(), openOrder, sellCloseOrder, TEN, card() (+4 more)
+Cohesion: 0.11
+Nodes (6): card(), livePos, manager(), openOrder, sellCloseOrder, TEN
 
-### Community 86 - "options-swing-panel.tsx"
-Cohesion: 0.04
-Nodes (90): Countdown(), EntryHero(), OptionsSwingPanel(), QuoteSheet(), SleeveBudgetBar(), usd(), verdictClass(), Plain() (+82 more)
+### Community 86 - "session-hud.tsx"
+Cohesion: 0.05
+Nodes (83): Countdown(), EntryHero(), countdown(), NewsChip(), Plain(), PlainToggle(), usePlainEnglish(), usePlainify() (+75 more)
 
 ### Community 87 - "paper-backfill.ts"
 Cohesion: 0.09
-Nodes (40): Contract notes (D1), D1 — what was actually broken, Files, Wiring step 1 — backfill on login / on mount when signed in, Wiring step 2 — the "not yet saved" badge, Sql, backfillPaperTrades, BackfillPaperTradesInput (+32 more)
+Nodes (40): Contract notes (D1), D1 — what was actually broken, Files, Wiring step 1 — backfill on login / on mount when signed in, Wiring step 2 — the "not yet saved" badge, backfillPaperTrades, BackfillPaperTradesInput, backfillSchema (+32 more)
 
-### Community 88 - "smc-canon.ts"
-Cohesion: 0.03
-Nodes (100): bar(), bearNarrative, book, clock, provFixture(), T0, tape(), LogMode (+92 more)
+### Community 88 - "session-backtest.ts"
+Cohesion: 0.04
+Nodes (88): LogMode, AnalysisCard(), BiasPill(), ChatMessage, downloadDataUrl(), QUICK, Role, TradezellaChat() (+80 more)
 
 ### Community 89 - "spoken-form.ts"
 Cohesion: 0.09
@@ -851,20 +850,20 @@ Cohesion: 0.19
 Nodes (16): grokCrossCheck(), firstJson(), cache, CALENDAR_NEAR_MIN, calendarRowNear(), explainShock(), explainShockCached(), inflight (+8 more)
 
 ### Community 93 - "INTEGRATION-D — Phase C (evidence)"
-Cohesion: 0.25
-Nodes (7): 1. The migration (0008), 4. C4 — no new instruments, 5. What the panel gained, 6. Verification, 7. Known limits, INTEGRATION-D — Phase C (evidence), The one thing that matters
+Cohesion: 0.20
+Nodes (9): 1. The migration (0008), 2. Wiring the writers — **the integrator owns this**, 4. C4 — no new instruments, 5. What the panel gained, 6. Verification, 7. Known limits, INTEGRATION-D — Phase C (evidence), The one thing that matters (+1 more)
 
 ### Community 94 - "prediction-market-feed.ts"
 Cohesion: 0.07
 Nodes (42): createMeadFeed(), devBuild(), IDLE, MeadFeed, MeadFeedOptions, meadStateFrom(), BoardGame, League (+34 more)
 
 ### Community 95 - "live_trades.py"
-Cohesion: 0.09
-Nodes (26): Blocker: the box cannot open a Databento Live socket, bars_from_trades(), ClosedBar, _Lane, _Open, session_of(), side_char(), TradeBarBuilder (+18 more)
+Cohesion: 0.06
+Nodes (38): Blocker: the box cannot open a Databento Live socket, bars_from_trades(), ClosedBar, _Lane, _Open, session_of(), side_char(), TradeBarBuilder (+30 more)
 
-### Community 96 - "watcher-fills.test.mjs"
-Cohesion: 0.18
-Nodes (6): base, deps, EXIT, FILLED, MIGS, opened
+### Community 96 - "databento.ts"
+Cohesion: 0.17
+Nodes (26): aggregateBars(), frontQuarterly(), MONTH_CODE, thirdFriday(), authHeader(), continuous(), contractSymbol(), daysFor() (+18 more)
 
 ### Community 97 - "mead-screens.ts"
 Cohesion: 0.14
@@ -875,36 +874,36 @@ Cohesion: 0.10
 Nodes (32): a, call, orders, pnl, put, rows, total, trips (+24 more)
 
 ### Community 99 - "verify-desk-enhancements.mjs"
-Cohesion: 0.09
-Nodes (19): agree, agreeing, blind, card, check(), clash, clashing, clock (+11 more)
+Cohesion: 0.07
+Nodes (25): agree, agreeing, blind, card, check(), clash, clashing, clock (+17 more)
 
 ### Community 100 - "floor-voice.ts"
-Cohesion: 0.13
-Nodes (21): clamp(), CREW, digitsHeld(), FEMALE_NAMES, forTheEar(), hash01(), MALE_NAMES, NATURAL_SHIFT (+13 more)
+Cohesion: 0.06
+Nodes (44): again, cast, deskVoices, installed, jax, malesOnly, raid, said (+36 more)
 
 ### Community 101 - "apex-sim.ts"
 Cohesion: 0.07
 Nodes (38): ContractKey, accountCloseDay(), accountOpenDay(), accountTrade(), APEX_EVAL_DAYS, ApexContractSizing, ApexMechanic, ApexSimArmStats (+30 more)
 
 ### Community 102 - "sweep-regimes.mjs"
-Cohesion: 0.25
-Nodes (7): 2. Wiring the writers — **the integrator owns this**, H, regime(), rows, VARIANTS, yearOf(), YEARS
+Cohesion: 0.33
+Nodes (5): H, rows, VARIANTS, yearOf(), YEARS
 
-### Community 103 - "entry-trigger.ts"
-Cohesion: 0.08
-Nodes (31): plan, short, T0, etTime(), OUTCOME_LABEL, TakeMomentsPanel(), MANAGEMENT_EVIDENCE, EntryTier (+23 more)
+### Community 103 - "smc-shared.test.mjs"
+Cohesion: 0.10
+Nodes (20): Agreement data (committed files only), SMC shared detectors — audit (2026-10-13, branch feat/smc-shared-detectors), What this branch changes, bar(), bearNarrative, book, clock, provFixture() (+12 more)
 
 ### Community 104 - "order-intent.ts"
 Cohesion: 0.04
-Nodes (77): E1 — `OrderIntent`, E4 — shadow mode (records; sends nothing), INTEGRATION-E — D1 (one record) + E1 (order parity) + E4 (shadow log), Verified (real PGLite, `migrations/*.sql` 0001→0009 applied in order), autofireEnabled(), autofireInput, AutofireResult, boolEnv() (+69 more)
+Nodes (88): E1 — `OrderIntent`, E4 — shadow mode (records; sends nothing), INTEGRATION-E — D1 (one record) + E1 (order parity) + E4 (shadow log), Verified (real PGLite, `migrations/*.sql` 0001→0009 applied in order), autofireEnabled(), autofireInput, AutofireResult, boolEnv() (+80 more)
 
 ### Community 105 - "auth/server.ts"
 Cohesion: 0.11
 Nodes (16): emailAndPasswordEnabled, emailAndPasswordOptions, signUpOpen, GROK_ISSUER_DEFAULT, PREVIEW_ALLOWED_HOSTS, PREVIEW_CLIENT_ID, PREVIEW_CLIENT_SECRET, auth (+8 more)
 
 ### Community 106 - "journal/analytics.ts"
-Cohesion: 0.12
-Nodes (32): best(), Bucket, bucketOf(), buildAnalytics(), buildEquityCurve(), buildReadout(), buildRegimeMatrix(), byPrescore() (+24 more)
+Cohesion: 0.10
+Nodes (37): best(), Bucket, bucketOf(), buildAnalytics(), buildEquityCurve(), buildReadout(), buildRegimeMatrix(), byPrescore() (+29 more)
 
 ### Community 107 - "verify-invest.mjs"
 Cohesion: 0.06
@@ -923,8 +922,8 @@ Cohesion: 0.10
 Nodes (29): leg(), main(), pnl(), price(), rv20(), bs(), build(), ncdf() (+21 more)
 
 ### Community 111 - "discretion-memory.ts"
-Cohesion: 0.09
-Nodes (33): add(), Bucket, CI_ALPHA, emptyBucket(), ENTRY_EVIDENCE, entryEvidenceLine(), FeatureLift, featureLifts() (+25 more)
+Cohesion: 0.10
+Nodes (33): add(), Bucket, buildScorecard(), CI_ALPHA, decidedN(), discretionDigest(), emptyBucket(), ENTRY_EVIDENCE (+25 more)
 
 ### Community 112 - "box"
 Cohesion: 0.11
@@ -935,8 +934,8 @@ Cohesion: 0.10
 Nodes (15): BARS, curves(), DIST, fills, H, IS_YEARS, median(), NY_AM (+7 more)
 
 ### Community 114 - "trend_paper.py"
-Cohesion: 0.11
-Nodes (23): main(), role_url(), close(), context(), fetch(), history(), load_state(), log() (+15 more)
+Cohesion: 0.08
+Nodes (33): base(), card(), last_event(), main(), mtime(), pid_alive(), proc_running(), push() (+25 more)
 
 ### Community 115 - "exit-safety.ts"
 Cohesion: 0.10
@@ -948,63 +947,63 @@ Nodes (26): at(), body, db, iCas, iDue, iFeed, iLease, imports (+18 more)
 
 ### Community 117 - "measure-model-claims.mjs"
 Cohesion: 0.08
-Nodes (23): BARS, bucket(), claim(), claims, clustered(), clusteredDiff(), H, IDX (+15 more)
+Nodes (17): BARS, claims, H, IDX, IS_YEARS, mainSweepAt(), MIN_OBJECTIVE, OOS_YEARS (+9 more)
 
-### Community 118 - "ticket-facts.ts"
-Cohesion: 0.11
-Nodes (30): BrainWord(), BookFacts(), ChartMarks(), counterClass(), Fact(), FourFactsBoard(), wordClass(), Conditions() (+22 more)
+### Community 118 - "option-ticket.tsx"
+Cohesion: 0.21
+Nodes (14): Conditions(), COUNTER_TONE, CounterChip(), OptionTicket(), pickCard(), Row(), usd(), LessonCtx (+6 more)
 
 ### Community 119 - "trading/scanner.ts"
-Cohesion: 0.02
-Nodes (194): 2026-10-13 — Complete plans or watch rows; ring counts what q counts; raise-only band edges (Keaton) — branch feat/full-plan-cards, Locator, Agreement data (committed files only), Concept table (✗ = disagreement before this branch), SMC shared detectors — audit (2026-10-13, branch feat/smc-shared-detectors), What this branch changes, 0b. UNOWNED / MULTI-CLAIMED FILES — ONE AGENT EACH, 2.1 The single plan object (item 16 / 1) — `card-plan.ts`, owner 2B (+186 more)
+Cohesion: 0.05
+Nodes (66): A3 — one scorer, 2. Swing-based SMT — wire into build-desk, order(), LtfArm, Pool, armingRaid, ownTemplateMissing(), assessConditions() (+58 more)
 
-### Community 120 - "@tanstack/react-start"
-Cohesion: 0.04
-Nodes (78): RFC-8188, RFC-8291, Per-user data (server-side — mandatory), @tanstack/react-start, zod, enablePushAlerts(), EnableResult, keyToBase64Url() (+70 more)
+### Community 120 - "getSql"
+Cohesion: 0.06
+Nodes (60): RFC-8188, RFC-8291, Database (server-only), Env vars — do **not** create a `.env` file, Migrations, Neon Postgres, Preview ↔ production parity, 4. Web Push (B4) — zero new dependencies (+52 more)
 
 ### Community 121 - "log-trade.mjs"
 Cohesion: 0.07
 Nodes (25): { attribution, lesson }, contracts, doc, entryFill, exitFill, exitReason, expectation, f (+17 more)
 
-### Community 122 - "spot-cross.ts"
-Cohesion: 0.11
-Nodes (17): T0, ALIGN_MAX_GAP_SEC, alignRatio(), CrossBook, crossBoth(), crossProxy(), CrossRead, DEFAULT_RATIO (+9 more)
+### Community 122 - "OhlcBar"
+Cohesion: 0.05
+Nodes (43): T0, BacktestLayers, FilledMinute, prints, ALIGN_MAX_GAP_SEC, alignRatio(), CrossBook, crossBoth() (+35 more)
 
-### Community 123 - "verify-floor-voice.mjs"
-Cohesion: 0.10
-Nodes (17): again, cast, deskVoices, installed, jax, raid, said, scene (+9 more)
+### Community 123 - "fix1016.ts"
+Cohesion: 0.13
+Nodes (21): fix1016 — short post-mortem 2026-10-16 (Keaton-approved fixes 1–8, 10), Proof that live fires are unchanged at the shadow default, amdRetest(), Anchor, bandRank(), BANDS, chaseEntry(), chaseFrom() (+13 more)
 
-### Community 125 - "chart-timeframes.ts"
+### Community 125 - ".follow"
 Cohesion: 0.14
-Nodes (19): fails, m15, minute, autoTf(), AutoTfInput, AutoTfRead, CHART_TFS, DEFAULT_TF (+11 more)
+Nodes (5): A. Navigation and interactivity, Run 6: view it (Track A), screenLabel(), seeThrough(), inHall()
 
 ### Community 126 - "hall-lite.ts"
 Cohesion: 0.08
 Nodes (48): PredictTabProps, HALL_PULL_BUDGET_MS, HallDeps, lastGaps, LIVE, loadHallBoard(), readHallRecord(), scannerRows() (+40 more)
 
-### Community 127 - "gate.py"
-Cohesion: 0.07
-Nodes (10): noise_z(), OrderIntent, classify(), _discretion(), main(), _px(), ResearchFacts, write_note() (+2 more)
+### Community 127 - "fills.py"
+Cohesion: 0.06
+Nodes (19): Base, _engine(), latency_ms(), mark_filled(), mark_sent(), open_db(), record(), slippage_report() (+11 more)
 
 ### Community 128 - "analytics-panel.tsx"
-Cohesion: 0.20
-Nodes (24): AnalyticsPanel(), BookCoverage(), BucketTable(), EquitySpark(), expCls(), kzLabel(), MatrixValue(), Mode (+16 more)
+Cohesion: 0.30
+Nodes (19): AnalyticsPanel(), BookCoverage(), BucketTable(), EquitySpark(), expCls(), kzLabel(), MatrixValue(), Mode (+11 more)
 
 ### Community 129 - "time"
 Cohesion: 0.11
 Nodes (23): build(), changed(), context(), gbin(), graph(), install_hook(), last_decisions(), post_commit() (+15 more)
 
-### Community 130 - "react"
-Cohesion: 0.09
-Nodes (48): react, recharts, AplusOps(), BiasPill(), EngineData, fmt(), Kv(), Section() (+40 more)
+### Community 130 - "cn"
+Cohesion: 0.04
+Nodes (116): lucide-react, react, recharts, ago(), BridgeStatus(), DOT, Health, LABEL (+108 more)
 
 ### Community 131 - "direction-book.py"
 Cohesion: 0.08
 Nodes (32): broken_zone(), card(), closed_series(), next_pool(), prep(), q0_of(), retest(), run() (+24 more)
 
 ### Community 132 - "mtf-context.ts"
-Cohesion: 0.02
-Nodes (147): 2026-10-13 13:07 CT — LTF kills void on reclaim / age (both sides scored every poll), P0 (added 10:33 ET, Keaton's live case): ES long against an LTF reversal (FIXED), Behaviour that does change, Every-TF closes live + LTF inversion (2026-10-17), Known, not fixed here, Part A (backtest): nothing passed, so no new setup is wired to fire, Proof that nothing loosened, What ships (+139 more)
+Cohesion: 0.03
+Nodes (93): 2026-10-13 13:07 CT — LTF kills void on reclaim / age (both sides scored every poll), P0 (added 10:33 ET, Keaton's live case): ES long against an LTF reversal (FIXED), Behaviour that does change, Bar, grid, out, [file, sym = "MNQ", side = "short", day = "2026-10-14", from = "09:40", to = "10:07"], m1all (+85 more)
 
 ### Community 133 - "verify-news-ipo.mjs"
 Cohesion: 0.07
@@ -1043,8 +1042,8 @@ Cohesion: 0.11
 Nodes (23): BAND, BARS, baseFills, cards, clusteredMean(), gate, H, halves() (+15 more)
 
 ### Community 142 - "verify-live-talk.mjs"
-Cohesion: 0.07
-Nodes (30): BASE, book(), clockAt(), CREW5, MIN, mkMinds(), mkWorld(), NEEDS (+22 more)
+Cohesion: 0.11
+Nodes (21): at(), BASE, clockAt(), CREW5, HALL_IDS, hallBoard(), legal(), levelsFor() (+13 more)
 
 ### Community 143 - "verify-attestation.mjs"
 Cohesion: 0.07
@@ -1070,9 +1069,9 @@ Nodes (24): Grok suggestion cards + proposals (follow-up on #45), Replay 10/12�
 Cohesion: 0.14
 Nodes (19): buildScale(), LearnFigure(), placeLevelLabels(), Scale, toneColor(), FigureBar, FigureMark, FIGURES (+11 more)
 
-### Community 149 - "build-desk.ts"
-Cohesion: 0.02
-Nodes (145): 2026-10-16 — Shadow panel and approved desk/Floor UI, display only, Accuracy review fixes (reviews/2026-10-15-deep-audit-pr19.md), Deep audit 2026-10-15 — fixes (branch fix/deep-audit-1015, base main c3e60bc3), Out of scope in this PR (explicit), Per item, Replay (`replay.py <unix_ts>` → `replay.json`; numbers below are cut at the 5b5153d7 commit time, ts 1792074565), Multi-TF every-close audit (#19), d (+137 more)
+### Community 149 - "buildTradingDesk"
+Cohesion: 0.05
+Nodes (71): Multi-TF every-close audit (#19), bars(), ctx(), HO, opt(), P, sim(), sum() (+63 more)
 
 ### Community 150 - "render.py"
 Cohesion: 0.10
@@ -1083,8 +1082,8 @@ Cohesion: 0.09
 Nodes (23): arr, bars, base, bd, c, card, chart, check() (+15 more)
 
 ### Community 152 - "Avatar"
-Cohesion: 0.10
-Nodes (8): Bell, Confetti, drawEmote(), EmoteKind, textSprite(), TicketFlight, V3, Avatar
+Cohesion: 0.09
+Nodes (9): Bell, Confetti, drawEmote(), EmoteKind, textSprite(), TicketFlight, V3, Avatar (+1 more)
 
 ### Community 153 - "live-voices-race.ts"
 Cohesion: 0.06
@@ -1099,8 +1098,8 @@ Cohesion: 0.05
 Nodes (48): three, HallOptions, HallScreen, LINES, MeadHall, MeadMood, MOOD, NPC_LOOK (+40 more)
 
 ### Community 156 - "shadow-book-panel.tsx"
-Cohesion: 0.26
-Nodes (18): liveR(), px(), ReasonRow(), Row(), ShadowBookPanel(), statusTone(), Totals(), StripRow (+10 more)
+Cohesion: 0.23
+Nodes (17): liveR(), px(), ReasonRow(), Row(), ShadowBookPanel(), statusTone(), Totals(), StripRow (+9 more)
 
 ### Community 157 - "measure-inducement-news.mjs"
 Cohesion: 0.09
@@ -1118,21 +1117,21 @@ Nodes (12): BASELINE, failed, files, fixed, knownRed, only, ROOT, SCRIPTS (+4 mo
 Cohesion: 0.13
 Nodes (24): assertSafePlanWrite(), floorProblems(), git(), gitShow(), isZero(), main(), PLAN_FILES, planWriteProblems() (+16 more)
 
-### Community 161 - "replay-drill.ts"
-Cohesion: 0.06
-Nodes (49): ET_DAY, History(), KZ, Level, loadStore(), MUST_ORDER, Progress(), STATUS_STYLE (+41 more)
+### Community 161 - "replay-drill.tsx"
+Cohesion: 0.09
+Nodes (27): ET_DAY, History(), KZ, Level, MUST_ORDER, OutcomeCell(), Progress(), signedR() (+19 more)
 
 ### Community 162 - "snapshot.ts"
-Cohesion: 0.08
-Nodes (34): frames, GOAL, league, RICH, without, withSeats, db, m (+26 more)
+Cohesion: 0.10
+Nodes (30): frames, GOAL, league, RICH, without, withSeats, afterPush(), freshPushMemory() (+22 more)
 
 ### Community 163 - "capture-signals.mjs"
 Cohesion: 0.12
 Nodes (17): argv, atrAt(), CHUNK, H, HIST, layerIds(), LIMIT, medianVol() (+9 more)
 
 ### Community 164 - "manager-account.ts"
-Cohesion: 0.11
-Nodes (20): verifyManagerAccount(), LiveRead, canFillRhEnvelope(), DEFAULT_MANAGER_ROOM_ACCOUNT, managerAccountLine(), ManagerRhAccount, managerRhAccountFromConnector(), ManagerRoomStateAccount (+12 more)
+Cohesion: 0.08
+Nodes (24): verifyManagerAccount(), verifyManagerLiveLoop(), ARMED_FLAGS, FUNDED, KEATON_LIVE, MANAGER_OK, NOW, QUALIFIED (+16 more)
 
 ### Community 165 - "hit-odds.ts"
 Cohesion: 0.11
@@ -1142,9 +1141,9 @@ Nodes (23): ALL_FEATURES, b(), clamp(), CONTINUOUS, FEATURE_LABEL, FeatureKey, F
 Cohesion: 0.09
 Nodes (20): base, changed, check(), d1, daily, down, earlier, et() (+12 more)
 
-### Community 167 - "db.ts"
+### Community 167 - "rh-mcp.ts"
 Cohesion: 0.05
-Nodes (62): 3.2 ITEM 19 — unattended live closing. **The job already exists AND IT CAN OPEN, NOT ONLY CLOSE.** This is the single most dangerous standing fact in the whole set and it is live right now., @electric-sql/pglite, [cmd, arg], rows, key, RFC-8292, privateKey, publicKey (+54 more)
+Nodes (73): 3.2 ITEM 19 — unattended live closing. **The job already exists AND IT CAN OPEN, NOT ONLY CLOSE.** This is the single most dangerous standing fact in the whole set and it is live right now., Where the Robinhood refresh token actually lives, Per-user data (server-side — mandatory), @electric-sql/pglite, key, RFC-8292, privateKey, publicKey (+65 more)
 
 ### Community 168 - "devDependencies"
 Cohesion: 0.09
@@ -1179,20 +1178,20 @@ Cohesion: 0.10
 Nodes (19): bar(), bars, behind, check(), dead, draw, es, fresh (+11 more)
 
 ### Community 176 - "invest-firm.ts"
-Cohesion: 0.08
-Nodes (47): DESK_WATCH, STAGE, WATCH_CLS, dossierFor(), durabilityCapturedAt(), profilesCapturedAt(), addDays(), DOC (+39 more)
-
-### Community 177 - "test_ff.py"
 Cohesion: 0.06
-Nodes (44): symbol_map(), fetch(), next_print(), normalize(), parse_num(), print_window(), _read_json(), _save_meta() (+36 more)
+Nodes (65): DESK_WATCH, STAGE, WATCH_CLS, Fact(), LongBoard(), SLEEVE_LABEL, stateClass(), durabilityCapturedAt() (+57 more)
 
-### Community 178 - "ladder.ts"
-Cohesion: 0.03
-Nodes (185): sessionsOf(), B, books, brier, brierBySession, Cell, days, fit (+177 more)
+### Community 177 - "json"
+Cohesion: 0.05
+Nodes (35): connect(), _on_message(), parse_quote(), fetch(), cached(), next_print(), normalize(), parse_num() (+27 more)
 
-### Community 179 - "profit-path.ts"
-Cohesion: 0.03
-Nodes (95): IncomeGauge(), pct(), ProfitPathPanel(), Tile(), toGraded(), DisciplinePanel(), money(), SplitCell() (+87 more)
+### Community 178 - "premarket-map.ts"
+Cohesion: 0.04
+Nodes (128): await_fs(), dayRead(), T, yahoo(), at(), B, base, bt (+120 more)
+
+### Community 179 - "smc-canon.ts"
+Cohesion: 0.02
+Nodes (164): Applying it (gated — not automatic), Band recalibration — making A+ reachable and meaningful, Needs (owner split), The method, The problem, Why it's co-firing, not dead components, args, bandCount (+156 more)
 
 ### Community 180 - "verify-mead-hall.mjs"
 Cohesion: 0.06
@@ -1206,25 +1205,25 @@ Nodes (24): arr(), biasCls(), BiasSection(), Block(), CandidateCard(), Chip(), D
 Cohesion: 0.12
 Nodes (14): first(), bookOf(), clockAt(), drain(), HALL_IDS, hallBoard(), legal(), mkWorld() (+6 more)
 
-### Community 183 - "verify-trade-plan.mjs"
-Cohesion: 0.15
-Nodes (9): bars, behind, far, farScale, long, noRaid, scale, short (+1 more)
+### Community 183 - "Dress"
+Cohesion: 0.18
+Nodes (5): build(), Dress, Rx(), Ry(), Rz()
 
 ### Community 184 - "month-contract.ts"
 Cohesion: 0.11
 Nodes (21): bad, early, good, small, stay, two, up, clamp() (+13 more)
 
 ### Community 185 - "crew-year-backtest.py"
-Cohesion: 0.10
-Nodes (24): build(), Dress, Rx(), Ry(), Rz(), atr_at(), Book, choose_target() (+16 more)
+Cohesion: 0.21
+Nodes (19): atr_at(), Book, choose_target(), collect(), day_key(), et(), find_flaws(), half() (+11 more)
 
 ### Community 186 - "claude-server.ts"
-Cohesion: 0.05
-Nodes (64): RFC-4180, anthropicKey(), askDeskCoach, askDeskDiscuss, buildLoopContext(), buildUserMessage(), callClaude(), callClaudeWithSearch() (+56 more)
+Cohesion: 0.13
+Nodes (29): anthropicKey(), askDeskCoach, askDeskDiscuss, buildLoopContext(), buildUserMessage(), callClaude(), callClaudeWithSearch(), callGrok() (+21 more)
 
-### Community 187 - "ManagerFeed"
-Cohesion: 0.11
-Nodes (12): drawBubble(), drawPlate(), makeBubble(), makePlate(), makeTag(), ManagerAvatar, mat(), MOOD_GLOW (+4 more)
+### Community 187 - "floor-proto-avatars.ts"
+Cohesion: 0.12
+Nodes (12): damp(), drawBubble(), drawPlate(), makeBubble(), makePlate(), makeTag(), ManagerAvatar, mat() (+4 more)
 
 ### Community 188 - "preview-glb.mjs"
 Cohesion: 0.06
@@ -1235,8 +1234,8 @@ Cohesion: 0.09
 Nodes (20): call(), fn(), ALL_LINES, allowedNumbers(), board0, boardD, boardNo, build() (+12 more)
 
 ### Community 190 - "learning.ts"
-Cohesion: 0.12
-Nodes (35): snapNotVoided(), allGraded(), appliedCalibration(), bandEdgeMoves(), DDL, DIR_HORIZONS, DIR_RIGHT_ATR, DirGrade (+27 more)
+Cohesion: 0.11
+Nodes (24): DDL, DIR_HORIZONS, DIR_RIGHT_ATR, DirGrade, FactorLift, failureMode(), GOOD_BANDS, gradeDirection() (+16 more)
 
 ### Community 191 - "memory.py"
 Cohesion: 0.12
@@ -1270,13 +1269,13 @@ Nodes (23): appendVoid(), ensureAnnotations(), notExcluded(), bandReport(), Band
 Cohesion: 0.12
 Nodes (44): subjectOf(), HallRowLite, exMead(), AT_BAR, AT_JUMBO, AT_TABLE, bandOf(), bestNewsLink() (+36 more)
 
-### Community 199 - "getSql"
-Cohesion: 0.04
-Nodes (78): Database (server-only), Env vars — do **not** create a `.env` file, Migrations, Neon Postgres, Preview ↔ production parity, A1 — replay now scores the desk that actually trades, A4 — the dead second paper engine is gone, ⚠️ Every prior replay/calibration number is void (+70 more)
+### Community 199 - "paper-server.ts"
+Cohesion: 0.06
+Nodes (50): A1 — replay now scores the desk that actually trades, A4 — the dead second paper engine is gone, ⚠️ Every prior replay/calibration number is void, Files changed, INTEGRATION-A — Phase A: one scoring path, What to do next, authorizeBridgeRequest(), BridgeAuthResult (+42 more)
 
-### Community 200 - "candlestick-pane.tsx"
-Cohesion: 0.11
-Nodes (20): lightweight-charts, barTimeSec(), C, CandleHover, CandlestickPane(), paintOverlay(), CandlestickPaneProps, etLabel() (+12 more)
+### Community 200 - "DeskPayload"
+Cohesion: 0.12
+Nodes (20): book(), desk(), TapeTrustInput, MarketSource, DeskPayload, buildLiveSays(), isLivePrint(), LiveSays (+12 more)
 
 ### Community 201 - "compilerOptions"
 Cohesion: 0.12
@@ -1290,9 +1289,9 @@ Nodes (22): cache, COLD_FAIL_TTL_MS, COLD_WAIT_MS, ctParts(), Fetcher, FfRaw, Ff
 Cohesion: 0.11
 Nodes (15): BARS, cards, externalT2(), gate, H, halves(), inBand, IS_YEARS (+7 more)
 
-### Community 204 - "manager-live-loop.ts"
-Cohesion: 0.16
-Nodes (19): Circuit breaker (2026-10-07), Code, Floor rules on the RH path (`evaluateRhFloorRules`, fail closed), Trigger model (Keaton 2026-10-06), Done this session (each has a test; the count is the list), fireBand(), isPathFire(), candidateFromFloorPathStand() (+11 more)
+### Community 204 - "book.ts"
+Cohesion: 0.12
+Nodes (21): BENCHMARK, BOOK_MEANINGFUL_USD, DRY_POWDER_TRIGGER, excessVsBenchmark(), NameVerdict, pctR(), Position, REBALANCE_MIN_TRADE_USD (+13 more)
 
 ### Community 205 - "check-research-sources.mjs"
 Cohesion: 0.12
@@ -1306,25 +1305,25 @@ Nodes (9): BOOKS, etMin(), hist, med(), r3(), report(), shadows, simulate() (+1 
 Cohesion: 0.15
 Nodes (11): bars, etMin(), firstT, kb, { key, from: keyFrom }, lastT, out, parse() (+3 more)
 
-### Community 208 - "crew-years.ts"
-Cohesion: 0.20
-Nodes (7): CREW_STUDY, CrewHalf, CrewPerson, BrainWho, PERFECT_STANDARD, PerfectGrade, PerfectInput
+### Community 208 - "session-brief.ts"
+Cohesion: 0.18
+Nodes (20): monthPhaseFor(), BookSlice, buildPath(), buildSessionBrief(), classifyDay(), DayKind, DayVerdict, etDateKey() (+12 more)
 
-### Community 209 - "fills.py"
-Cohesion: 0.20
-Nodes (9): Base, _engine(), latency_ms(), mark_filled(), mark_sent(), open_db(), record(), slippage_report() (+1 more)
+### Community 209 - "verify-room-snapshot.mjs"
+Cohesion: 0.11
+Nodes (7): ms(), seed(), NOW, db, m, ranks, steps
 
 ### Community 210 - "month-ahead.ts"
-Cohesion: 0.11
-Nodes (24): BookCol(), LiqLine(), MonthAheadPanel(), PhaseRow(), px(), addDays(), barInMonth(), currentMonthPlan() (+16 more)
+Cohesion: 0.12
+Nodes (23): BookCol(), LiqLine(), MonthAheadPanel(), PhaseRow(), px(), addDays(), barInMonth(), isEs() (+15 more)
 
 ### Community 211 - "detectors.ts"
 Cohesion: 0.03
-Nodes (90): 3.3 Everything else that fights measured evidence, 4. NUMBERS, history, stride, dayChangePct(), dayKey(), history, hm() (+82 more)
+Nodes (94): 0. COVERAGE CHECK, 1. BUILD ORDER, 3.1 ITEM 4 — holding 1 DTE past 15:30. **REFUSE AS WRITTEN.** The rh-cycle group is right and this is the clearest call in the set., 3.3 Everything else that fights measured evidence, 3. CONTRADICTIONS AND DANGERS, 4. NUMBERS, 6. THE SMALLEST SAFE FIRST WAVE, LEDGER-DESK — ONE BUILD PLAN FROM SEVEN REPORTS (+86 more)
 
-### Community 212 - "ladder-conflict.ts"
-Cohesion: 0.25
-Nodes (6): ConflictLedgerRow, ConflictLevel, ConflictRead, GATE_N_REQUIRED, LADDER_EVIDENCE, SEPARATION_R
+### Community 212 - "exposure.ts"
+Cohesion: 0.16
+Nodes (16): ExposureCard(), techOf(), ShareBar(), DryPowderRead, DOC, ExposureInput, ExposureRead, lookThrough() (+8 more)
 
 ### Community 213 - "intent.ts"
 Cohesion: 0.26
@@ -1335,16 +1334,16 @@ Cohesion: 0.24
 Nodes (7): book902(), bookOf(), CAL, end902, FX, mapOf(), RULES
 
 ### Community 215 - "verify-live-lesson.mjs"
-Cohesion: 0.08
-Nodes (25): Custom card: generate `public/og.jpg`, Favicon: hand-author `public/favicon.svg`, Not supported, Parallelize the brand-asset pass (default), PWA icons: only for installable apps, Share cards, favicon, and app icons, Which card an app gets, base (+17 more)
+Cohesion: 0.11
+Nodes (17): base, canonSrc, emitted, eq(), fails, LABELS, lessons, masterSrc (+9 more)
 
 ### Community 216 - "news-server.ts"
 Cohesion: 0.13
 Nodes (22): FeedItem, FEEDS, Tagged, CIK, fetchText(), Filing, FilingsPayload, FORMS (+14 more)
 
 ### Community 217 - "shadow-store.ts"
-Cohesion: 0.19
-Nodes (18): loadShadowsLocal(), mergeShadows(), saveShadowsLocal(), listShadowTrades, upsertShadowTrades, subscribeShadows(), dirty, flush() (+10 more)
+Cohesion: 0.17
+Nodes (20): isTerminal(), loadShadowsLocal(), mergeShadows(), observeShadows(), saveShadowsLocal(), listShadowTrades, upsertShadowTrades, subscribeShadows() (+12 more)
 
 ### Community 218 - "capture-durability.mjs"
 Cohesion: 0.18
@@ -1366,9 +1365,13 @@ Nodes (24): a, book, broke, check(), clean3, current, d, dLose (+16 more)
 Cohesion: 0.18
 Nodes (23): BridgeHooks, deviceId(), execFlatten(), ExecUi, runStep(), schedulePoll(), useExecStore, intentSchema (+15 more)
 
-### Community 224 - "news.ts"
-Cohesion: 0.09
-Nodes (17): live, now, Current coverage, Known coverage gaps (independent verification, 2026-08-10), US econ news calendar — maintenance, Weekly maintenance (do this every Sunday), calendarExhausted(), COVERAGE_MIN_DAYS (+9 more)
+### Community 223 - ".path"
+Cohesion: 0.22
+Nodes (5): NavGrid, fileLedger(), load(), save(), memoryLedger()
+
+### Community 224 - "q-v2.ts"
+Cohesion: 0.17
+Nodes (15): 2026-10-16 — Shadow panel and approved desk/Floor UI, display only, BAND_EDGES, bandV2(), clampF(), computeQV2(), ctMinute(), DROPPED_SOURCES, edgesV2() (+7 more)
 
 ### Community 225 - "mead-fixture.mjs"
 Cohesion: 0.18
@@ -1383,8 +1386,8 @@ Cohesion: 0.14
 Nodes (16): clip(), decodeEntities(), ENTITIES, FeedSource, Horizon, KILL_WORDS, MACRO, NAME_RX (+8 more)
 
 ### Community 228 - "sleeve-sizing.ts"
-Cohesion: 0.11
-Nodes (23): fails, ROOT, EFFECTIVE_STOP_FRAC, RH_SLEEVE_DEFAULT, CLOCK_WARN, exitLevelFor(), LiveSizeInput, LiveSleeveSize (+15 more)
+Cohesion: 0.12
+Nodes (20): fails, ROOT, EFFECTIVE_STOP_FRAC, RH_SLEEVE_DEFAULT, CLOCK_WARN, exitLevelFor(), LiveSleeveSize, minDteFor() (+12 more)
 
 ### Community 229 - "verify-day-change.mjs"
 Cohesion: 0.18
@@ -1403,40 +1406,40 @@ Cohesion: 0.08
 Nodes (20): base, ceilBound, check(), eq(), geo(), geoBase, lowDelta, near (+12 more)
 
 ### Community 233 - "evaluateOptionsDesk"
-Cohesion: 0.21
-Nodes (27): afterSecondImpulse(), arrayStateOf(), estimateSpot(), evaluateOptionsDesk(), eventKind(), eventSecond(), intradayLateBlocked(), judasIfvg0dte() (+19 more)
+Cohesion: 0.16
+Nodes (32): confidenceFloorFor(), contractsAfterEvent(), latePnlCheck(), latePnlPendingOk(), afterSecondImpulse(), arrayStateOf(), componentsHint(), estimateSpot() (+24 more)
 
-### Community 234 - "recalibrate-band.mts"
-Cohesion: 0.10
-Nodes (19): args, bandCount, Cand, current, DEFAULT_FIRE, dist, dropBelow, fireRate (+11 more)
+### Community 234 - "time-odds.ts"
+Cohesion: 0.18
+Nodes (14): OptionEv, at(), BAR_MINUTES, BAR_MS, before(), curveFor(), distBucket, MIN_CURVE_N (+6 more)
 
 ### Community 235 - "invest-office.ts"
 Cohesion: 0.04
-Nodes (67): Exit safety — 2026-10-16, RH API limits (robin_stocks 3.4.0), Watcher, InvestOfficePanel(), KV(), money(), money2(), OtherIncome() (+59 more)
+Nodes (60): Exit safety — 2026-10-16, RH API limits (robin_stocks 3.4.0), Watcher, Current coverage, Known coverage gaps (independent verification, 2026-08-10), US econ news calendar — maintenance, Weekly maintenance (do this every Sunday), BookRead (+52 more)
 
 ### Community 236 - "week-ahead.ts"
 Cohesion: 0.12
-Nodes (20): addDays(), barInWeek(), currentWeekPlan(), isEs(), isNq(), overlayBook(), overlayWeekAhead(), pad2() (+12 more)
+Nodes (22): currentMonthPlan(), addDays(), barInWeek(), currentWeekPlan(), etDateKey(), isEs(), isNq(), overlayBook() (+14 more)
 
 ### Community 237 - "setup-memory.ts"
 Cohesion: 0.23
 Nodes (11): attribute(), Attributed, Attribution, compliant(), disciplineRead, MIN_N_FOR_LESSON, recallFor(), recallShapes() (+3 more)
 
 ### Community 238 - "invest-panel.tsx"
-Cohesion: 0.06
-Nodes (86): InvestPanel(), readMarksCache(), writeMarksCache(), Activity(), BookCard(), BuyForm(), DividendForm(), SellForm() (+78 more)
+Cohesion: 0.09
+Nodes (62): InvestPanel(), readMarksCache(), writeMarksCache(), Activity(), BookCard(), BuyForm(), DividendForm(), SellForm() (+54 more)
 
 ### Community 239 - "setup-chart.tsx"
-Cohesion: 0.13
-Nodes (24): fails, arrayFill(), arrayName(), badgeWidth(), buildScale(), containsArray(), dedupeByY(), drawInFrame() (+16 more)
+Cohesion: 0.04
+Nodes (65): lightweight-charts, fails, bars, behind, far, farScale, long, noRaid (+57 more)
 
 ### Community 240 - "verify-gateway-window.mjs"
 Cohesion: 0.13
 Nodes (12): check(), keepAlive, ok(), ps1, ps1Code, py, pyEnd, pyStart (+4 more)
 
-### Community 241 - "assignVoices"
-Cohesion: 0.23
-Nodes (11): malesOnly, englishVoices(), saveCast(), assignVoices(), betterThanRobotic(), isNaturalVoice(), robotic(), setVoiceQuality() (+3 more)
+### Community 241 - "analytics-server.ts"
+Cohesion: 0.16
+Nodes (15): RFC-4180, AnalyticsReport, ANALYTICS_RISK_PCT, analyticsInput, AnalyticsPayload, CSV_COLUMNS, csvCell(), DisciplineStats (+7 more)
 
 ### Community 242 - "floor_pack.py"
 Cohesion: 0.11
@@ -1455,8 +1458,8 @@ Cohesion: 0.20
 Nodes (10): 2026-11-04 — NY AM session-partner run: 08:07 ET premarket — canary CLEAR, 6th consecutive clean run, 2026-11-04 — Restore weekDayFor, 2026-11-05 — NY AM session-partner run: 09:11 ET premarket — canary CLEAR, 7th consecutive clean run, 2026-11-05 — NY AM session-partner run: 10:07 ET mid-session — canary still CLEAR, 8th consecutive clean run, 2026-11-06 — NY AM session-partner run: 08:09 ET premarket — canary CLEAR, 9th consecutive clean run, 2026-11-06 — NY AM session-partner run: 09:12 ET premarket (2nd premarket touchpoint today) — canary CLEAR, 10th consecutive clean run, 2026-11-06 — NY AM session-partner run: 10:06 ET mid-session, 11th consecutive clean run, 2026-11-09 — NY AM session-partner run: 08:06 ET premarket, CPI week brief (+2 more)
 
 ### Community 246 - "debate.ts"
-Cohesion: 0.19
-Nodes (20): Argument, challengeFor(), clamp(), consensus(), CREW, fillRate(), lensesFor(), pc() (+12 more)
+Cohesion: 0.20
+Nodes (19): Argument, challengeFor(), clamp(), consensus(), CREW, fillRate(), lensesFor(), pc() (+11 more)
 
 ### Community 247 - "CLAUDE.md — Ledger Desk (private MNQ/ES masterplace)"
 Cohesion: 0.13
@@ -1480,7 +1483,7 @@ Nodes (22): Ankle, armSwing(), clamp(), DUTY, footAt(), footPlan, FootState, Foo
 
 ### Community 252 - "attest.ts"
 Cohesion: 0.11
-Nodes (32): RFC-3161, RFC-8785, @noble/hashes, sha256hex(), ATTEST_EVENTS, AttestationRow, ATTESTED_FIELDS, attestedBody() (+24 more)
+Nodes (34): RFC-3161, RFC-8785, @noble/hashes, sha256hex(), ATTEST_EVENTS, AttestationRow, ATTESTED_FIELDS, attestedBody() (+26 more)
 
 ### Community 253 - "desk/chat-trades.ts"
 Cohesion: 0.16
@@ -1502,25 +1505,21 @@ Nodes (5): build_walls(), P(), wb(), door_frame_at(), screens_on_wall()
 Cohesion: 0.08
 Nodes (42): Cell(), ExitRing(), hm(), LayerPill(), MesVsOptions(), OvernightBoard(), wordTone(), clampSleeve() (+34 more)
 
-### Community 262 - "setup-mini-chart.tsx"
+### Community 262 - "discretion.ts"
 Cohesion: 0.16
-Nodes (19): buildMiniScale(), finite(), MARK_PRIORITY, markColor(), MINI_BARS, pickRows(), Scale, SetupMiniChartImpl() (+11 more)
+Nodes (15): MIN_STRATEGY_N, BACKTEST_WEIGHT, BacktestPrior, clamp(), computeDiscretion(), DEMOTE_EFFECTIVE_N, DEMOTE_EXPECTANCY_R, DiscretionVerdict (+7 more)
 
 ### Community 263 - "thesis-server.ts"
 Cohesion: 0.14
 Nodes (24): Bullets(), host(), ThesisView(), buildThesisInput(), parseThesis(), repairJson(), addDays(), ago() (+16 more)
 
-### Community 267 - ".constructor"
-Cohesion: 0.11
-Nodes (3): Cat, contactBlob(), StubManagerFeed
-
 ### Community 268 - "use-current-user.ts"
 Cohesion: 0.19
 Nodes (10): authClient, authEnabled, AppUser, CurrentUserState, DEV_USER, Field(), LoginPage(), Mode (+2 more)
 
-### Community 269 - "verify-entry-alarm.mjs"
-Cohesion: 0.18
-Nodes (6): book(), fails, L(), NOW, R(), store
+### Community 269 - "mead-world.mjs"
+Cohesion: 0.20
+Nodes (9): BASE, book(), clockAt(), CREW5, MIN, mkMinds(), mkWorld(), NEEDS (+1 more)
 
 ### Community 270 - "Surfaces"
 Cohesion: 0.09
@@ -1530,13 +1529,13 @@ Nodes (21): Asymmetric Icons (Stars, Arrows, Carets), Buttons with Text + Icon, 
 Cohesion: 0.23
 Nodes (6): @sentry/browser, PanelBoundary, dsn(), reportPanelError(), sentry(), SentryBrowser
 
-### Community 273 - "agents.ts"
-Cohesion: 0.09
-Nodes (37): Activity, ACTIVITY_SPOTS, baseRel(), chooseFree(), clamp01(), clampRel(), decayNeeds(), DESK (+29 more)
+### Community 273 - "The desk job: the close does not need a chat open (2026-10-08, ITEM 19)"
+Cohesion: 0.17
+Nodes (11): Arm and kill switch, Before it is switched on, One wick, one close, Stale or synthetic feed, Still missing, The desk job: the close does not need a chat open (2026-10-08, ITEM 19), What it closes, asRows() (+3 more)
 
 ### Community 274 - "verify-hi-alert-brain.mjs"
-Cohesion: 0.09
-Nodes (12): ./lib/spoken-check.mjs, MAX_PIECE_WORDS, outcome(), rec(), store, ARR, HTF, LIVE (+4 more)
+Cohesion: 0.11
+Nodes (8): ./lib/spoken-check.mjs, MAX_PIECE_WORDS, outcome(), rec(), store, BOOK, BrainJobs, SCHOOLS
 
 ### Community 275 - "source-check.ts"
 Cohesion: 0.18
@@ -1558,9 +1557,9 @@ Nodes (3): 2026-11-12 — NY AM session-partner run: 10:06 ET mid-session — ca
 Cohesion: 0.17
 Nodes (13): audit(), hubs, limits, maxTurn(), nav, P, routes, runs (+5 more)
 
-### Community 281 - "journal/weekly-cost.ts"
-Cohesion: 0.15
-Nodes (16): Citation, MIN_READ, buildWeeklyCost(), COST_INSTRUCTIONS, CostFact, money(), r2(), WeeklyCost (+8 more)
+### Community 281 - "grok-search.ts"
+Cohesion: 0.28
+Nodes (7): Citation, GrokSearchArgs, GrokSearchResult, numberTokens(), ungroundedNumbers(), XAI_MODEL, XAI_URL
 
 ### Community 282 - "floor-ik.ts"
 Cohesion: 0.20
@@ -1571,8 +1570,8 @@ Cohesion: 0.12
 Nodes (15): Animations, Code Example, CSS Example, CSS-Only Stagger, CSS Transitions vs. Keyframes, Enter Animations: Split and Stagger, Interruptible Animations, Motion Example (+7 more)
 
 ### Community 284 - "orchestrator.ts"
-Cohesion: 0.04
-Nodes (111): What was wrong, EVID, pickOf(), rnd(), ROOM_EV, TIMES, buildLadder(), LADDER_MAX_STEPS (+103 more)
+Cohesion: 0.03
+Nodes (140): What was wrong, FloorFrame, AgentAct, Meeting, Places, resolveMemories(), buildLadder(), LADDER_MAX_STEPS (+132 more)
 
 ### Community 285 - "trade_charts/bars.py"
 Cohesion: 0.26
@@ -1583,16 +1582,16 @@ Cohesion: 0.29
 Nodes (9): atrAt(), dayKey(), etMin(), H, line(), measure(), pct(), weekday() (+1 more)
 
 ### Community 287 - "learning-stats.ts"
-Cohesion: 0.17
-Nodes (24): Grade, PlanGrade, SnapCard, chaseStats(), clusters(), ctx(), decayW(), etHalfHour() (+16 more)
+Cohesion: 0.18
+Nodes (23): Grade, chaseStats(), clusters(), ctx(), decayW(), etHalfHour(), featureAccuracy(), grokVsDesk() (+15 more)
 
 ### Community 288 - "NY AM Session Brief — Tuesday, October 6, 2026"
 Cohesion: 0.15
 Nodes (12): 1. Scheduled US economic prints / Fed / Treasury (Tue Oct 6), 2. Notable earnings / company events (QQQ/SPY movers), 3. Levels context — SPY & QQQ (retrieved data only), 4. Headline risks / news drivers (last ~24h), 5. Options buying power (likely causes to check — not a diagnosis), Checklist for the desk (self-serve in app), NY AM Session Brief — Tuesday, October 6, 2026, Open questions (+4 more)
 
-### Community 289 - "judas-window.ts"
-Cohesion: 0.12
-Nodes (13): k(), control, H, results, SYMS, ChartTf, TfSeries, JUDAS_MIN_CONFLUENCE (+5 more)
+### Community 289 - "smt-lift.mts"
+Cohesion: 0.21
+Nodes (11): args, Bar, days, HORIZON, resample(), run(), run2(), selftest (+3 more)
 
 ### Community 290 - "floor-cues.ts"
 Cohesion: 0.10
@@ -1606,17 +1605,17 @@ Nodes (13): 1. Mount the snapshot review (B6) — `src/routes/index.tsx`, 2. Env
 Cohesion: 0.12
 Nodes (13): annotated, bare, both, check(), many, mem, now, numbered (+5 more)
 
-### Community 293 - "startDay"
-Cohesion: 1.00
-Nodes (3): brute(), startDay(), tickets()
+### Community 293 - "verify-goal.mjs"
+Cohesion: 0.18
+Nodes (8): brute(), startDay(), tickets(), EVID, pickOf(), rnd(), ROOM_EV, TIMES
 
-### Community 294 - "verify-rh-autofire-gates.mjs"
-Cohesion: 0.14
-Nodes (13): verifyManagerAgree(), ARMED_FLAGS, FUNDED, KEATON_LIVE, MANAGER_OK, NOW, QUALIFIED, ROOT (+5 more)
+### Community 294 - "manager-feed.ts"
+Cohesion: 0.09
+Nodes (30): verifyManagerAgree(), agentAgreeFromManagerCall(), agentAgreeFromManagerRoomState(), ManagerCallAgree, resolveStandAgentAgree(), baseSnaps(), buildState(), CallSide (+22 more)
 
 ### Community 295 - "Floor plan: 25 upgrades to the 3D floor (look, build, people, walking, viewing)"
-Cohesion: 0.12
-Nodes (13): Fast path if usage is short, Floor plan: 25 upgrades to the 3D floor (look, build, people, walking, viewing), How to run this (the whole protocol), Not in this plan, and why, Risks, Run 1: see it (Track A, code only), Run 2: walk it (Track A, code only), Run 3: build it (Track B, Blender; can start with Run 1) (+5 more)
+Cohesion: 0.17
+Nodes (11): Fast path if usage is short, Floor plan: 25 upgrades to the 3D floor (look, build, people, walking, viewing), How to run this (the whole protocol), Not in this plan, and why, Risks, Run 1: see it (Track A, code only), Run 2: walk it (Track A, code only), Run 3: build it (Track B, Blender; can start with Run 1) (+3 more)
 
 ### Community 296 - "brainlab/bars.py"
 Cohesion: 0.27
@@ -1647,8 +1646,8 @@ Cohesion: 0.25
 Nodes (4): nitro, @tailwindcss/vite, vite, @vitejs/plugin-react
 
 ### Community 304 - "floor-school-contracts.ts"
-Cohesion: 0.03
-Nodes (105): src/lib/room, FloorSceneOptions, TalkBatch, FloorFrame, FloorScreens, RaceScreen, RoomState, Agenda (+97 more)
+Cohesion: 0.04
+Nodes (78): FloorSceneOptions, TalkBatch, AgentPlan, DIRECTOR, Memory, TRAITS, Lens, RaceRunner (+70 more)
 
 ### Community 305 - "INTEGRATION-P4 — automation bridge (branch `agents/phase-p4`)"
 Cohesion: 0.20
@@ -1664,15 +1663,15 @@ Nodes (9): ALL, base, cases, dir, py(), retain, sized, snake() (+1 more)
 
 ### Community 308 - "desk-listen.ts"
 Cohesion: 0.03
-Nodes (112): Ticket structure (owner rule, Keaton 2026-10-15; supersedes the edge-research-1015 1DTE pick), bar(), et(), tape1019(), esShort, BANDS, calKey(), CalTable (+104 more)
+Nodes (94): Deep audit 2026-10-15 — fixes (branch fix/deep-audit-1015, base main c3e60bc3), Out of scope in this PR (explicit), Replay (`replay.py <unix_ts>` → `replay.json`; numbers below are cut at the 5b5153d7 commit time, ts 1792074565), Ticket structure (owner rule, Keaton 2026-10-15; supersedes the edge-research-1015 1DTE pick), bar(), et(), tape1019(), BANDS (+86 more)
 
 ### Community 309 - "ghost-book.ts"
-Cohesion: 0.07
-Nodes (60): countdown(), NewsChip(), matchingGhost(), QuoteChip(), SessionHud(), DebriefBody(), pct(), tone() (+52 more)
+Cohesion: 0.11
+Nodes (42): DebriefBody(), pct(), tone(), TradeDebriefPanel(), analyze(), AnalyzeCtx, analyzeExpired(), analyzeMissed() (+34 more)
 
 ### Community 311 - "smc/discipline.ts"
-Cohesion: 0.03
-Nodes (87): 2026-10-13 13:45 CT — Loss-pattern guards: per-rule mode, only late + breakeven live (Keaton), Batch 1 of 1–25 plus Accuracy 1–4 and Judas (this commit), Fixes 26–30 (ad46c813), today's MNQ BSL-sweep case, ledger-desk full audit — 2026-10-13 (base main 3860e498), P0: kills trades or misstates the card, P1: contradictions between seats, P2: dead or unused paths, Round 2 (shipped 5d971ee7..44abb71f) (+79 more)
+Cohesion: 0.04
+Nodes (70): 2026-10-13 13:45 CT — Loss-pattern guards: per-rule mode, only late + breakeven live (Keaton), Batch 1 of 1–25 plus Accuracy 1–4 and Judas (this commit), Fixes 26–30 (ad46c813), today's MNQ BSL-sweep case, ledger-desk full audit — 2026-10-13 (base main 3860e498), P0: kills trades or misstates the card, P1: contradictions between seats, P2: dead or unused paths, Round 2 (shipped 5d971ee7..44abb71f) (+62 more)
 
 ### Community 312 - "Design & UI"
 Cohesion: 0.22
@@ -1702,29 +1701,29 @@ Nodes (8): initMover(), phasePerMetre(), pointAt(), routeStride(), segAt(), step
 Cohesion: 0.29
 Nodes (6): Not yet present (named by the plan, do not link until they exist), On branches (not yet merged), On `main`, Other repo docs agents commonly need (on `main`, not research), Related coordination doc (not research — listed for read order), Research INDEX — ledger-desk
 
-### Community 319 - "browser-smoke.mjs"
-Cohesion: 0.20
-Nodes (11): computeBrandWarnings(), MAX_CARD_BYTES, checkedOutputPath(), checkedUrl(), fail(), LOOPBACK_HOSTNAMES, consoleErrors, outPng (+3 more)
+### Community 319 - "floor-presence.ts"
+Cohesion: 0.17
+Nodes (8): Brow, Gesture, gestureFor(), Look, presenceOf(), Viseme, visemeAt(), visemeScale()
 
 ### Community 320 - "Ledger Masterplace"
 Cohesion: 0.29
 Nodes (6): Ledger Masterplace, Organized flow, Related, Rules (summary — source of truth is `src/lib/aplus/config.ts`), Run, Stack
 
 ### Community 321 - "veteran-brain.ts"
-Cohesion: 0.04
-Nodes (114): Where each one decides, 1 · Mount in `src/routes/index.tsx`, 2 · Trigger on scanner cards (`src/components/desk/setup-scanner.tsx`), 4 · Props contracts (stable — other phases code against these), 5 · Server-fn call shapes, INTEGRATION-P1 — Journal + active risk governor, What shipped, CALL_TEXT (+106 more)
+Cohesion: 0.05
+Nodes (107): Where each one decides, CALL_TEXT, CALL_TONE, HiAlertPanel(), OptionMarksStrip(), LimitBar(), money(), RiskPanel() (+99 more)
 
-### Community 322 - "funnel.ts"
-Cohesion: 0.10
-Nodes (31): FunnelCard(), LABEL, money(), Rows(), FUNNEL, FUNNEL_NAMES, funnelPlan(), FunnelSlice (+23 more)
+### Community 322 - "marks-server.ts"
+Cohesion: 0.27
+Nodes (11): ChartJson, MARKS_MAX_TICKERS, parseDailyChart(), Range, rangeFor(), fetchChart(), getInvestMarks, HEADERS (+3 more)
 
-### Community 323 - "shock.ts"
-Cohesion: 0.14
-Nodes (17): BookShock, detectBookShock(), fmtPts(), minPts(), NONE, readShock(), SHOCK_LOCK_MS, SHOCK_MIN_PTS (+9 more)
+### Community 323 - "verify-sponsored-gap.mjs"
+Cohesion: 0.18
+Nodes (7): ARR, HTF, LIVE, px(), SPONSORED_NEAR_ATR, sponsoredRead, SponsoredState
 
-### Community 324 - "card-geometry.ts"
-Cohesion: 0.19
-Nodes (9): CardGeometry, firstLevel(), GeometryVerdict, readCardGeometry(), THIN_RR, zoneMid(), DEFAULT_MAX_RISK_PTS, MAX_RISK_PTS (+1 more)
+### Community 324 - "learningReport"
+Cohesion: 0.36
+Nodes (12): snapNotVoided(), allGraded(), appliedCalibration(), bandEdgeMoves(), factorLifts(), gradedRows(), isWin(), j() (+4 more)
 
 ### Community 325 - "LazyPGliteDriver"
 Cohesion: 0.15
@@ -1739,8 +1738,8 @@ Cohesion: 0.40
 Nodes (6): Choosing Between Motion and CSS, Contextual Icon Animations, CSS Transition Approach (No Motion), Motion Example, When to Animate Icons, scale()
 
 ### Community 328 - "brain-fuel.ts"
-Cohesion: 0.12
-Nodes (14): base, empty, once, peers, people, twice, BrainFuel, savePeople() (+6 more)
+Cohesion: 0.09
+Nodes (23): base, empty, once, peers, people, twice, BrainFuel, fuelBrains() (+15 more)
 
 ### Community 329 - "verify-lab-constants.mjs"
 Cohesion: 0.43
@@ -1751,8 +1750,8 @@ Cohesion: 0.14
 Nodes (29): PATCHABLE, Query, ExecDeps, StepRequest, checkEntry(), checkExit(), clockOf(), GateCtx (+21 more)
 
 ### Community 331 - "learn/scenarios.ts"
-Cohesion: 0.21
-Nodes (16): Figure, getFigure(), againstScenarios(), BIAS_TAPES, biasScenarios(), conflictScenarios(), fig(), rangeScenarios() (+8 more)
+Cohesion: 0.23
+Nodes (15): Figure, getFigure(), againstScenarios(), BIAS_TAPES, biasScenarios(), conflictScenarios(), fig(), rangeScenarios() (+7 more)
 
 ### Community 332 - "fast-chain.ts"
 Cohesion: 0.07
@@ -1771,8 +1770,8 @@ Cohesion: 0.23
 Nodes (10): better-auth, getBearerToken(), inLivePreview(), openSignInPopup(), PopupMessage, setBearerToken(), signIn(), waitForPopupToken() (+2 more)
 
 ### Community 337 - "learn/drill.ts"
-Cohesion: 0.27
-Nodes (11): Call, CallScore, layerMatch(), MUST_LAYERS, MustLayer, norm(), pickLayer(), SCENARIO_LAYER (+3 more)
+Cohesion: 0.13
+Nodes (20): DrillCall(), commit(), badgeText(), CasesFile, FILE, outcomeStyle(), Walkthroughs(), CaseOutcome (+12 more)
 
 ### Community 338 - "applyM"
 Cohesion: 0.67
@@ -1786,21 +1785,21 @@ Nodes (5): 1. The desk is an MCP server, 2. Connect Codex, 3. Who does what (pla
 Cohesion: 0.26
 Nodes (11): 2. Engine upload is already mounted, bar(), esCase(), et(), flat(), hasGap(), mnqCase(), near() (+3 more)
 
-### Community 346 - "setup-anticipation.ts"
-Cohesion: 0.21
-Nodes (12): anticipate(), AnticipatedMark, EntryState, MARKUP_MIN_ENGINE, MARKUP_MIN_PROGRESS, pct(), SequenceRead, stateOf() (+4 more)
+### Community 346 - "t1-freeze.ts"
+Cohesion: 0.22
+Nodes (9): DESK_T1_FREEZE, FreezeInput, FreezeOut, freezeSid(), FreezeState, FreezeStore, FrozenT1, sessionDay() (+1 more)
 
 ### Community 347 - "learning-backfill.mts"
 Cohesion: 0.20
 Nodes (10): add(), atrAt(), B1, B15, Bar, [logPath, snapsDir, ydir, out], num(), rows (+2 more)
 
 ### Community 348 - "learn-tab.tsx"
-Cohesion: 0.18
-Nodes (18): DrillCall(), commit(), WhyBox(), LearnTab(), liveFacts(), LiveStrip(), ModuleView(), readDone() (+10 more)
+Cohesion: 0.19
+Nodes (16): WhyBox(), LearnTab(), liveFacts(), LiveStrip(), ModuleView(), readDone(), Scenarios(), Spec() (+8 more)
 
 ### Community 349 - "2026-12-01 — NY AM session-partner run: 09:06 ET premarket — canary clean, verified Tue brief against files directly"
-Cohesion: 0.15
-Nodes (13): 2026-12-01 — NY AM session-partner run: 09:06 ET premarket — canary clean, verified Tue brief against files directly, 2026-12-02 — NY AM session-partner run: 08:06 ET pre-premarket (Dec 2, NFP week day 3) — canary clean, ADP blackout brief given, December MonthPlan gap re-flagged (2 days overdue), 2026-12-03 — NY AM session-partner run: 08:06 ET pre-premarket (Dec 3, NFP week day 4) — canary clean, Thu claims/ISM Services brief given, December MonthPlan gap re-flagged (3 days overdue), 2026-12-03 — NY AM session-partner run: 09:06 ET premarket — canary clean, Thu brief re-verified (duplicate of today's 08:06 ET run), December MonthPlan gap re-flagged (3 days overdue), 2026-12-04 — NY AM session-partner run: 08:05 ET premarket — canary clean, Fri NFP brief given, December MonthPlan gap re-flagged (4 days overdue), 2026-12-04 — NY AM session-partner run: 09:05 ET premarket (2nd run) — canary clean, Fri NFP brief re-verified ahead of Judas, December MonthPlan gap re-flagged (4 days overdue), 2026-12-07 — NY AM session-partner run: 08:05 ET premarket — canary clean, December MonthPlan gap confirmed closed, Mon range-build brief given ahead of FOMC/CPI week, 2026-12-07 — NY AM session-partner run: 09:05 ET premarket (2nd run) (+5 more)
+Cohesion: 0.14
+Nodes (14): 2026-12-01 — NY AM session-partner run: 09:06 ET premarket — canary clean, verified Tue brief against files directly, 2026-12-02 — NY AM session-partner run: 08:06 ET pre-premarket (Dec 2, NFP week day 3) — canary clean, ADP blackout brief given, December MonthPlan gap re-flagged (2 days overdue), 2026-12-03 — NY AM session-partner run: 08:06 ET pre-premarket (Dec 3, NFP week day 4) — canary clean, Thu claims/ISM Services brief given, December MonthPlan gap re-flagged (3 days overdue), 2026-12-03 — NY AM session-partner run: 09:06 ET premarket — canary clean, Thu brief re-verified (duplicate of today's 08:06 ET run), December MonthPlan gap re-flagged (3 days overdue), 2026-12-04 — NY AM session-partner run: 08:05 ET premarket — canary clean, Fri NFP brief given, December MonthPlan gap re-flagged (4 days overdue), 2026-12-04 — NY AM session-partner run: 09:05 ET premarket (2nd run) — canary clean, Fri NFP brief re-verified ahead of Judas, December MonthPlan gap re-flagged (4 days overdue), 2026-12-07 — NY AM session-partner run: 08:05 ET premarket — canary clean, December MonthPlan gap confirmed closed, Mon range-build brief given ahead of FOMC/CPI week, 2026-12-07 — NY AM session-partner run: 09:05 ET premarket (2nd run) (+6 more)
 
 ### Community 350 - "verify-figures.mjs"
 Cohesion: 0.18
@@ -1811,8 +1810,8 @@ Cohesion: 0.22
 Nodes (12): dteTarget(), hm(), OX, OxCand, oxMode(), pickByDelta(), r2(), Rule (+4 more)
 
 ### Community 352 - "Reveal"
-Cohesion: 0.26
-Nodes (12): CaseHeader(), Decide(), DrillChart(), f2(), hhmm(), Legend(), num(), OutcomeCell() (+4 more)
+Cohesion: 0.33
+Nodes (10): CaseHeader(), Decide(), DrillChart(), f2(), hhmm(), Legend(), num(), outcomeText() (+2 more)
 
 ### Community 353 - "Hard rules (do not drift)"
 Cohesion: 0.20
@@ -1839,48 +1838,52 @@ Cohesion: 0.22
 Nodes (10): 1. WS-CAL — live release calendar (`NEWS_LIVE_CALENDAR`, default OFF), 2. Actuals → `week-prints.json`, 3. Shock explainer, 4. Pulse: term structure + FRED, 5. Weekly cost summary, Keys (presence only, never printed), Narration & context features (2026-10-16), The flag: what turning it on does (+2 more)
 
 ### Community 361 - "ref_node_path"
-Cohesion: 0.03
-Nodes (39): out, SYMBOLS, at, id, marker, root, target, DST (+31 more)
+Cohesion: 0.04
+Nodes (39): computeBrandWarnings(), MAX_CARD_BYTES, checkedOutputPath(), checkedUrl(), fail(), LOOPBACK_HOSTNAMES, consoleErrors, outPng (+31 more)
 
 ### Community 362 - "Grok vs desk: why the desk missed the scan's setups, score-influence backtest, real Grok (2026-10-16, CT)"
 Cohesion: 0.18
 Nodes (10): 1. Why the desk had no actionable card (proven only from log rows), 2. Score-influence backtest (ES+NQ 1m 2010-07 → 2026-10-16, closed bars, cost 0.5/1.5 pt), 3. Real Grok (grok-4.20-0309-non-reasoning, knowledge pack + 1m–4h context, JSON mode) on the 122 moments, 4. Claude (claude-sonnet-5): BLOCKED, 5. Claude (claude-sonnet-5) vs Grok vs the scan (added 12:40 CT), 6. Why Grok turned setups down: logged replies joined to outcomes (added 12:55 CT, $0 new spend), §7 Advisor prompt v2 — offline backtest on the same 122 moments (2026-10-16, $0.41), Bottom line (+2 more)
 
 ### Community 363 - "NOW — ledger-desk current truth"
-Cohesion: 0.18
-Nodes (10): 2026-12-08 — NY AM session-partner run: 08:05 ET premarket — canary clean, Tue two-way brief given (Int'l Trade + productivity 08:30 medium), session constraints restated ahead of Judas, 2026-12-08 — NY AM session-partner run: 09:06 ET premarket (2nd) — canary re-verified clean at new HEAD `4eed73e` (Dec hike odds restamped ~99%→~97%/~3%), Tue two-way brief re-verified against files directly, 2026-12-08 — NY AM session-partner run: 10:05 ET mid-session discipline — canary clean, A+-only-now-live + entry/scale rules restated (scale figure re-verified against entry-ticket.ts), asked trader about open-position management, pushed notification, 2026-12-09 — NY AM session-partner run: 08:05 ET premarket — CANARY TRIPPED, week-ahead.ts reduced to placeholder token by two already-landed commits, guard script failed twice now, trader notified with restore command, CANARY TRIPPED — production is almost certainly broken right now, Last decisions, Live constraints, NOW — ledger-desk current truth (+2 more)
+Cohesion: 0.20
+Nodes (9): 2026-12-08 — NY AM session-partner run: 09:06 ET premarket (2nd) — canary re-verified clean at new HEAD `4eed73e` (Dec hike odds restamped ~99%→~97%/~3%), Tue two-way brief re-verified against files directly, 2026-12-08 — NY AM session-partner run: 10:05 ET mid-session discipline — canary clean, A+-only-now-live + entry/scale rules restated (scale figure re-verified against entry-ticket.ts), asked trader about open-position management, pushed notification, 2026-12-09 — NY AM session-partner run: 08:05 ET premarket — CANARY TRIPPED, week-ahead.ts reduced to placeholder token by two already-landed commits, guard script failed twice now, trader notified with restore command, 2026-12-09 — NY AM session-partner run: 09:05 ET premarket — canary re-verified CLEAN (Grok already restored week-ahead.ts in `2dc559d`), FOMC-day brief delivered against the live file directly, guard-script bug flagged as still-unfixed, Canary RESOLVED since the 08:05 ET trip, Last decisions, Live constraints, NOW — ledger-desk current truth (+1 more)
 
 ### Community 366 - "narration.test.mjs"
-Cohesion: 0.20
-Nodes (6): ALL_OK, CPI_JSON, fetchOf(), NOW, okRes(), SHOCK
+Cohesion: 0.06
+Nodes (19): bar(), RULES, T0, tape(), B15, GOOD, lines, ON (+11 more)
 
 ### Community 367 - "verify-exit-rules.mjs"
 Cohesion: 0.17
 Nodes (11): base, card, check(), closeThrough, fh, ok(), pm, sbase (+3 more)
 
-### Community 368 - "walkthroughs.tsx"
-Cohesion: 0.24
-Nodes (7): badgeText(), CasesFile, FILE, outcomeStyle(), Walkthroughs(), CaseOutcome, LearnCase
+### Community 368 - "verify-rh-dispatch.mjs"
+Cohesion: 0.27
+Nodes (5): card(), frame(), manager(), NOW, TEN
 
 ### Community 369 - "verify-overnight.mjs"
 Cohesion: 0.22
 Nodes (6): BIG, FRI, goodTicket, MORNING, SLEEVE, WED
 
 ### Community 370 - "floor-brains.tsx"
-Cohesion: 0.08
-Nodes (31): rewrite, src, Bar(), Bundle(), CREW, curve(), FloorBrains(), HUB (+23 more)
+Cohesion: 0.13
+Nodes (23): Bar(), Bundle(), CREW, curve(), FloorBrains(), HUB, liveBetween(), Lobe() (+15 more)
 
 ### Community 371 - "The Floor — 66 fixes, by category (2026-10-05)"
 Cohesion: 0.22
 Nodes (8): B. War room details and animation, C. Offices and roles that were missing, D. Communication, planning and execution, E. Agents that compete, cooperate, improve the desk and work toward the goal, F. Trading accuracy (measurement and honesty, not a new edge), G. The investment wing (the trader's request, 2026-10-05), The Floor — 66 fixes, by category (2026-10-05), spokenProblems()
 
+### Community 372 - "verify-school-gate.mjs"
+Cohesion: 0.24
+Nodes (7): bare, line, missing, on, SCHOOL_GATE, px(), schoolPlanPrices()
+
 ### Community 373 - "trade-log-audit.mts"
 Cohesion: 0.06
-Nodes (31): audit(), auditTls(), DbOrder, DbTrade, etDay(), Finding, JournalCard, loadDb() (+23 more)
+Nodes (30): audit(), auditTls(), DbOrder, DbTrade, etDay(), Finding, JournalCard, loadDb() (+22 more)
 
-### Community 374 - "desk-alert.ts"
-Cohesion: 0.09
-Nodes (29): config, buildBackfill(), main(), Rec, SIGNAL, FIRE, createNotifier(), DEDUPE_MS (+21 more)
+### Community 374 - "watcher-fills.test.mjs"
+Cohesion: 0.06
+Nodes (35): config, buildBackfill(), main(), Rec, SIGNAL, FIRE, base, deps (+27 more)
 
 ### Community 375 - "q_v2 (shadow) — design, walk-forward fit and review (2026-10-15, times CT)"
 Cohesion: 0.15
@@ -1923,8 +1926,8 @@ Cohesion: 0.27
 Nodes (8): findRows(), run(), SPEC, ANN_DDL, Annotation, AnnSrc, excludedIds(), excludeVoided()
 
 ### Community 388 - "journal/server.ts"
-Cohesion: 0.06
-Nodes (63): Watcher fills → Supabase (follow-up to #32), etDay(), haltHitAlert(), CONTRACTS, appendAttestation(), currentTip(), isUniqueViolation(), closeTradeSchema (+55 more)
+Cohesion: 0.04
+Nodes (76): Watcher fills → Supabase (follow-up to #32), DisciplinePanel(), money(), SplitCell(), CONTRACTS, DisciplineRow, disciplineScorecard, EXIT_REASON_IDS (+68 more)
 
 ### Community 389 - "voids/package.json"
 Cohesion: 0.29
@@ -1954,21 +1957,21 @@ Nodes (20): 2026-10-23 — NY AM session-partner run: 10:00 ET mid-session disci
 Cohesion: 0.32
 Nodes (4): AppErrorComponent(), getRouter(), Register, @tanstack/react-router
 
-### Community 396 - "trade-plan.ts"
-Cohesion: 0.16
-Nodes (19): groupSessions(), SessionSlice, Expectancy, expectedR(), MIN_SESSIONS_FOR_ODDS, raceOdds(), RaceResult, runnerWorthIt() (+11 more)
+### Community 396 - "draw.ts"
+Cohesion: 0.05
+Nodes (53): Phase A — One scoring path (2–3 days), Phase B — The desk runs itself (4–6 days) ← **highest leverage**, Phase C — Evidence (runs continuously from Phase B; read at n≥30), Phase D — Friction (do the cheap ones NOW, in parallel), Phase E — Execution (LAST — gated, not scheduled), ROADMAP v2 — from "a desk that helps if you look" to "a desk that runs", Sequencing, The one thing that decides everything (+45 more)
 
-### Community 397 - "simulateOrder"
-Cohesion: 0.24
-Nodes (11): caseBars(), deskOrder(), deskOutcome(), fr(), outcomeOf(), roundR(), simulateOrder(), tickOf() (+3 more)
+### Community 397 - "replay-drill.ts"
+Cohesion: 0.09
+Nodes (26): loadStore(), BLOCKERS, CURVE_WINDOW, DeskRecord, DrillBar, emptyStore(), EXIT_TEXT, ExitKind (+18 more)
 
 ### Community 398 - "export-brain-vault.mjs"
 Cohesion: 0.33
 Nodes (6): atlas, byId, groups, root, shelves, stem()
 
 ### Community 399 - "canon.ts"
-Cohesion: 0.27
-Nodes (8): CanonBox(), statusStyle(), whoColor(), CANON, CanonBlock, CanonClaim, CanonSource, CanonStatus
+Cohesion: 0.24
+Nodes (9): CanonBox(), statusStyle(), whoColor(), CANON, CanonBlock, CanonClaim, canonFor(), CanonSource (+1 more)
 
 ### Community 400 - "gates.tsx"
 Cohesion: 0.58
@@ -1979,8 +1982,8 @@ Cohesion: 0.20
 Nodes (6): B, [cardsPath = "/workspace/desk-watcher/cards.log", dir = "/workspace/audits/seq-data"], out, samples, seen, tape
 
 ### Community 402 - "scoreProcess"
-Cohesion: 0.31
-Nodes (10): blockerLabel(), caseTags(), entryRef(), expectedAction(), f2(), invalidationExtreme(), nextCaseId(), placeable() (+2 more)
+Cohesion: 0.17
+Nodes (19): blockerLabel(), caseBars(), caseTags(), deskOrder(), deskOutcome(), entryRef(), expectedAction(), f2() (+11 more)
 
 ### Community 403 - "verify-desk-cadence.mjs"
 Cohesion: 0.40
@@ -1993,6 +1996,10 @@ Nodes (7): CLAUDE.md — reference sections (moved verbatim), Env (`.env.example
 ### Community 405 - "verify-apex-sim.mjs"
 Cohesion: 0.33
 Nodes (3): FIX, fixture(), weekdays()
+
+### Community 406 - "node:fs"
+Cohesion: 0.08
+Nodes (7): book(), fails, L(), NOW, R(), store, T0
 
 ### Community 407 - "Exit Animations"
 Cohesion: 0.50
@@ -2010,9 +2017,9 @@ Nodes (6): classifyImpact(), Env, pollXPulse(), searchQuery(), XPulse, xPulseEna
 Cohesion: 0.25
 Nodes (7): Auth, Env vars — do **not** create a `.env` file, Preventing auth flicker, Security model (already handled — don't undo it), Supported sign-in methods, Wiring (do this once), authPopupPlugin()
 
-### Community 413 - "ROADMAP v2 — from "a desk that helps if you look" to "a desk that runs""
-Cohesion: 0.22
-Nodes (8): Phase A — One scoring path (2–3 days), Phase B — The desk runs itself (4–6 days) ← **highest leverage**, Phase C — Evidence (runs continuously from Phase B; read at n≥30), Phase D — Friction (do the cheap ones NOW, in parallel), Phase E — Execution (LAST — gated, not scheduled), ROADMAP v2 — from "a desk that helps if you look" to "a desk that runs", Sequencing, The one thing that decides everything
+### Community 413 - "Share cards, favicon, and app icons"
+Cohesion: 0.28
+Nodes (8): Custom card: generate `public/og.jpg`, Favicon: hand-author `public/favicon.svg`, Not supported, Parallelize the brand-asset pass (default), PWA icons: only for installable apps, Share cards, favicon, and app icons, Which card an app gets, head()
 
 ### Community 414 - "options-swing.ts"
 Cohesion: 0.22
@@ -2046,9 +2053,9 @@ Nodes (6): Framing(), ReplayDrill(), commit(), saveStore(), makeAttempt(), recor
 Cohesion: 0.42
 Nodes (7): ChartsTab(), ct(), Index, ChartRow, chartUrl(), Filter, filterRows()
 
-### Community 422 - "Band recalibration — making A+ reachable and meaningful"
-Cohesion: 0.29
-Nodes (6): Applying it (gated — not automatic), Band recalibration — making A+ reachable and meaningful, Needs (owner split), The method, The problem, Why it's co-firing, not dead components
+### Community 422 - "four-facts-board.tsx"
+Cohesion: 0.42
+Nodes (8): BookFacts(), ChartMarks(), counterClass(), Fact(), FourFactsBoard(), wordClass(), bothFacts(), CounterRead
 
 ### Community 423 - "verify-focus-pick.mjs"
 Cohesion: 0.38
@@ -2063,32 +2070,32 @@ Cohesion: 0.50
 Nodes (4): bar(), oneMin(), quiet(), underTail
 
 ### Community 430 - "desk-atlas.ts"
-Cohesion: 0.06
-Nodes (31): shortStory, store, BOOK, BrainJobs, ATLAS_KEY, ATLAS_SHELVES, AtlasEdge, AtlasNode (+23 more)
+Cohesion: 0.07
+Nodes (36): shortStory, store, asWho(), ATLAS_KEY, ATLAS_SHELVES, AtlasEdge, AtlasNode, AtlasPrior (+28 more)
 
-### Community 432 - "case_1300.mjs"
-Cohesion: 0.33
-Nodes (4): bars, by, out, ticks
+### Community 432 - "ltf-arm.ts"
+Cohesion: 0.03
+Nodes (82): Every-TF closes live + LTF inversion (2026-10-17), Known, not fixed here, Part A (backtest): nothing passed, so no new setup is wired to fire, Proof that nothing loosened, What ships, 10/15 PM: flip T1 from the full pool list, desk T1 freeze, persist + STAND fixes (on #24), 1. Read-priority flip T1 (`src/lib/smc/ifvg-flip.ts` `scannerPools` + `flipTargets`, wired in `scanner.ts`), 2. Desk T1 freeze (`src/lib/trading/t1-freeze.ts`, wired in `build-desk.ts` after sanePlan) (+74 more)
 
 ### Community 433 - "glb-stats.mjs"
 Cohesion: 0.47
 Nodes (4): argv, primTris(), readGlb(), stats()
 
-### Community 434 - "ev-calibrate.mjs"
-Cohesion: 0.53
-Nodes (5): buildTable(), canon(), keyOf(), RULES, tableHash()
+### Community 434 - "build-learn-cases.mjs"
+Cohesion: 0.29
+Nodes (6): all, history, out, selected, t, t0
 
-### Community 435 - "live-lessons.tsx"
-Cohesion: 0.53
-Nodes (5): LessonCard(), LiveLessonBoard(), readDone(), stateChip(), LessonState
+### Community 435 - "live-lesson.ts"
+Cohesion: 0.06
+Nodes (63): Locator, Concept table (✗ = disagreement before this branch), 5. WHAT CANNOT BE DONE WITH WHAT IS ON DISK, LessonCard(), LiveLessonBoard(), readDone(), stateChip(), arrayRead() (+55 more)
 
 ### Community 436 - "ref_node_fs"
 Cohesion: 0.04
-Nodes (38): bars, out, all, history, out, selected, t, t0 (+30 more)
+Nodes (41): bars, out, bars, fvgs, hist, n, symbol, buildTable() (+33 more)
 
-### Community 437 - "dump-desk-fvgs.mjs"
-Cohesion: 0.33
-Nodes (5): bars, fvgs, hist, n, symbol
+### Community 437 - "verify-freshness-gate.mjs"
+Cohesion: 0.29
+Nodes (3): runawayPrice, stoppedPrice, store
 
 ### Community 438 - "2026-11-27 — NY AM session-partner run: 10:06 ET mid-session — canary still tripped, trader re-notified"
 Cohesion: 0.40
@@ -2098,9 +2105,13 @@ Nodes (5): 2026-11-27 — NY AM session-partner run: 10:06 ET mid-session — ca
 Cohesion: 0.40
 Nodes (5): Before editing, Locate a behavior, Rules that are not in this file, System map, What each folder owns
 
-### Community 440 - "measure-target-odds.mjs"
+### Community 440 - "bucket"
 Cohesion: 0.40
-Nodes (4): ELAPSED, hist, R_MULTIPLES, symbols
+Nodes (6): bucket(), claim(), clustered(), clusteredDiff(), namedBreakdown, r3()
+
+### Community 442 - "longAt"
+Cohesion: 0.60
+Nodes (5): canonOf(), card(), longAt(), seq(), shortAt()
 
 ### Community 449 - "verify-tooling-guards.mjs"
 Cohesion: 0.53
@@ -2109,12 +2120,12 @@ Nodes (4): liveWf(), pendingWf(), read(), wf()
 ## Knowledge Gaps
 - **55 isolated node(s):** `probot`, `pg`, `@radix-ui/react-accordion`, `@radix-ui/react-alert-dialog`, `@radix-ui/react-avatar` (+50 more)
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 5579 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **35 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **36 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Code map` connect `live-world.ts` to `board.ts`, `universe.ts`, `index.tsx`, `school-brief.ts`, `live-voices.ts`, `cn`, `live-talk.ts`, `FloorScene`, `build_office`, `storage-banner.tsx`, `live-voices-race.ts`, `floor-screens.ts`, `mead-hall-build.ts`, `seats.ts`, `orchestrator.ts`, `path-alarm.ts`, `snapshot.ts`, `hi-alert.ts`, `Floor plan: 25 upgrades to the 3D floor (look, build, people, walking, viewing)`, `room-engine.ts`, `discuss-tab.tsx`, `floor-school-contracts.ts`, `invest-firm.ts`, `profit-path.ts`, `goal.ts`, `policy.ts`, `claude-server.ts`, `hi-alert-brain.ts`, `veteran-brain.ts`, `funnel.ts`, `store.ts`, `live-voices-mead.ts`, `OhlcBar`, `live-types.ts`, `detectors.ts`, `spoken-form.ts`, `floor-voice.ts`, `evaluateOptionsDesk`, `invest-office.ts`, `invest-panel.tsx`, `The Floor — 66 fixes, by category (2026-10-05)`, `room-step.ts`, `debate.ts`, `trading/scanner.ts`, `spot-cross.ts`, `chart-timeframes.ts`, `hall-lite.ts`?**
+- **Why does `Code map` connect `room-engine.ts` to `board.ts`, `universe.ts`, `paper-manager.ts`, `index.tsx`, `school-brief.ts`, `live-voices.ts`, `setup-scanner.tsx`, `live-talk.ts`, `build_office`, `seats.ts`, `storage-banner.tsx`, `live-voices-race.ts`, `floor-screens.ts`, `mead-hall-build.ts`, `agents.ts`, `orchestrator.ts`, `path-alarm.ts`, `snapshot.ts`, `hi-alert.ts`, `smc-master.ts`, `discuss-tab.tsx`, `invest-firm.ts`, `ltf-arm.ts`, `smc-canon.ts`, `goal.ts`, `policy.ts`, `claude-server.ts`, `hi-alert-brain.ts`, `veteran-brain.ts`, `store.ts`, `live-voices-mead.ts`, `live-types.ts`, `detectors.ts`, `spoken-form.ts`, `floor-voice.ts`, `evaluateOptionsDesk`, `invest-office.ts`, `invest-panel.tsx`, `The Floor — 66 fixes, by category (2026-10-05)`, `room-step.ts`, `debate.ts`, `trading/scanner.ts`, `OhlcBar`, `.follow`, `hall-lite.ts`?**
   _High betweenness centrality (0.095) - this node is a cross-community bridge._
 - **Are the 3 inferred relationships involving `MasterplacePage()` (e.g. with `Code map` and `1 · Mount in `src/routes/index.tsx``) actually correct?**
   _`MasterplacePage()` has 3 INFERRED edges - model-reasoned connections that need verification._
@@ -2122,9 +2133,9 @@ _Questions this graph is uniquely positioned to answer:_
   _55 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `learn.py` be split into smaller, more focused modules?**
   _Cohesion score 0.06453634085213032 - nodes in this community are weakly interconnected._
-- **Why does `shell()` connect `build_office` to `box`, `live-world.ts`, `_hair_keep`, `build_floor.py`?**
+- **Why does `shell()` connect `build_office` to `box`, `room-engine.ts`, `_hair_keep`, `build_floor.py`?**
   _High betweenness centrality (0.083) - this node is a cross-community bridge._
 - **Should `watcher-fills.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.053410893707033315 - nodes in this community are weakly interconnected._
-- **Why does `DeskPayload` connect `index.tsx` to `react`, `overnight-swing.ts`, `paper-manager.ts`, `cn`, `build-desk.ts`, `trading-floor-tab.tsx`, `shadow-book.ts`, `path-alarm.ts`, `options-swing.ts`, `live-world.ts`, `Phase B integration notes — B4 alerts, B5 schedules, B6 snapshot review`, `room-engine.ts`, `discuss-tab.tsx`, `floor-school-contracts.ts`, `setup-chart-panel.tsx`, `ladder.ts`, `live-lessons.tsx`, `ghost-book.ts`, `desk-listen.ts`, `smc/discipline.ts`, `veteran-brain.ts`, `shock.ts`, `rh-dispatch.ts`, `candlestick-pane.tsx`, `features.ts`, `reader.ts`, `manager-live-loop.ts`, `OhlcBar`, `options-desk.ts`, `month-ahead.ts`, `options-swing-panel.tsx`, `smc-canon.ts`, `shadow-store.ts`, `learn-tab.tsx`, `news.ts`, `ticket-facts.ts`, `trading/scanner.ts`?**
+  _Cohesion score 0.05273937532002048 - nodes in this community are weakly interconnected._
+- **Why does `DeskPayload` connect `DeskPayload` to `cn`, `overnight-swing.ts`, `paper-manager.ts`, `index.tsx`, `setup-scanner.tsx`, `news.ts`, `trading-floor-tab.tsx`, `shadow-book.ts`, `agents.ts`, `path-alarm.ts`, `options-swing.ts`, `room-engine.ts`, `Phase B integration notes — B4 alerts, B5 schedules, B6 snapshot review`, `four-facts-board.tsx`, `smc-master.ts`, `discuss-tab.tsx`, `ladder.ts`, `options-swing-panel.tsx`, `floor-school-contracts.ts`, `setup-chart-panel.tsx`, `live-lesson.ts`, `premarket-map.ts`, `desk-listen.ts`, `ghost-book.ts`, `smc/discipline.ts`, `rh-autofire.ts`, `cases.ts`, `veteran-brain.ts`, `rh-dispatch.ts`, `options-desk.ts`, `features.ts`, `reader.ts`, `build-desk.ts`, `month-ahead.ts`, `session-hud.tsx`, `session-backtest.ts`, `shadow-store.ts`, `learn-tab.tsx`, `setup-chart.tsx`, `option-ticket.tsx`, `trading/scanner.ts`, `OhlcBar`?**
   _High betweenness centrality (0.035) - this node is a cross-community bridge._
