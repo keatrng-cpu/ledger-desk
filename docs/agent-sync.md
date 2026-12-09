@@ -2,17 +2,20 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `10542e0`. Fetched origin. Local main matches origin.
+HEAD `382f2e8`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `cc85c56`. 1 commit(s) landed after it.
-Bookmark after this run: `claude` → `10542e0`.
+Bookmark was `2dc559d`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `382f2e8`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `382f2e8` | 2026-12-09T14:07 | Dec 9 09:05 ET premarket (2nd): canary re-verified clean (Grok restored week-ahead.ts in 2dc559d), FOMC-day brief delivered, guard-script bug flagged still-unfixed | M ai/DECISIONS.md, M ai/NOW.md |
+| `2dc559d` | 2026-12-09T13:15 | Restamp Dec 9: restore week-ahead from 4eed73e + stamp Tue prints (Prod 4.9%/ULC -2.0%, Trade -$120.3B). Odds ~95-97% 25bp. Range holds under PWL. Next blackout FOMC 13:45. | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
+| `3de7552` | 2026-12-09T13:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `10542e0` | 2026-12-09T13:07 | Dec 9 08:05 ET premarket: CANARY TRIPPED, week-ahead.ts reduced to placeholder token | M ai/DECISIONS.md, M ai/NOW.md |
 | `cc85c56` | 2026-12-08T15:51 | Restamp Dec 8: Prod 4.9% / ULC -2.0%, Trade -$120.3B, ADP weekly soft. Session stayed under PWL; Sunday under-PWL plan holds. Hike odds ~98-99% 25bp. Next blackout FOMC Wed 13:45. | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
 | `795a471` | 2026-12-08T15:51 | Restamp Dec 8 prints: productivity 4.9%/ULC -2.0%, trade -$120.3B, ADP weekly soft. Under-PWL holds; hike odds ~98-99% 25bp. No Sunday plan invalidation. | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
@@ -25,9 +28,6 @@ Bookmark after this run: `claude` → `10542e0`.
 | `ea01a19` | 2026-12-08T13:07 | Dec 8 08:05 ET premarket: canary clean, Tue two-way brief given ahead of FOMC/CPI week | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `7fc4e83` | 2026-12-07T21:51 | restamp Dec 7: no high-impact prints; NQ/ES expanded under prior-week lows, under-PWL holds; hike odds ~99% | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
 | `86ae5d9` | 2026-12-07T15:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `6d2ce88` | 2026-12-07T15:07 | Dec 7 10:06 ET mid-session: canary clean, A+-only-now-live + entry/scale rules restated | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
-| `a09065f` | 2026-12-07T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `521d396` | 2026-12-07T14:07 | Dec 7 09:05 ET premarket (2nd run): canary re-verified clean, Mon range-build brief re-verified ahead of 09:30 Judas window | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 
 ## New files in those commits
 
