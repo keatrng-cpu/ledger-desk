@@ -2,17 +2,18 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `382f2e8`. Fetched origin. Local main matches origin.
+HEAD `6eb7cc2`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `2dc559d`. 1 commit(s) landed after it.
-Bookmark after this run: `claude` → `382f2e8`.
+Bookmark was `382f2e8`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `6eb7cc2`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `6eb7cc2` | 2026-12-09T14:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `382f2e8` | 2026-12-09T14:07 | Dec 9 09:05 ET premarket (2nd): canary re-verified clean (Grok restored week-ahead.ts in 2dc559d), FOMC-day brief delivered, guard-script bug flagged still-unfixed | M ai/DECISIONS.md, M ai/NOW.md |
 | `2dc559d` | 2026-12-09T13:15 | Restamp Dec 9: restore week-ahead from 4eed73e + stamp Tue prints (Prod 4.9%/ULC -2.0%, Trade -$120.3B). Odds ~95-97% 25bp. Range holds under PWL. Next blackout FOMC 13:45. | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
 | `3de7552` | 2026-12-09T13:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
@@ -27,7 +28,6 @@ Bookmark after this run: `claude` → `382f2e8`.
 | `15ca9eb` | 2026-12-08T13:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `ea01a19` | 2026-12-08T13:07 | Dec 8 08:05 ET premarket: canary clean, Tue two-way brief given ahead of FOMC/CPI week | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `7fc4e83` | 2026-12-07T21:51 | restamp Dec 7: no high-impact prints; NQ/ES expanded under prior-week lows, under-PWL holds; hike odds ~99% | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
-| `86ae5d9` | 2026-12-07T15:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 
 ## New files in those commits
 

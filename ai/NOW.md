@@ -1,6 +1,6 @@
 # NOW — ledger-desk current truth
-**As of:** 2026-12-09 09:05 ET · **Maintainer:** Claude (session-partner) · **Repo:** `keatrng-cpu/ledger-desk`
-**Tree:** `main` is `2dc559d`. **Canary clean — week-ahead.ts restored by Grok, 1083 lines, verified.**
+**As of:** 2026-12-09 10:05 ET · **Maintainer:** Claude (session-partner) · **Repo:** `keatrng-cpu/ledger-desk`
+**Tree:** `main` is `6eb7cc2`. **Canary clean — week-ahead.ts 1083 lines, month-ahead.ts 814 lines, re-verified.**
 > Current truth only. History is `ai/DECISIONS.md`. Keep under 150 lines.
 
 ## Canary RESOLVED since the 08:05 ET trip
@@ -20,7 +20,7 @@ Per the now-restored `week-ahead.ts` (`WEEK_DEC7_DEC11`, Wed entry) and `news-ca
 - No invented fills or prices. This session has no live gateway/market data — narration only.
 
 ## Last decisions
+## 2026-12-09 — NY AM session-partner run: 10:05 ET mid-session discipline — canary re-verified clean, agent-sync clean, A+-only-now-live + entry/scale rules restated straight from CLAUDE.md's hard-rules table, FOMC 14:00/14:30 ET noted as not yet in blackout range, asked trader about open-position management, pushed notification
 ## 2026-12-09 — NY AM session-partner run: 09:05 ET premarket — canary re-verified CLEAN (Grok already restored week-ahead.ts in `2dc559d`), FOMC-day brief delivered against the live file directly, guard-script bug flagged as still-unfixed
 ## 2026-12-09 — NY AM session-partner run: 08:05 ET premarket — CANARY TRIPPED, week-ahead.ts reduced to placeholder token by two already-landed commits, guard script failed twice now, trader notified with restore command
-## 2026-12-08 — NY AM session-partner run: 10:05 ET mid-session discipline — canary clean, A+-only-now-live + entry/scale rules restated (scale figure re-verified against entry-ticket.ts), asked trader about open-position management, pushed notification
-## 2026-12-08 — NY AM session-partner run: 09:06 ET premarket (2nd) — canary re-verified clean at new HEAD `4eed73e` (Dec hike odds restamped ~99%→~97%/~3%), Tue two-way brief re-verified against files directly
+## 2026-12-08 — NY AM session-partner run: 10:05 ET mid-session discipline — canary clean, A+-only-now-live + entry/scale rules restated (scale figure re-verified against entry-ticket.ts), asked trader about open-position management, pushed notification Tue two-way brief re-verified against files directly
