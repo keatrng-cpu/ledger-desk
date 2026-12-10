@@ -2,17 +2,18 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `52e9f7b`. Fetched origin. Local main matches origin.
+HEAD `1352940`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `4799b10`. 4 commit(s) landed after it.
-Bookmark after this run: `claude` → `52e9f7b`.
+Bookmark was `52e9f7b`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `1352940`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `1352940` | 2026-12-10T14:07 | Dec 10 09:05 ET premarket: canary clean at HEAD, but found week-ahead.ts went to 0 lines on main twice this morning (4th occurrence of recurring truncation, self-healed before this run) and guard script still doesn't block it; CPI-day brief delivered, pushed notification | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `52e9f7b` | 2026-12-10T13:09 | fix: restore week-ahead.ts with FOMC stamp and range notes | M src/lib/trading/week-ahead.ts |
 | `6c4b13c` | 2026-12-10T07:09 | week-ahead: stamp FOMC +25bp actual and update Dec 7-11 range notes (under-PWL holds) | M src/lib/trading/week-ahead.ts |
 | `bf085c4` | 2026-12-10T07:08 | week-ahead: stamp FOMC +25bp actual, update range notes for Dec 7-11 (under-PWL holds) | M src/lib/trading/week-ahead.ts |
@@ -27,7 +28,6 @@ Bookmark after this run: `claude` → `52e9f7b`.
 | `acba308` | 2026-12-09T15:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `d610493` | 2026-12-09T15:07 | Dec 9 10:05 ET mid-session: canary clean, A+-only-now-live + entry/scale rules restated, FOMC 14:00/14:30 confirmed not yet in blackout, asked trader about open-position management, pushed notification | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `6eb7cc2` | 2026-12-09T14:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `382f2e8` | 2026-12-09T14:07 | Dec 9 09:05 ET premarket (2nd): canary re-verified clean (Grok restored week-ahead.ts in 2dc559d), FOMC-day brief delivered, guard-script bug flagged still-unfixed | M ai/DECISIONS.md, M ai/NOW.md |
 
 ## New files in those commits
 
