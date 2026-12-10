@@ -1,1 +1,1 @@
-$(cat /tmp/week-ahead.ts)
+PLACEHOLDER
