@@ -2,17 +2,18 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `d051275`. Fetched origin. Local main matches origin.
+HEAD `4799b10`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `d610493`. 7 commit(s) landed after it.
-Bookmark after this run: `claude` → `d051275`.
+Bookmark was `d051275`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `4799b10`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `4799b10` | 2026-12-10T13:07 | Dec 10 08:05 ET premarket: canary clean, PR #103 restamp-gut fix confirmed, CPI-day A+-only brief delivered, guard-script bug carried forward, pushed notification | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `d051275` | 2026-12-09T16:45 | Merge pull request #103 from keatrng-cpu/fix/plan-files-restore-1209 | — |
 | `3634eb8` | 2026-12-09T16:32 | verify-news-ipo: make the 'calendar ending within a week' fixture date-relative (calendar end minus 6 days); assertion unchanged | M scripts/verify-news-ipo.mjs |
 | `aab6796` | 2026-12-09T16:32 | Restore week-prints.json and week-ahead.ts after the Dec 9 restamp gut; add Dec 9 FOMC decision, replace loose Dec 8 prints rows | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
@@ -27,7 +28,6 @@ Bookmark after this run: `claude` → `d051275`.
 | `3de7552` | 2026-12-09T13:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `10542e0` | 2026-12-09T13:07 | Dec 9 08:05 ET premarket: CANARY TRIPPED, week-ahead.ts reduced to placeholder token | M ai/DECISIONS.md, M ai/NOW.md |
 | `cc85c56` | 2026-12-08T15:51 | Restamp Dec 8: Prod 4.9% / ULC -2.0%, Trade -$120.3B, ADP weekly soft. Session stayed under PWL; Sunday under-PWL plan holds. Hike odds ~98-99% 25bp. Next blackout FOMC Wed 13:45. | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
-| `795a471` | 2026-12-08T15:51 | Restamp Dec 8 prints: productivity 4.9%/ULC -2.0%, trade -$120.3B, ADP weekly soft. Under-PWL holds; hike odds ~98-99% 25bp. No Sunday plan invalidation. | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
 
 ## New files in those commits
 
