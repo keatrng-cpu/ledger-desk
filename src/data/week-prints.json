@@ -621,5 +621,19 @@
     "actual": "+25bps to 4.00\u20134.25%",
     "vs": "exp +25bps (Reuters poll, 93 of 93; CME FedWatch ~95% 25bp / ~5% 50bp) / prev 3.75\u20134.00%",
     "note": "Federal Reserve statement Dec 9 14:00 ET, 12-0 vote, unanimous (no dissents). Statement: activity expanding at a strong pace, inflation remains elevated, 'will deliver price stability'. SEP (federalreserve.gov fomcprojtabl20261209): fed funds median end-2026 4.1%, end-2027 4.6% (Sep 4.1%), end-2028 4.1%; 8 of 18 see a third 2027 hike (Reuters). Hawkish. Warsh presser 14:30 ET: 'Inflation is too high.' Jan hike odds ~70% (CME, Reuters). https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm https://www.investing.com/news/economy-news/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027-5077188"
+  },
+  {
+    "date": "2026-12-10",
+    "name": "CPI (Nov)",
+    "actual": "-0.1% MoM / +3.7% YoY; core +0.2% / +2.9%",
+    "vs": "exp ~0.0% to +0.1% MoM / ~3.7-3.8% YoY; core ~0.2% / ~2.9%; prev Oct +0.4% / core +0.3%",
+    "note": "BLS official Dec 10 08:30 ET. Headline fell on energy (-4.6%, gasoline -8.6%). Core in-line. YoY headline 3.7% (same as Sep last full). Shelter +0.4%. Not a soft enough print to reverse hike path. Source: https://www.bls.gov/news.release/cpi.nr0.htm"
+  },
+  {
+    "date": "2026-12-10",
+    "name": "Initial Jobless Claims",
+    "actual": "193k",
+    "vs": "exp ~192-194k / prev 181k",
+    "note": "DOL week ending Dec 5. +12k from 57-year low. 4-wk avg 191.75k. Continuing 1.661M (week ending Nov 28). Soft-to-in-line; labor still tight. No NFP/ISM today."
   }
 ]

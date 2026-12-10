@@ -843,7 +843,7 @@ export const WEEK_DEC7_DEC11: WeekPlan = {
     "Prior week (Nov 30–Dec 4) tape stayed well under Oct 26–30 seed PWL after soft NFP -6k (NQ ~26,883–27,737 / ES ~7,308–7,420). Opens inside the post-breakdown range. FOMC +25bp to 4.00-4.25% unanimous; SEP end-2027 median 4.6%. Jan hike odds ~70-76% further (CME). Soft NFP does not invalidate under-PWL. Do not invent CWH/CWL.",
   po3: "Mon range-build. Tue trade/productivity. Wed FOMC is the event. Thu CPI is the secondary. Fri digest.",
   macro:
-    "Mon no high-impact. Tue International Trade (Oct) + Nonfarm Productivity/ULC (Q3) 08:30 medium printed Prod +4.9%/ULC -2.0%, Trade -$120.3B. Wed FOMC Rate Decision +25bps to 4.00–4.25% unanimous 12-0 + SEP (end-2027 median 4.6%) + Press Conference. Thu CPI (Nov) 08:30 high + Initial Jobless Claims 08:30 medium. Fri light. Jan hike odds ~70-76% (CME post-FOMC). Live CWH/CWL from bars. This-week so far NQ ~26,310–27,120 / ES ~7,136–7,331, expanded under prior-week lows, still well under seed PWL 29,904 / 7,707.25.",
+    "Mon no high-impact. Tue International Trade (Oct) + Nonfarm Productivity/ULC (Q3) 08:30 medium printed Prod +4.9%/ULC -2.0%, Trade -$120.3B. Wed FOMC Rate Decision +25bps to 4.00–4.25% unanimous 12-0 + SEP (end-2027 median 4.6%) + Press Conference. Thu CPI (Nov) printed -0.1% m/m / +3.7% y/y, core +0.2%/2.9% (in-line energy-led soft) + claims 193k. Fri light. Jan hike odds ~80% (CME post-CPI). Live CWH/CWL from bars. This-week so far NQ ~26,050–27,120 / ES ~7,065–7,331, expanded under prior-week lows, still well under seed PWL 29,904 / 7,707.25.",
   asymmetry:
     "A+ into the prints. Flatten before FOMC and before CPI unless already BE. blake_mech longs stay paper.",
   nq: {
@@ -932,13 +932,14 @@ export const WEEK_DEC7_DEC11: WeekPlan = {
       dailyBias: "Event / A+ only",
       kind: "a_plus_only",
       news: [
-        { timeEt: "08:30", name: "CPI (Nov)", impact: "high", note: "" },
-        { timeEt: "08:30", name: "Initial Jobless Claims", impact: "medium", note: "" },
+        { timeEt: "08:30", name: "CPI (Nov)", impact: "high", note: "Printed -0.1% m/m / +3.7% y/y; core +0.2%/2.9%", actual: "-0.1% MoM / +3.7% YoY; core +0.2% / +2.9%", vs: "exp ~0.0-0.1% / ~3.7-3.8%; core ~0.2%/2.9%" },
+        { timeEt: "08:30", name: "Initial Jobless Claims", impact: "medium", note: "Printed 193k", actual: "193k", vs: "exp ~192-194k / prev 181k" },
       ],
-      likelyTape: "CPI Nov at 8:30 after FOMC. Under seed PWL context. No PWH/PWL take expected.",
-      trade: "Blackout 8:15–9:00. A+ only after 10:00. Stand unless clear structure.",
+      likelyTape: "CPI -0.1% m/m (energy-led) / core +0.2% in-line; claims 193k. Session sold: NQ ~26,050–27,058 / ES ~7,065–7,302, still well under seed PWL (29,904 / 7,707.25). Under-PWL context holds; no PWH/PWL take.",
+      trade: "Blackout 8:15–9:00 already past. A+ only after 10:00. Stand unless clear structure.",
       skipIf: "No entry 8:15–9:00. No multi-day. No fade of first impulse without MSS.",
       pathNote: "Post-FOMC under-PWL holds. Live CWH/CWL from bars. Soft NFP does not invalidate. Flatten into weekend if no structure.",
+      printed: true,
     },
     {
       date: "2026-12-11",
