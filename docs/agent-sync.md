@@ -2,17 +2,18 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `f54a26d`. Fetched origin. Local main matches origin.
+HEAD `ddc8664`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `f54a26d`. 15 commit(s) landed after it.
-Bookmark after this run: `claude` → `f54a26d`.
+Bookmark was `f54a26d`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `ddc8664`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `ddc8664` | 2026-12-11T15:06 | Dec 11 10:05 ET mid-session discipline: canary clean, A+-only-now-live + entry/scale rules restated, drawdown figure re-verified against entry-ticket.ts before relaying, asked trader about open-position management | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `f54a26d` | 2026-12-11T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `416cce5` | 2026-12-11T14:07 | Dec 11 09:05 ET premarket: canary clean at HEAD, but flagged 6th occurrence of truncation bug (Grok's own commit stubbed week-ahead.ts to PLACEHOLDER on main for ~3min, self-healed) and that the guard still isn't a blocking local hook; Fri digest-day brief delivered, standing constraints restated, pushed notification | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `fcd92e7` | 2026-12-11T07:16 | Fix Dec 7-11 week-ahead range notes: NQ low ~25,638, ES low ~6,990 | M src/lib/trading/week-ahead.ts |
@@ -27,7 +28,6 @@ Bookmark after this run: `claude` → `f54a26d`.
 | `52e9f7b` | 2026-12-10T13:09 | fix: restore week-ahead.ts with FOMC stamp and range notes | M src/lib/trading/week-ahead.ts |
 | `6c4b13c` | 2026-12-10T07:09 | week-ahead: stamp FOMC +25bp actual and update Dec 7-11 range notes (under-PWL holds) | M src/lib/trading/week-ahead.ts |
 | `bf085c4` | 2026-12-10T07:08 | week-ahead: stamp FOMC +25bp actual, update range notes for Dec 7-11 (under-PWL holds) | M src/lib/trading/week-ahead.ts |
-| `259e411` | 2026-12-10T13:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 
 ## New files in those commits
 
