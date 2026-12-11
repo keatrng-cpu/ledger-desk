@@ -1,6 +1,6 @@
 # NOW — ledger-desk current truth
-**As of:** 2026-12-11 09:05 ET · **Maintainer:** Claude (session-partner) · **Repo:** `keatrng-cpu/ledger-desk`
-**Tree:** `main` is `fcd92e7`. **Canary clean at HEAD — week-ahead.ts 1043 lines, month-ahead.ts 814 lines.**
+**As of:** 2026-12-11 10:05 ET · **Maintainer:** Claude (session-partner) · **Repo:** `keatrng-cpu/ledger-desk`
+**Tree:** `main` is `f54a26d`. **Canary clean at HEAD — week-ahead.ts 1043 lines, month-ahead.ts 814 lines, no truncation since the 09:05 ET check.**
 > Current truth only. History is `ai/DECISIONS.md`. Keep under 150 lines.
 
 ## Truncation bug — RECURRED again this morning, landed on main, self-healed in 3 min
@@ -11,17 +11,19 @@ FOMC (Dec 9): **+25bps to 4.00–4.25%, unanimous 12-0**, hawkish SEP (8/18 see 
 
 ## Today — Fri Dec 11, digest day (post-CPI)
 Per `week-ahead.ts` (`WEEK_DEC7_DEC11`, Fri entry) and `news-calendar.json` (cross-checked, both show **no scheduled high-impact releases today**):
-- Daily bias: **Selective / digest.** Standing CLAUDE.md rule still applies live: after 10:00 ET it's A+ only unless already in a trade.
+- Daily bias: **Selective / digest.** **A+-only window is now live (past 10:00 ET)** — nothing below A+ prints unless already in a trade.
 - No scheduled news today → no news blackout window today.
 - Plan: A+ only on clean raid + MSS. Stand otherwise. Skip-if: no clean structure, no multi-day swing.
 - PATH note: Sunday under-PWL story holds into Fri close; live CWH/CWL from bars only; flatten into the weekend.
 - Standing constraints restated: Judas 09:30–09:45 ET blocked until manipulation resolves (needs sub-15m tape); one book/day (MNQ or ES, never both same bias); max 2/killzone; daily halt 2% / weekly 5%.
+- Mid-session reminders delivered 10:05 ET: entry = rest the limit at CE, never pay the print; scale = 50% off at T1, stop to BE, runner to T2 (+0.50R/t, 122 filled plans) — abandoning it ("protect early": bank at +1R / BE off +1R MFE / trailing) measured −0.18R to −0.41R and pushes drawdown 24%→45% (verbatim, `src/lib/trading/entry-ticket.ts:169`). Asked trader whether a position is open and its management matches the scale rule — unanswerable from the repo alone, no live gateway/position data here.
 
 ## Live constraints
 - If copy and `src/lib/aplus/config.ts` disagree, code wins. Agents never change those numbers.
 - No invented fills or prices. This session has no live gateway/market data — narration only.
 
 ## Last decisions
+## 2026-12-11 — NY AM session-partner run: 10:05 ET mid-session discipline — canary re-verified clean (main `f54a26d`, agent-sync shows nothing new since 09:05 ET bookmark commit), A+-only-now-live + entry/scale rules restated from CLAUDE.md, drawdown figure in the scheduled prompt re-verified verbatim against `entry-ticket.ts:169` before relaying (desk-accuracy), asked trader about open-position management, pushed notification
 ## 2026-12-11 — NY AM session-partner run: 09:05 ET premarket — canary clean at HEAD, but agent-sync surfaced that Grok's own commit truncated week-ahead.ts to a PLACEHOLDER stub on main for ~3 min this morning before self-healing (6th occurrence, guard still not a blocking hook locally); Fri digest-day brief delivered, standing constraints restated, pushed notification
 ## 2026-12-11 — NY AM session-partner run: 08:05 ET premarket — canary clean (1086/814 lines, no truncation overnight), agent-sync showed one new commit (Grok's Dec 10 CPI-actuals restamp, read and absorbed), Fri digest-day brief delivered (no scheduled news today, selective/A+-on-structure-only), standing session constraints restated, pushed notification
 ## 2026-12-10 — NY AM session-partner run: 10:05 ET mid-session discipline — canary re-verified clean (main `6d2b9d8`, agent-sync shows nothing new since 09:05 bookmark commit), A+-only-now-live + entry/scale rules restated from CLAUDE.md, confirmed CPI/Jobless-Claims ±15m blackout already ended (08:45 ET), asked trader about open-position management, pushed notification
