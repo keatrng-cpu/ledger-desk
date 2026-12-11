@@ -947,10 +947,11 @@ export const WEEK_DEC7_DEC11: WeekPlan = {
       dailyBias: "Selective / digest",
       kind: "selective",
       news: [],
-      likelyTape: "Post-CPI digest. Still under seed PWL. Two-way unless A+.",
+      likelyTape: "No high-impact. Session NQ ~25,638–26,520 / ES ~6,990–7,128, still well under seed PWL (NQ 29,904 / ES 7,707.25). Under-PWL context holds; no PWH/PWL take. Digest after soft CPI.",
       trade: "A+ only on clean raid + MSS. Stand otherwise.",
       skipIf: "No clean structure. No multi-day swing.",
-      pathNote: "Sunday under-PWL story holds into Fri close. Live CWH/CWL from bars. Flatten into weekend.",
+      pathNote: "Sunday under-PWL story holds into Fri close. Live CWH/CWL from bars. No HTF trend invented. Flatten into weekend.",
+      printed: true,
     },
   ],
 };
