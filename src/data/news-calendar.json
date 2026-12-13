@@ -544,5 +544,59 @@
     "timeEt": "08:30",
     "name": "Initial Jobless Claims",
     "impact": "medium"
+  },
+  {
+    "date": "2026-12-15",
+    "timeEt": "08:30",
+    "name": "PPI (Nov)",
+    "impact": "high"
+  },
+  {
+    "date": "2026-12-15",
+    "timeEt": "08:30",
+    "name": "Empire State Manufacturing (Dec)",
+    "impact": "medium"
+  },
+  {
+    "date": "2026-12-16",
+    "timeEt": "08:30",
+    "name": "Retail Sales (Nov)",
+    "impact": "high"
+  },
+  {
+    "date": "2026-12-16",
+    "timeEt": "09:15",
+    "name": "Industrial Production (Nov)",
+    "impact": "medium"
+  },
+  {
+    "date": "2026-12-16",
+    "timeEt": "09:45",
+    "name": "S&P Global Flash PMI (Dec)",
+    "impact": "medium"
+  },
+  {
+    "date": "2026-12-17",
+    "timeEt": "08:30",
+    "name": "Housing Starts & Permits (Nov)",
+    "impact": "medium"
+  },
+  {
+    "date": "2026-12-17",
+    "timeEt": "08:30",
+    "name": "Initial Jobless Claims",
+    "impact": "medium"
+  },
+  {
+    "date": "2026-12-17",
+    "timeEt": "08:30",
+    "name": "Import/Export Prices (Nov)",
+    "impact": "medium"
+  },
+  {
+    "date": "2026-12-18",
+    "timeEt": "10:00",
+    "name": "UMich Sentiment (Dec F)",
+    "impact": "medium"
   }
 ]

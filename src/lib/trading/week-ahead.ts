@@ -956,7 +956,129 @@ export const WEEK_DEC7_DEC11: WeekPlan = {
   ],
 };
 
-const WEEK_PLANS: WeekPlan[] = [WEEK_DEC7_DEC11, WEEK_NOV30_DEC4, WEEK_NOV23_NOV27, WEEK_NOV16_NOV20, WEEK_NOV9_NOV13, WEEK_NOV2_NOV6, WEEK_OCT26_OCT30];
+
+/** Week of Dec 14 – Dec 18 2026. PPI Tue → Retail Wed → Housing/claims Thu → UMich Fri. */
+export const WEEK_DEC14_DEC18: WeekPlan = {
+  id: "2026-12-14",
+  weekLabel: "Dec 14 – Dec 18, 2026",
+  weekStart: "2026-12-14",
+  weekEnd: "2026-12-18",
+  headline:
+    "Post-FOMC/CPI digest. PPI Tue 8:30, Retail Sales Wed 8:30, Housing+claims Thu 8:30, UMich Fri 10:00. No multi-day into year-end.",
+  htfBias:
+    "Prior week (Dec 7–11) tape expanded under Oct 26–30 seed PWL after soft NFP -6k and FOMC +25bp to 4.00-4.25% unanimous + soft CPI -0.1% m/m / core +0.2%. Opens after under-PWL (NQ session ~25,638–27,120 / ES ~6,990–7,331). Jan hike odds ~80% (CME FedWatch). Soft CPI does not invalidate under-PWL. Do not invent CWH/CWL.",
+  po3: "Mon range-build. Tue PPI manipulates. Wed Retail distributes. Thu Housing/claims. Fri UMich digest.",
+  macro:
+    "Mon no high-impact. Tue Empire State + PPI (Nov) 08:30. Wed Retail Sales (Nov) 08:30 + Industrial Production 09:15 + Flash PMI 09:45. Thu Housing Starts (Nov) + Import Prices + claims 08:30 + Philly Fed. Fri UMich (Dec F) 10:00. Jan hike odds ~80% further (CME). Live CWH/CWL from bars. Prior-week range under seed PWL 29,904 / 7,707.25.",
+  asymmetry:
+    "A+ into the prints. Flatten before PPI/Retail unless already BE. blake_mech longs stay paper.",
+  nq: {
+    settle: 26000,
+    rangeLo: 25638,
+    rangeHi: 27120,
+    pwh: 31095,
+    pwl: 29904,
+    eq: 30500,
+    drawUp: "Prior seed 31,095 then next BSL — only if tape is already there",
+    drawDown: "Prior-week lows under ~25,638 then next SSL",
+    note: "PWH/PWL = Oct 26–30 seed (already broken). Prior week (Dec 7–11) NQ ~25,638–27,120. Live CWH/CWL from bars. Do not hardcode a take into the seed.",
+  },
+  es: {
+    settle: 7100,
+    rangeLo: 6990,
+    rangeHi: 7331,
+    pwh: 7848.5,
+    pwl: 7707.25,
+    eq: 7778,
+    drawUp: "Prior seed 7,848.50",
+    drawDown: "Prior-week lows under ~6,990 then next SSL",
+    note: "PWH/PWL = Oct 26–30 seed. Prior week ES ~6,990–7,331. Live CWH/CWL from bars. No fake live prints.",
+  },
+  filters: [
+    "±15 min: PPI Tue 08:30 · Retail Wed 08:30 · Housing/claims Thu 08:30",
+    "No entry 8:00–8:45 Tue/Wed/Thu",
+    "Judas on. One book. PATH floor 0.65.",
+  ],
+  ops: [
+    "Tue stand 9:45–10:15",
+    "Wed stand 9:45–10:15",
+    "Thu stand 9:45–10:15",
+    "Fri A+ only after 10:00",
+  ],
+  outcomes: [
+    { p: 40, name: "Hot PPI and/or hot Retail", detail: "Further hike repricing. NQ-lead lower under prior PWL. Short after BSL raid + MSS." },
+    { p: 35, name: "In-line slate", detail: "Two-way under prior PWL. Stand unless A+. Jan odds already elevated." },
+    { p: 25, name: "Soft PPI / soft Retail", detail: "Squeeze. Long only SSL in discount + MSS. Still flatten into next print." },
+  ],
+  days: [
+    {
+      date: "2026-12-14",
+      weekday: "Mon",
+      dailyBias: "Neutral / range-build",
+      kind: "range_build",
+      news: [],
+      likelyTape: "No high-impact. Opens after prior-week under-PWL expansion. Range-build expected.",
+      trade: "Mechanical only on prior-week H/L raid + MSS.",
+      skipIf: "No raid of prior-week extremes.",
+      pathNote: "Sunday under-PWL story holds into Mon close. Live CWH/CWL from bars.",
+    },
+    {
+      date: "2026-12-15",
+      weekday: "Tue",
+      dailyBias: "Neutral / two-way",
+      kind: "two_way",
+      news: [
+        { timeEt: "08:30", name: "PPI (Nov)", impact: "high", note: "" },
+        { timeEt: "08:30", name: "Empire State Manufacturing (Dec)", impact: "medium", note: "" },
+      ],
+      likelyTape: "PPI is the event. Still under seed PWL.",
+      trade: "Stand 9:45–10:15 unless A+ after the print.",
+      skipIf: "No clear MSS after the print. No entry 8:00-8:45.",
+      pathNote: "Under-PWL context intact. Live CWH/CWL from bars.",
+    },
+    {
+      date: "2026-12-16",
+      weekday: "Wed",
+      dailyBias: "Event / selective",
+      kind: "event",
+      news: [
+        { timeEt: "08:30", name: "Retail Sales (Nov)", impact: "high", note: "" },
+        { timeEt: "09:15", name: "Industrial Production (Nov)", impact: "medium", note: "" },
+      ],
+      likelyTape: "Retail is the event. Post-PPI under-PWL selective.",
+      trade: "Blackout 8:00–8:45. A+ only after second impulse.",
+      skipIf: "No entry 8:00-8:45. No clear MSS. No multi-day into Thu.",
+      pathNote: "Under-PWL holds. Live CWH/CWL from bars.",
+    },
+    {
+      date: "2026-12-17",
+      weekday: "Thu",
+      dailyBias: "Two-way / selective",
+      kind: "two_way",
+      news: [
+        { timeEt: "08:30", name: "Housing Starts & Permits (Nov)", impact: "medium", note: "" },
+        { timeEt: "08:30", name: "Initial Jobless Claims", impact: "medium", note: "" },
+      ],
+      likelyTape: "Housing + claims. Still under seed PWL.",
+      trade: "Stand 9:45–10:15 unless A+ after the cluster.",
+      skipIf: "No clear MSS. No multi-day into Fri.",
+      pathNote: "Under-PWL context holds. Live CWH/CWL from bars.",
+    },
+    {
+      date: "2026-12-18",
+      weekday: "Fri",
+      dailyBias: "Selective / digest",
+      kind: "selective",
+      news: [{ timeEt: "10:00", name: "UMich Sentiment (Dec F)", impact: "medium", note: "" }],
+      likelyTape: "UMich medium. Digest into weekend.",
+      trade: "A+ only on clean raid + MSS. Stand otherwise.",
+      skipIf: "No clean structure. No multi-day swing.",
+      pathNote: "Sunday under-PWL story holds into Fri close. Live CWH/CWL from bars. Flatten into weekend.",
+    },
+  ],
+};
+
+const WEEK_PLANS: WeekPlan[] = [WEEK_DEC14_DEC18, WEEK_DEC7_DEC11, WEEK_NOV30_DEC4, WEEK_NOV23_NOV27, WEEK_NOV16_NOV20, WEEK_NOV9_NOV13, WEEK_NOV2_NOV6, WEEK_OCT26_OCT30];
 
 function addDays(dateKey: string, n: number): string {
   const [y, m, d] = dateKey.split("-").map(Number);
