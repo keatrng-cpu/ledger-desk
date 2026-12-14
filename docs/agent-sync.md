@@ -2,17 +2,19 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `6720f0e`. Fetched origin. Local main matches origin.
+HEAD `e701664`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `875a324`. 1 commit(s) landed after it.
-Bookmark after this run: `claude` → `6720f0e`.
+Bookmark was `6720f0e`. 2 commit(s) landed after it.
+Bookmark after this run: `claude` → `e701664`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `e701664` | 2026-12-14T15:07 | Dec 14 10:05 ET mid-session discipline: canary clean, A+-only rules restated, scale-rule figures re-verified | M ai/DECISIONS.md, M ai/NOW.md |
+| `5ff9a20` | 2026-12-14T15:06 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `6720f0e` | 2026-12-14T15:06 | agent-sync: bookmark claude post-check 10:05 ET | M docs/agent-sync.json, M docs/agent-sync.md |
 | `875a324` | 2026-12-14T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `04d01cf` | 2026-12-14T14:07 | Dec 14 09:05 ET premarket: canary re-verified clean, Mon brief unchanged | M ai/DECISIONS.md, M ai/NOW.md |
@@ -26,8 +28,6 @@ Bookmark after this run: `claude` → `6720f0e`.
 | `038274b` | 2026-12-11T09:56 | Merge pull request #104 from keatrng-cpu/fix/week-ahead-restore-1211 | — |
 | `cda277c` | 2026-12-11T09:41 | Restore week-ahead.ts from ec8e45c7 + Dec 7-11 range notes | M src/lib/trading/week-ahead.ts |
 | `c5268f5` | 2026-12-11T15:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `ddc8664` | 2026-12-11T15:06 | Dec 11 10:05 ET mid-session discipline: canary clean, A+-only-now-live + entry/scale rules restated, drawdown figure re-verified against entry-ticket.ts before relaying, asked trader about open-position management | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
-| `f54a26d` | 2026-12-11T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 
 ## New files in those commits
 
