@@ -2,17 +2,18 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `c024532`. Fetched origin. Local main matches origin.
+HEAD `f11de88`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `ddc8664`. 8 commit(s) landed after it.
-Bookmark after this run: `claude` → `c024532`.
+Bookmark was `c024532`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `f11de88`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `f11de88` | 2026-12-14T13:07 | Dec 14 08:05 ET premarket: canary clean, Mon range-build brief delivered | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `c024532` | 2026-12-13T22:19 | Sunday restamp Dec 13 2026: add Dec 14–18 week plan, update calendar + Dec month prose | M src/data/news-calendar.json, M src/lib/trading/month-ahead.ts, M src/lib/trading/week-ahead.ts |
 | `44e74bb` | 2026-12-11T21:52 | Add Dec 11 2026 no high-impact print entry | — |
 | `b8ca05d` | 2026-12-11T21:51 | Restamp Fri Dec 11 session: NQ/ES under seed PWL, Sunday plan holds | M src/lib/trading/week-ahead.ts |
@@ -27,7 +28,6 @@ Bookmark after this run: `claude` → `c024532`.
 | `fcd92e7` | 2026-12-11T07:16 | Fix Dec 7-11 week-ahead range notes: NQ low ~25,638, ES low ~6,990 | M src/lib/trading/week-ahead.ts |
 | `628a1a4` | 2026-12-11T07:13 | Update Dec 7-11 week-ahead range notes for live NQ/ES lows | M src/lib/trading/week-ahead.ts |
 | `ec8e45c` | 2026-12-11T13:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `a22eb04` | 2026-12-11T13:07 | Dec 11 08:05 ET premarket: canary clean, Grok's Dec 10 CPI-actuals restamp absorbed, Fri digest-day brief delivered (no scheduled news), standing session constraints restated, pushed notification | M ai/DECISIONS.md, M ai/NOW.md |
 
 ## New files in those commits
 
