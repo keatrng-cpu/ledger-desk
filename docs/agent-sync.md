@@ -2,17 +2,19 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `f11de88`. Fetched origin. Local main matches origin.
+HEAD `04d01cf`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `c024532`. 1 commit(s) landed after it.
-Bookmark after this run: `claude` → `f11de88`.
+Bookmark was `f11de88`. 2 commit(s) landed after it.
+Bookmark after this run: `claude` → `04d01cf`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `04d01cf` | 2026-12-14T14:07 | Dec 14 09:05 ET premarket: canary re-verified clean, Mon brief unchanged | M ai/DECISIONS.md, M ai/NOW.md |
+| `cebd440` | 2026-12-14T13:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `f11de88` | 2026-12-14T13:07 | Dec 14 08:05 ET premarket: canary clean, Mon range-build brief delivered | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `c024532` | 2026-12-13T22:19 | Sunday restamp Dec 13 2026: add Dec 14–18 week plan, update calendar + Dec month prose | M src/data/news-calendar.json, M src/lib/trading/month-ahead.ts, M src/lib/trading/week-ahead.ts |
 | `44e74bb` | 2026-12-11T21:52 | Add Dec 11 2026 no high-impact print entry | — |
@@ -26,8 +28,6 @@ Bookmark after this run: `claude` → `f11de88`.
 | `f54a26d` | 2026-12-11T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `416cce5` | 2026-12-11T14:07 | Dec 11 09:05 ET premarket: canary clean at HEAD, but flagged 6th occurrence of truncation bug (Grok's own commit stubbed week-ahead.ts to PLACEHOLDER on main for ~3min, self-healed) and that the guard still isn't a blocking local hook; Fri digest-day brief delivered, standing constraints restated, pushed notification | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `fcd92e7` | 2026-12-11T07:16 | Fix Dec 7-11 week-ahead range notes: NQ low ~25,638, ES low ~6,990 | M src/lib/trading/week-ahead.ts |
-| `628a1a4` | 2026-12-11T07:13 | Update Dec 7-11 week-ahead range notes for live NQ/ES lows | M src/lib/trading/week-ahead.ts |
-| `ec8e45c` | 2026-12-11T13:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 
 ## New files in those commits
 
