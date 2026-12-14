@@ -2,17 +2,18 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `04d01cf`. Fetched origin. Local main matches origin.
+HEAD `875a324`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `f11de88`. 2 commit(s) landed after it.
-Bookmark after this run: `claude` → `04d01cf`.
+Bookmark was `04d01cf`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `875a324`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `875a324` | 2026-12-14T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `04d01cf` | 2026-12-14T14:07 | Dec 14 09:05 ET premarket: canary re-verified clean, Mon brief unchanged | M ai/DECISIONS.md, M ai/NOW.md |
 | `cebd440` | 2026-12-14T13:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `f11de88` | 2026-12-14T13:07 | Dec 14 08:05 ET premarket: canary clean, Mon range-build brief delivered | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
@@ -27,7 +28,6 @@ Bookmark after this run: `claude` → `04d01cf`.
 | `ddc8664` | 2026-12-11T15:06 | Dec 11 10:05 ET mid-session discipline: canary clean, A+-only-now-live + entry/scale rules restated, drawdown figure re-verified against entry-ticket.ts before relaying, asked trader about open-position management | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `f54a26d` | 2026-12-11T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `416cce5` | 2026-12-11T14:07 | Dec 11 09:05 ET premarket: canary clean at HEAD, but flagged 6th occurrence of truncation bug (Grok's own commit stubbed week-ahead.ts to PLACEHOLDER on main for ~3min, self-healed) and that the guard still isn't a blocking local hook; Fri digest-day brief delivered, standing constraints restated, pushed notification | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
-| `fcd92e7` | 2026-12-11T07:16 | Fix Dec 7-11 week-ahead range notes: NQ low ~25,638, ES low ~6,990 | M src/lib/trading/week-ahead.ts |
 
 ## New files in those commits
 
