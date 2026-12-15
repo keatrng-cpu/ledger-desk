@@ -2,17 +2,24 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `e701664`. Fetched origin. Local main matches origin.
+HEAD `be39289`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `6720f0e`. 2 commit(s) landed after it.
-Bookmark after this run: `claude` → `e701664`.
+Bookmark was `059962d`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `be39289`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `be39289` | 2026-12-15T13:07 | Dec 15 08:05 ET premarket: canary clean, Tue PPI-day two-way brief delivered | M ai/DECISIONS.md, M ai/NOW.md |
+| `059962d` | 2026-12-14T16:53 | Merge pull request #105 from keatrng-cpu/fix/plan-files-restore-1214 | — |
+| `270b394` | 2026-12-14T16:41 | Restore plan files from 6be872e1 after the Dec 14 restamp gut | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
+| `00661e4` | 2026-12-14T15:52 | Restore full week-prints.json and stamp Mon Dec 14 no-print + tape note | M src/data/week-prints.json |
+| `363b948` | 2026-12-14T15:52 | Fix restamp: correct week-prints and week-ahead for Mon Dec 14 (no high-impact; tape inside prior-week). | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
+| `1d721ce` | 2026-12-14T15:52 | Restamp Mon Dec 14: no high-impact prints; session inside prior-week under-PWL, Sunday range-build holds. Jan hike odds ~82-84%. | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
+| `6be872e` | 2026-12-14T15:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `e701664` | 2026-12-14T15:07 | Dec 14 10:05 ET mid-session discipline: canary clean, A+-only rules restated, scale-rule figures re-verified | M ai/DECISIONS.md, M ai/NOW.md |
 | `5ff9a20` | 2026-12-14T15:06 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `6720f0e` | 2026-12-14T15:06 | agent-sync: bookmark claude post-check 10:05 ET | M docs/agent-sync.json, M docs/agent-sync.md |
@@ -21,13 +28,6 @@ Bookmark after this run: `claude` → `e701664`.
 | `cebd440` | 2026-12-14T13:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `f11de88` | 2026-12-14T13:07 | Dec 14 08:05 ET premarket: canary clean, Mon range-build brief delivered | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `c024532` | 2026-12-13T22:19 | Sunday restamp Dec 13 2026: add Dec 14–18 week plan, update calendar + Dec month prose | M src/data/news-calendar.json, M src/lib/trading/month-ahead.ts, M src/lib/trading/week-ahead.ts |
-| `44e74bb` | 2026-12-11T21:52 | Add Dec 11 2026 no high-impact print entry | — |
-| `b8ca05d` | 2026-12-11T21:51 | Restamp Fri Dec 11 session: NQ/ES under seed PWL, Sunday plan holds | M src/lib/trading/week-ahead.ts |
-| `97bbc3c` | 2026-12-11T21:51 | Fix week-prints.json after bad restamp; add Dec 11 no-print entry | M src/data/week-prints.json |
-| `5566903` | 2026-12-11T15:51 | Restamp Fri Dec 11 2026: no high-impact prints; NQ/ES session under seed PWL, Sunday under-PWL plan holds | M src/data/week-prints.json |
-| `038274b` | 2026-12-11T09:56 | Merge pull request #104 from keatrng-cpu/fix/week-ahead-restore-1211 | — |
-| `cda277c` | 2026-12-11T09:41 | Restore week-ahead.ts from ec8e45c7 + Dec 7-11 range notes | M src/lib/trading/week-ahead.ts |
-| `c5268f5` | 2026-12-11T15:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 
 ## New files in those commits
 
