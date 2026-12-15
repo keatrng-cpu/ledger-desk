@@ -2,17 +2,18 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `163a300`. Fetched origin. Local main matches origin.
+HEAD `e994b7f`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `be39289`. 1 commit(s) landed after it.
-Bookmark after this run: `claude` → `163a300`.
+Bookmark was `163a300`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `e994b7f`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `e994b7f` | 2026-12-15T14:07 | Dec 15 09:05 ET premarket (repeat firing): canary clean, PPI-day brief re-delivered, no notification | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `163a300` | 2026-12-15T13:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `be39289` | 2026-12-15T13:07 | Dec 15 08:05 ET premarket: canary clean, Tue PPI-day two-way brief delivered | M ai/DECISIONS.md, M ai/NOW.md |
 | `059962d` | 2026-12-14T16:53 | Merge pull request #105 from keatrng-cpu/fix/plan-files-restore-1214 | — |
@@ -27,7 +28,6 @@ Bookmark after this run: `claude` → `163a300`.
 | `875a324` | 2026-12-14T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `04d01cf` | 2026-12-14T14:07 | Dec 14 09:05 ET premarket: canary re-verified clean, Mon brief unchanged | M ai/DECISIONS.md, M ai/NOW.md |
 | `cebd440` | 2026-12-14T13:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `f11de88` | 2026-12-14T13:07 | Dec 14 08:05 ET premarket: canary clean, Mon range-build brief delivered | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 
 ## New files in those commits
 
