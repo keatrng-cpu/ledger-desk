@@ -1,5 +1,5 @@
 # NOW — ledger-desk current truth
-**As of:** 2026-12-15 08:06 ET · **Maintainer:** Claude (session-partner) · **Repo:** `keatrng-cpu/ledger-desk`
+**As of:** 2026-12-15 09:05 ET · **Maintainer:** Claude (session-partner) · **Repo:** `keatrng-cpu/ledger-desk`
 **Tree:** HEAD `059962d` (merge of PR #105, which restored week-ahead.ts/week-prints.json after a Dec 14 restamp gut). **Canary clean at HEAD — week-ahead.ts 1209 lines, month-ahead.ts 814 lines, no truncation.**
 > Current truth only. History is `ai/DECISIONS.md`. Keep under 150 lines.
 
@@ -17,6 +17,7 @@ Per `week-ahead.ts` (`WEEK_DEC14_DEC18`, Tue entry, src/lib/trading/week-ahead.t
 - No invented fills or prices. This session has no live gateway/market data — narration only.
 
 ## Last decisions
+## 2026-12-15 — NY AM session-partner run: 09:05 ET premarket (repeat firing, PPI now past) — canary re-verified clean (1209/814 lines), agent-sync shows nothing new since own post-push bookmark (no Grok activity), Tue two-way/PPI-day brief re-delivered unchanged (PPI 08:30 ET high already printed — no live feed this session, actual not reported; Empire State medium, cross-checked week-ahead.ts vs news-calendar.json), standing constraints restated, no notification (nothing newly actionable — PPI already behind us, no live read to flag)
 ## 2026-12-15 — NY AM session-partner run: 08:05 ET premarket — canary clean (1209/814 lines), agent-sync shows nothing new since own Dec 14 10:05 ET bookmark beyond prior own runs + PR #105 (restore of the Dec 14 restamp gut — no Grok activity), Tue two-way/PPI-day brief delivered (PPI 08:30 ET high + Empire State medium, cross-checked week-ahead.ts vs news-calendar.json — both agree), no-entry 8:00-8:45 window flagged ~24min out, standing constraints restated, pushed notification (PPI inside the hour)
 ## 2026-12-14 — NY AM session-partner run: 10:05 ET mid-session discipline — canary re-verified clean (1209/814 lines, no Grok activity since last bookmark), push hit a transient non-fast-forward rejection that cleared on retry (origin unchanged, own commits only), A+-only-now-live + entry/scale rules restated, drawdown/R figures re-verified verbatim against `entry-ticket.ts:27-30,169` before relaying (desk-accuracy), asked trader about open-position management, no notification (nothing actionable to surface)
 ## 2026-12-14 — NY AM session-partner run: 09:05 ET premarket (25 min pre-Judas) — canary re-verified clean (1209/814 lines, main `cebd440`, agent-sync shows nothing new since own 08:05 bookmark commit, no Grok activity), Mon range-build brief re-delivered unchanged (no scheduled news today, cross-checked news-calendar.json has no Dec 14 entry), standing session constraints restated, pushed notification
