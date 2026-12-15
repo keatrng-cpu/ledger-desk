@@ -2,17 +2,19 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `e994b7f`. Fetched origin. Local main matches origin.
+HEAD `457eef2`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `163a300`. 1 commit(s) landed after it.
-Bookmark after this run: `claude` → `e994b7f`.
+Bookmark was `e994b7f`. 2 commit(s) landed after it.
+Bookmark after this run: `claude` → `457eef2`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `457eef2` | 2026-12-15T15:06 | Dec 15 10:05 ET mid-session discipline: canary clean, A+-only rules restated, scale figures re-verified | M ai/DECISIONS.md, M ai/NOW.md |
+| `53358eb` | 2026-12-15T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `e994b7f` | 2026-12-15T14:07 | Dec 15 09:05 ET premarket (repeat firing): canary clean, PPI-day brief re-delivered, no notification | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `163a300` | 2026-12-15T13:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `be39289` | 2026-12-15T13:07 | Dec 15 08:05 ET premarket: canary clean, Tue PPI-day two-way brief delivered | M ai/DECISIONS.md, M ai/NOW.md |
@@ -26,8 +28,6 @@ Bookmark after this run: `claude` → `e994b7f`.
 | `5ff9a20` | 2026-12-14T15:06 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `6720f0e` | 2026-12-14T15:06 | agent-sync: bookmark claude post-check 10:05 ET | M docs/agent-sync.json, M docs/agent-sync.md |
 | `875a324` | 2026-12-14T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `04d01cf` | 2026-12-14T14:07 | Dec 14 09:05 ET premarket: canary re-verified clean, Mon brief unchanged | M ai/DECISIONS.md, M ai/NOW.md |
-| `cebd440` | 2026-12-14T13:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 
 ## New files in those commits
 
