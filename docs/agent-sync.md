@@ -2,17 +2,21 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `457eef2`. Fetched origin. Local main matches origin.
+HEAD `2cad2ee`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `e994b7f`. 2 commit(s) landed after it.
-Bookmark after this run: `claude` → `457eef2`.
+Bookmark was `457eef2`. 4 commit(s) landed after it.
+Bookmark after this run: `claude` → `2cad2ee`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `2cad2ee` | 2026-12-15T16:54 | Merge pull request #106 from keatrng-cpu/fix/week-prints-restore-1215 | — |
+| `c7151e0` | 2026-12-15T16:42 | Restore week-prints.json from a1fb813b + Dec 15 PPI row | M src/data/week-prints.json |
+| `2c21166` | 2026-12-15T15:51 | Restamp Dec 15 2026: PPI printed -0.1% MoM / core +0.4%. Under-PWL holds. No bias change. | M src/data/week-prints.json |
+| `a1fb813` | 2026-12-15T15:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `457eef2` | 2026-12-15T15:06 | Dec 15 10:05 ET mid-session discipline: canary clean, A+-only rules restated, scale figures re-verified | M ai/DECISIONS.md, M ai/NOW.md |
 | `53358eb` | 2026-12-15T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `e994b7f` | 2026-12-15T14:07 | Dec 15 09:05 ET premarket (repeat firing): canary clean, PPI-day brief re-delivered, no notification | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
@@ -24,10 +28,6 @@ Bookmark after this run: `claude` → `457eef2`.
 | `363b948` | 2026-12-14T15:52 | Fix restamp: correct week-prints and week-ahead for Mon Dec 14 (no high-impact; tape inside prior-week). | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
 | `1d721ce` | 2026-12-14T15:52 | Restamp Mon Dec 14: no high-impact prints; session inside prior-week under-PWL, Sunday range-build holds. Jan hike odds ~82-84%. | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
 | `6be872e` | 2026-12-14T15:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `e701664` | 2026-12-14T15:07 | Dec 14 10:05 ET mid-session discipline: canary clean, A+-only rules restated, scale-rule figures re-verified | M ai/DECISIONS.md, M ai/NOW.md |
-| `5ff9a20` | 2026-12-14T15:06 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `6720f0e` | 2026-12-14T15:06 | agent-sync: bookmark claude post-check 10:05 ET | M docs/agent-sync.json, M docs/agent-sync.md |
-| `875a324` | 2026-12-14T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 
 ## New files in those commits
 
