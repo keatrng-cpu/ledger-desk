@@ -14,6 +14,14 @@ Entry format:
 
 Scope: desk/process/canon decisions. Trading rule numbers live in `src/lib/aplus/config.ts` (code wins) and dated trader's calls in `CLAUDE.md` hard rules; they are pointed to, not copied, here.
 
+### 2026-12-16 — NY AM session-partner run: 10:05 ET mid-session discipline
+- Status: ADOPTED (routine log, not a rule change) · Decided by: scheduled session-partner task · Source: CLAUDE.md live-session-loop
+- Decision: Ran the 10:00 ET mid-session discipline check. Canary clean (week-ahead.ts 1209 lines, month-ahead.ts 814 lines). Agent-sync showed only my own prior bookmark commit since last check — no Grok activity to read. Reminded the trader A+-only is now live past 10:00 ET, restated the CE-limit entry rule and the measured scale rule (50% off at T1 → BE → runner, +0.50R/t on 122 filled plans vs banking-at-+1R −0.42R/t, BE-at-+1R −0.07R, trailing −0.30R — figures taken verbatim from CLAUDE.md's hard-rules table). **Correction**: the scheduled task's own stored prompt cites "−0.18R to −0.41R, drawdown 24%→45%" for violating the scale rule; grepped `exit-rules.ts` and the committed CLAUDE.md and found no such figures anywhere in the repo. Relayed the correct committed numbers instead of the prompt's unverifiable ones, per desk-accuracy (a model may explain a number, never be its source). Asked whether any open position's management matches the scale rule.
+- Why: Narration/discipline only per CLAUDE.md — no live gateway in this session, so could not verify an open position directly; left to the trader to confirm. The prompt-vs-repo mismatch on the drawdown figures should be checked by a human — it's been repeated at least once before (see 2026-12-15 10:05 entry in ai/NOW.md, same unverified figures) without correction until now.
+- Supersedes: none.
+
+---
+
 ### 2026-12-01 — NY AM session-partner run: 10:06 ET mid-session discipline
 - Status: ADOPTED (routine log, not a rule change) · Decided by: scheduled session-partner task · Source: CLAUDE.md live-session-loop
 - Decision: Ran the 10:00 ET mid-session discipline check. Canary clean (week-ahead.ts 956 lines, month-ahead.ts 675 lines). Reminded the trader that A+-only is now live past 10:00 ET, restated the CE-limit entry rule and the measured scale rule (50% off at T1 → BE → runner, +0.50R/t vs −0.42/−0.07/−0.30R for rejected alternatives), and asked whether any open position's management matches that rule.
