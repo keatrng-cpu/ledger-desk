@@ -2,17 +2,18 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `fe6a79e`. Fetched origin. Local main matches origin.
+HEAD `5169bc4`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `11ed856`. 3 commit(s) landed after it.
-Bookmark after this run: `claude` → `fe6a79e`.
+Bookmark was `fe6a79e`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `5169bc4`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `5169bc4` | 2026-12-16T14:07 | Dec 16 09:05 ET premarket (repeat firing): canary clean, Retail Sales actual relayed from trader's own restamp, no notification | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `fe6a79e` | 2026-12-16T13:35 | Restamp Wed Dec 16 Retail Sales print + Empire; restore week-prints | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
 | `e3d6f8b` | 2026-12-16T07:15 | Restamp Tue Dec 15 PPI/Empire prints in week-ahead and week-prints | M src/data/week-prints.json |
 | `cfc54b6` | 2026-12-16T13:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
@@ -27,7 +28,6 @@ Bookmark after this run: `claude` → `fe6a79e`.
 | `163a300` | 2026-12-15T13:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `be39289` | 2026-12-15T13:07 | Dec 15 08:05 ET premarket: canary clean, Tue PPI-day two-way brief delivered | M ai/DECISIONS.md, M ai/NOW.md |
 | `059962d` | 2026-12-14T16:53 | Merge pull request #105 from keatrng-cpu/fix/plan-files-restore-1214 | — |
-| `270b394` | 2026-12-14T16:41 | Restore plan files from 6be872e1 after the Dec 14 restamp gut | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
 
 ## New files in those commits
 
