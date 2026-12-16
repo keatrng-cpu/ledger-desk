@@ -2,17 +2,18 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `020c460`. Fetched origin. Local main matches origin.
+HEAD `0120de0`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `5169bc4`. 1 commit(s) landed after it.
-Bookmark after this run: `claude` → `020c460`.
+Bookmark was `020c460`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `0120de0`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `0120de0` | 2026-12-16T15:07 | Dec 16 10:05 ET mid-session discipline: canary clean, A+-only rules restated, exit-rules.ts figures corrected against scheduled prompt's unverified numbers | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `020c460` | 2026-12-16T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `5169bc4` | 2026-12-16T14:07 | Dec 16 09:05 ET premarket (repeat firing): canary clean, Retail Sales actual relayed from trader's own restamp, no notification | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `fe6a79e` | 2026-12-16T13:35 | Restamp Wed Dec 16 Retail Sales print + Empire; restore week-prints | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
@@ -27,7 +28,6 @@ Bookmark after this run: `claude` → `020c460`.
 | `53358eb` | 2026-12-15T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `e994b7f` | 2026-12-15T14:07 | Dec 15 09:05 ET premarket (repeat firing): canary clean, PPI-day brief re-delivered, no notification | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `163a300` | 2026-12-15T13:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `be39289` | 2026-12-15T13:07 | Dec 15 08:05 ET premarket: canary clean, Tue PPI-day two-way brief delivered | M ai/DECISIONS.md, M ai/NOW.md |
 
 ## New files in those commits
 
