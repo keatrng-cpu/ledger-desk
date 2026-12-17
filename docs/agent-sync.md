@@ -2,17 +2,19 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `27213c5`. Fetched origin. Local main matches origin.
+HEAD `db433d3`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `c5c905f`. 3 commit(s) landed after it.
-Bookmark after this run: `claude` → `27213c5`.
+Bookmark was `f3d25ba`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `db433d3`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `db433d3` | 2026-12-17T15:06 | Dec 17 10:05 ET mid-session discipline: canary clean, A+-only/CE/scale rules restated, no notification | M ai/DECISIONS.md, M ai/NOW.md |
+| `f3d25ba` | 2026-12-17T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `27213c5` | 2026-12-17T14:07 | Dec 17 09:05 ET premarket repeat firing: canary clean, Grok range-note restamp noted, no notification | M ai/DECISIONS.md, M ai/NOW.md |
 | `4f77f94` | 2026-12-17T13:13 | Update Dec 14-18 week-ahead range notes | M src/lib/trading/week-ahead.ts |
 | `5673978` | 2026-12-17T13:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
@@ -26,8 +28,6 @@ Bookmark after this run: `claude` → `27213c5`.
 | `cfc54b6` | 2026-12-16T13:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `11ed856` | 2026-12-16T13:07 | Dec 16 08:05 ET premarket: canary clean, Wed Retail-Sales-day brief delivered | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `2cad2ee` | 2026-12-15T16:54 | Merge pull request #106 from keatrng-cpu/fix/week-prints-restore-1215 | — |
-| `c7151e0` | 2026-12-15T16:42 | Restore week-prints.json from a1fb813b + Dec 15 PPI row | M src/data/week-prints.json |
-| `2c21166` | 2026-12-15T15:51 | Restamp Dec 15 2026: PPI printed -0.1% MoM / core +0.4%. Under-PWL holds. No bias change. | M src/data/week-prints.json |
 
 ## New files in those commits
 
