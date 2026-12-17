@@ -969,7 +969,7 @@ export const WEEK_DEC14_DEC18: WeekPlan = {
     "Prior week (Dec 7–11) tape expanded under Oct 26–30 seed PWL after soft NFP -6k and FOMC +25bp to 4.00-4.25% unanimous + soft CPI -0.1% m/m / core +0.2%. Opens after under-PWL (NQ session ~25,638–27,120 / ES ~6,990–7,331). This-week so far NQ ~25,550–27,060 / ES ~6,948–7,198, still well under seed PWL 29,904 / 7,707. Jan hike odds ~82-84% (CME FedWatch Dec 17). Soft CPI + in-line Retail do not invalidate under-PWL. Do not invent CWH/CWL.",
   po3: "Mon range-build. Tue PPI manipulates. Wed Retail distributes. Thu Housing/claims. Fri UMich digest.",
   macro:
-    "Mon no high-impact. Tue Empire State 15.9 (exp ~10) + PPI (Nov) -0.1% MoM / core +0.4% (printed). Wed Retail Sales (Nov) virtually unchanged MoM / +6.2% YoY (printed, in-line) + Industrial Production 09:15 + Flash PMI 09:45. Thu Housing Starts (Nov) + Import Prices + claims 08:30 + Philly Fed. Fri UMich (Dec F) 10:00. Jan hike odds ~82-84% (CME FedWatch Dec 17). Live CWH/CWL from bars. This-week so far NQ ~25,550–27,060 / ES ~6,948–7,198, under seed PWL 29,904 / 7,707.25.",
+    "Mon no high-impact. Tue Empire State 15.9 (exp ~10) + PPI (Nov) -0.1% MoM / core +0.4% (printed). Wed Retail Sales (Nov) virtually unchanged MoM / +6.2% YoY (printed, in-line) + Industrial Production 09:15 + Flash PMI 09:45. Thu claims 181k (exp 194k) soft + Housing starts 1.191M soft + Philly Fed 2.3 miss. Fri UMich (Dec F) 10:00. Jan hike odds ~84-91% (Polymarket/CME Dec 17). Live CWH/CWL from bars. This-week so far NQ ~25,550–27,060 / ES ~6,948–7,198, under seed PWL 29,904 / 7,707.25.",
   asymmetry:
     "A+ into the prints. Flatten before PPI/Retail unless already BE. blake_mech longs stay paper.",
   nq: {
@@ -1056,13 +1056,14 @@ export const WEEK_DEC14_DEC18: WeekPlan = {
       dailyBias: "Two-way / selective",
       kind: "two_way",
       news: [
-        { timeEt: "08:30", name: "Housing Starts & Permits (Nov)", impact: "medium", note: "" },
-        { timeEt: "08:30", name: "Initial Jobless Claims", impact: "medium", note: "" },
+        { timeEt: "08:30", name: "Housing Starts & Permits (Nov)", impact: "medium", note: "Printed 1.191M soft", actual: "1.191M", vs: "exp ~1.25M" },
+        { timeEt: "08:30", name: "Initial Jobless Claims", impact: "medium", note: "Printed 181k soft", actual: "181k", vs: "exp 194k / prev 193k" },
       ],
-      likelyTape: "Housing + claims. Still under seed PWL.",
-      trade: "Stand 9:45–10:15 unless A+ after the cluster.",
-      skipIf: "No clear MSS. No multi-day into Fri.",
-      pathNote: "Under-PWL context holds. Live CWH/CWL from bars.",
+      likelyTape: "Claims 181k soft (exp 194k). Housing starts 1.191M soft, Philly Fed 2.3 miss. Session NQ ~26,500–27,700 / ES ~7,029–7,260 still well under seed PWL. Under-PWL selective holds; no PWL take.",
+      trade: "Stand 9:45–10:15 unless A+ after the cluster. Do not chase the rally without structure.",
+      skipIf: "No clear MSS. No multi-day into Fri. No invent HTF trend from the squeeze.",
+      pathNote: "Sunday under-PWL story holds. Live CWH/CWL from bars. Soft claims does not invalidate under-PWL.",
+      printed: true,
     },
     {
       date: "2026-12-18",
