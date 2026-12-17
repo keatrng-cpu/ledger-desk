@@ -1,7 +1,7 @@
 # Graph Report - ledger-desk  (2026-12-17)
 
 ## Corpus Check
-- 1245 files · ~2,198,306 words
+- 1245 files · ~2,198,416 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 62 file(s) not represented in the graph (top: .patch 22, (none) 10, .service 7)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `3c8fcbd7`
+- Built from commit: `f974b1fc`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
