@@ -2,17 +2,20 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `c5c905f`. Fetched origin. Local main matches origin.
+HEAD `27213c5`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `0120de0`. 2 commit(s) landed after it.
-Bookmark after this run: `claude` → `c5c905f`.
+Bookmark was `c5c905f`. 3 commit(s) landed after it.
+Bookmark after this run: `claude` → `27213c5`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `27213c5` | 2026-12-17T14:07 | Dec 17 09:05 ET premarket repeat firing: canary clean, Grok range-note restamp noted, no notification | M ai/DECISIONS.md, M ai/NOW.md |
+| `4f77f94` | 2026-12-17T13:13 | Update Dec 14-18 week-ahead range notes | M src/lib/trading/week-ahead.ts |
+| `5673978` | 2026-12-17T13:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `c5c905f` | 2026-12-17T13:07 | Dec 17 08:05 ET premarket: canary clean, Thu Housing Starts/claims brief delivered, notified | M ai/DECISIONS.md, M ai/NOW.md |
 | `ad73401` | 2026-12-16T15:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `0120de0` | 2026-12-16T15:07 | Dec 16 10:05 ET mid-session discipline: canary clean, A+-only rules restated, exit-rules.ts figures corrected against scheduled prompt's unverified numbers | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
@@ -25,9 +28,6 @@ Bookmark after this run: `claude` → `c5c905f`.
 | `2cad2ee` | 2026-12-15T16:54 | Merge pull request #106 from keatrng-cpu/fix/week-prints-restore-1215 | — |
 | `c7151e0` | 2026-12-15T16:42 | Restore week-prints.json from a1fb813b + Dec 15 PPI row | M src/data/week-prints.json |
 | `2c21166` | 2026-12-15T15:51 | Restamp Dec 15 2026: PPI printed -0.1% MoM / core +0.4%. Under-PWL holds. No bias change. | M src/data/week-prints.json |
-| `a1fb813` | 2026-12-15T15:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `457eef2` | 2026-12-15T15:06 | Dec 15 10:05 ET mid-session discipline: canary clean, A+-only rules restated, scale figures re-verified | M ai/DECISIONS.md, M ai/NOW.md |
-| `53358eb` | 2026-12-15T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 
 ## New files in those commits
 
