@@ -966,10 +966,10 @@ export const WEEK_DEC14_DEC18: WeekPlan = {
   headline:
     "Post-FOMC/CPI digest. PPI Tue 8:30, Retail Sales Wed 8:30, Housing+claims Thu 8:30, UMich Fri 10:00. No multi-day into year-end.",
   htfBias:
-    "Prior week (Dec 7–11) tape expanded under Oct 26–30 seed PWL after soft NFP -6k and FOMC +25bp to 4.00-4.25% unanimous + soft CPI -0.1% m/m / core +0.2%. Opens after under-PWL (NQ session ~25,638–27,120 / ES ~6,990–7,331). This-week so far NQ ~25,732–26,717 / still well under seed PWL 29,904. Jan hike odds ~82% (CME FedWatch Dec 16). Soft CPI + in-line Retail do not invalidate under-PWL. Do not invent CWH/CWL.",
+    "Prior week (Dec 7–11) tape expanded under Oct 26–30 seed PWL after soft NFP -6k and FOMC +25bp to 4.00-4.25% unanimous + soft CPI -0.1% m/m / core +0.2%. Opens after under-PWL (NQ session ~25,638–27,120 / ES ~6,990–7,331). This-week so far NQ ~25,550–27,060 / ES ~6,948–7,198, still well under seed PWL 29,904 / 7,707. Jan hike odds ~82-84% (CME FedWatch Dec 17). Soft CPI + in-line Retail do not invalidate under-PWL. Do not invent CWH/CWL.",
   po3: "Mon range-build. Tue PPI manipulates. Wed Retail distributes. Thu Housing/claims. Fri UMich digest.",
   macro:
-    "Mon no high-impact. Tue Empire State 15.9 (exp ~10) + PPI (Nov) -0.1% MoM / core +0.4% (printed). Wed Retail Sales (Nov) virtually unchanged MoM / +6.2% YoY (printed, in-line) + Industrial Production 09:15 + Flash PMI 09:45. Thu Housing Starts (Nov) + Import Prices + claims 08:30 + Philly Fed. Fri UMich (Dec F) 10:00. Jan hike odds ~82% (CME FedWatch Dec 16). Live CWH/CWL from bars. This-week so far under seed PWL 29,904 / 7,707.25.",
+    "Mon no high-impact. Tue Empire State 15.9 (exp ~10) + PPI (Nov) -0.1% MoM / core +0.4% (printed). Wed Retail Sales (Nov) virtually unchanged MoM / +6.2% YoY (printed, in-line) + Industrial Production 09:15 + Flash PMI 09:45. Thu Housing Starts (Nov) + Import Prices + claims 08:30 + Philly Fed. Fri UMich (Dec F) 10:00. Jan hike odds ~82-84% (CME FedWatch Dec 17). Live CWH/CWL from bars. This-week so far NQ ~25,550–27,060 / ES ~6,948–7,198, under seed PWL 29,904 / 7,707.25.",
   asymmetry:
     "A+ into the prints. Flatten before PPI/Retail unless already BE. blake_mech longs stay paper.",
   nq: {
@@ -981,7 +981,7 @@ export const WEEK_DEC14_DEC18: WeekPlan = {
     eq: 30500,
     drawUp: "Prior seed 31,095 then next BSL — only if tape is already there",
     drawDown: "Prior-week lows under ~25,638 then next SSL",
-    note: "PWH/PWL = Oct 26–30 seed (already broken). Prior week (Dec 7–11) NQ ~25,638–27,120. This-week so far ~25,732–26,717. Live CWH/CWL from bars. Do not hardcode a take into the seed.",
+    note: "PWH/PWL = Oct 26–30 seed (already broken). Prior week (Dec 7–11) NQ ~25,638–27,120. This-week so far ~25,550–27,060. Live CWH/CWL from bars. Do not hardcode a take into the seed.",
   },
   es: {
     settle: 7100,
@@ -992,7 +992,7 @@ export const WEEK_DEC14_DEC18: WeekPlan = {
     eq: 7778,
     drawUp: "Prior seed 7,848.50",
     drawDown: "Prior-week lows under ~6,990 then next SSL",
-    note: "PWH/PWL = Oct 26–30 seed. Prior week ES ~6,990–7,331. Live CWH/CWL from bars. No fake live prints.",
+    note: "PWH/PWL = Oct 26–30 seed. Prior week ES ~6,990–7,331. This-week so far ~6,948–7,198. Live CWH/CWL from bars. No fake live prints.",
   },
   filters: [
     "±15 min: PPI Tue 08:30 · Retail Wed 08:30 · Housing/claims Thu 08:30",
