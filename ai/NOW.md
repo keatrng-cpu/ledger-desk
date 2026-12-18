@@ -1,6 +1,6 @@
 # NOW — ledger-desk current truth
 **As of:** 2026-12-18 08:05 ET · **Maintainer:** Claude (session-partner) · **Repo:** `keatrng-cpu/ledger-desk`
-**Tree:** HEAD `f974b1f` (own agent-sync bookmark). Since last check (bookmark `db433d3`), 4 Grok/trader commits landed — all Dec 17 actuals restamps (claims 181k soft vs exp 194k, Housing Starts 1.191M soft, Philly Fed 2.3 miss) already folded into `WEEK_DEC14_DEC18`'s Thu entry in `week-ahead.ts` + `week-prints.json`. No rule change, no conflict with my files. **Canary clean at HEAD — week-ahead.ts 1210 lines, month-ahead.ts 814 lines, no truncation.**
+**Tree:** HEAD `d4332b4` (own agent-sync bookmark; last substantive commit `f974b1f` — Grok's Dec 17 actuals restamp). Since last check (bookmark `db433d3`), 4 Grok/trader commits landed — all Dec 17 actuals restamps (claims 181k soft vs exp 194k, Housing Starts 1.191M soft, Philly Fed 2.3 miss) already folded into `WEEK_DEC14_DEC18`'s Thu entry in `week-ahead.ts` + `week-prints.json`. No rule change, no conflict with my files. **Canary clean at HEAD — week-ahead.ts 1210 lines, month-ahead.ts 814 lines, no truncation.**
 > Current truth only. History is `ai/DECISIONS.md`. Keep under 150 lines.
 
 ## Premarket (08:05 ET) — Fri Dec 18
