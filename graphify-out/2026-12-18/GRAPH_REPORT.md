@@ -1,7 +1,7 @@
-# Graph Report - ledger-desk  (2026-12-17)
+# Graph Report - ledger-desk  (2026-12-18)
 
 ## Corpus Check
-- 1245 files · ~2,198,416 words
+- 1245 files · ~2,198,606 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 62 file(s) not represented in the graph (top: .patch 22, (none) 10, .service 7)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `f974b1fc`
+- Built from commit: `2139471d`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -1862,8 +1862,8 @@ Cohesion: 0.18
 Nodes (10): 1. Why the desk had no actionable card (proven only from log rows), 2. Score-influence backtest (ES+NQ 1m 2010-07 → 2026-10-16, closed bars, cost 0.5/1.5 pt), 3. Real Grok (grok-4.20-0309-non-reasoning, knowledge pack + 1m–4h context, JSON mode) on the 122 moments, 4. Claude (claude-sonnet-5): BLOCKED, 5. Claude (claude-sonnet-5) vs Grok vs the scan (added 12:40 CT), 6. Why Grok turned setups down: logged replies joined to outcomes (added 12:55 CT, $0 new spend), §7 Advisor prompt v2 — offline backtest on the same 122 moments (2026-10-16, $0.41), Bottom line (+2 more)
 
 ### Community 363 - "NOW — ledger-desk current truth"
-Cohesion: 0.20
-Nodes (9): 2026-12-16 — NY AM 10:05 ET mid-session discipline run, 2026-12-17 — NY AM 08:05 ET premarket run, canary clean, Thu Housing Starts/claims/Import Prices brief delivered, notified, 2026-12-17 — NY AM 09:05 ET premarket run, repeat firing, Grok range-note restamp noted, no notification, 2026-12-17 — NY AM 10:05 ET mid-session discipline run, canary clean, A+-only/CE/scale rules restated, no notification, Graph slice (recent files; for your task run `python3 ai/memory/mem.py slice "<task>"`), Last decisions, Mid-session (10:05 ET) — Thu Dec 17, NOW — ledger-desk current truth (+1 more)
+Cohesion: 0.22
+Nodes (8): 2026-12-17 — NY AM 09:05 ET premarket run, repeat firing, Grok range-note restamp noted, no notification, 2026-12-17 — NY AM 10:05 ET mid-session discipline run, canary clean, A+-only/CE/scale rules restated, no notification, 2026-12-18 — NY AM 08:05 ET premarket run, canary clean, Grok Dec 17 actuals restamp noted (no action needed), Fri UMich/selective-digest brief delivered, notified, Graph slice (recent files; for your task run `python3 ai/memory/mem.py slice "<task>"`), Last decisions, NOW — ledger-desk current truth, Premarket (08:05 ET) — Fri Dec 18, Today — Fri Dec 18, Selective/digest day (UMich Dec F, year-end digest)
 
 ### Community 366 - "verify-research-retain.mjs"
 Cohesion: 0.12
@@ -1959,7 +1959,7 @@ Nodes (3): d.7 $/trade by closed-bar agreement on each timeframe (all read toget
 
 ### Community 393 - "DECISIONS — ledger-desk (append-only)"
 Cohesion: 0.04
-Nodes (46): 2026-10-13 — Chain window 10s; order-review age runs from a post-review quote re-read (Accuracy a10a66a7 / 7cc00057), 2026-10-13 — Complete plans or watch rows; ring counts what q counts; raise-only band edges (Keaton) — branch feat/full-plan-cards, 2026-10-13 — Kill boost 0.05–0.08 → 0.02 (Keaton), 2026-10-13 — Learning loop (journal → calibration), Keaton, 2026-10-13 — LTF kill thresholds tuned on 5 sessions (Yahoo 1m, MNQ+ES, RTH), 2026-10-13 — No fake stops/targets/R:R; one rules file (Keaton), 2026-10-16 — fix1016: short post-mortem fixes 1–8 + exit-safety rev2 (Grok Bot), 2026-10-16 — SHADOW: xAI Grok reader (GROK_READER, default off) (+38 more)
+Nodes (47): 2026-10-13 — Chain window 10s; order-review age runs from a post-review quote re-read (Accuracy a10a66a7 / 7cc00057), 2026-10-13 — Complete plans or watch rows; ring counts what q counts; raise-only band edges (Keaton) — branch feat/full-plan-cards, 2026-10-13 — Kill boost 0.05–0.08 → 0.02 (Keaton), 2026-10-13 — Learning loop (journal → calibration), Keaton, 2026-10-13 — LTF kill thresholds tuned on 5 sessions (Yahoo 1m, MNQ+ES, RTH), 2026-10-13 — No fake stops/targets/R:R; one rules file (Keaton), 2026-10-16 — fix1016: short post-mortem fixes 1–8 + exit-safety rev2 (Grok Bot), 2026-10-16 — SHADOW: xAI Grok reader (GROK_READER, default off) (+39 more)
 
 ### Community 394 - "2026-10-23 — NY AM session-partner run: 5th week-ahead.ts truncation, caught and fixed same morning before this check (Claude, scheduled)"
 Cohesion: 0.11
