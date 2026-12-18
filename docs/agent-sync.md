@@ -2,17 +2,18 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `6f2bf52`. Fetched origin. Local main matches origin.
+HEAD `b21a1c0`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `f974b1f`. 1 commit(s) landed after it.
-Bookmark after this run: `claude` → `6f2bf52`.
+Bookmark was `6f2bf52`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `b21a1c0`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `b21a1c0` | 2026-12-18T13:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `6f2bf52` | 2026-12-18T13:07 | Dec 18 08:05 ET premarket: canary clean, Grok Dec 17 actuals restamp noted, Fri UMich/selective-digest brief delivered, notified | M ai/DECISIONS.md, M ai/NOW.md |
 | `f974b1f` | 2026-12-17T21:51 | Restamp Dec 17 2026: claims 181k soft; under-PWL holds (NQ/ES still well under seed PWL) | M src/lib/trading/week-ahead.ts |
 | `b4f0efb` | 2026-12-17T21:51 | Restamp Dec 17 2026: claims 181k soft; under-PWL holds | M src/data/week-prints.json |
@@ -27,7 +28,6 @@ Bookmark after this run: `claude` → `6f2bf52`.
 | `ad73401` | 2026-12-16T15:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `0120de0` | 2026-12-16T15:07 | Dec 16 10:05 ET mid-session discipline: canary clean, A+-only rules restated, exit-rules.ts figures corrected against scheduled prompt's unverified numbers | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `020c460` | 2026-12-16T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `5169bc4` | 2026-12-16T14:07 | Dec 16 09:05 ET premarket (repeat firing): canary clean, Retail Sales actual relayed from trader's own restamp, no notification | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 
 ## New files in those commits
 
