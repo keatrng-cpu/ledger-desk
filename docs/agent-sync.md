@@ -2,17 +2,19 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `bc094d2`. Fetched origin. Local main matches origin.
+HEAD `cf908d1`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `909712b`. 2 commit(s) landed after it.
-Bookmark after this run: `claude` → `bc094d2`.
+Bookmark was `cf908d1`. 15 commit(s) landed after it.
+Bookmark after this run: `claude` → `cf908d1`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `cf908d1` | 2026-12-18T15:07 | NOW/DECISIONS: Dec 18 10:05 ET mid-session discipline run | M ai/DECISIONS.md, M ai/NOW.md |
+| `ccb70ad` | 2026-12-18T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `bc094d2` | 2026-12-18T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `6f32167` | 2026-12-18T14:07 | Dec 18 09:05 ET premarket repeat firing: canary clean, Grok Thu-rally range refresh noted, no notification | M ai/DECISIONS.md, M ai/NOW.md |
 | `909712b` | 2026-12-18T13:20 | week-ahead: refresh Dec 14-18 live range notes after Thu rally | M src/lib/trading/week-ahead.ts |
@@ -26,8 +28,6 @@ Bookmark after this run: `claude` → `bc094d2`.
 | `3e6afac` | 2026-12-17T15:51 | Restamp Dec 17 2026: claims 181k soft; under-PWL holds (NQ/ES still well under seed PWL) | M src/data/week-prints.json |
 | `3c8fcbd` | 2026-12-17T15:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `db433d3` | 2026-12-17T15:06 | Dec 17 10:05 ET mid-session discipline: canary clean, A+-only/CE/scale rules restated, no notification | M ai/DECISIONS.md, M ai/NOW.md |
-| `f3d25ba` | 2026-12-17T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `27213c5` | 2026-12-17T14:07 | Dec 17 09:05 ET premarket repeat firing: canary clean, Grok range-note restamp noted, no notification | M ai/DECISIONS.md, M ai/NOW.md |
 
 ## New files in those commits
 
