@@ -543,10 +543,10 @@ export const MONTH_DEC_2026: MonthPlan = {
   headline:
     "FOMC then CPI then PCE. Not a clean trend. News is liquidity, not a directional call.",
   thesis:
-    "Conditional two-way. Nov NFP printed soft (-6k, UR 4.0%). Dec 9 FOMC +25bp to 4.00-4.25% unanimous; CPI Nov -0.1% m/m / core +0.2%. Opens after post-FOMC/CPI under-PWL. PPI Tue and Retail Wed are next.",
+    "Conditional two-way. Nov NFP printed soft (-6k, UR 4.0%). Dec 9 FOMC +25bp to 4.00-4.25% unanimous; CPI Nov -0.1% m/m / core +0.2%; PPI -0.1% / core +0.4%; Retail in-line. Opens after post-FOMC/CPI/PPI under-PWL. PCE/GDP Wed Dec 23 next.",
   htfBias:
     "Prior weeks cash stayed under Oct 26–30 seed PWL (Nov 30–Dec 4 NQ ~26,883–27,737). ES similarly under. Soft NFP does not invalidate under-PWL. Do not invent CMH/CML.",
-  fed: "Funds 4.00–4.25% after Dec 9 +25bp unanimous (12-0). SEP end-2027 median 4.6%. Jan 26–27 next decision. CME FedWatch Dec 13 ~80% further hike. Base case another 25bp. PPI/Retail this week is the next inflation/activity look.",
+  fed: "Funds 4.00–4.25% after Dec 9 +25bp unanimous (12-0). SEP end-2027 median 4.6%. Jan 26–27 next decision. CME FedWatch / futures Dec 20 ~84-86% further 25bp. Base case another 25bp. PCE/GDP Wed Dec 23 is the next inflation look.",
   seasonality:
     "December tendency is mixed into year-end. Not a setup. Size down into FOMC and CPI. Demand A / A+.",
   nq: {

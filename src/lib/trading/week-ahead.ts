@@ -1079,7 +1079,126 @@ export const WEEK_DEC14_DEC18: WeekPlan = {
   ],
 };
 
-const WEEK_PLANS: WeekPlan[] = [WEEK_DEC14_DEC18, WEEK_DEC7_DEC11, WEEK_NOV30_DEC4, WEEK_NOV23_NOV27, WEEK_NOV16_NOV20, WEEK_NOV9_NOV13, WEEK_NOV2_NOV6, WEEK_OCT26_OCT30];
+export const WEEK_DEC21_DEC25: WeekPlan = {
+  id: "2026-12-21",
+  weekLabel: "Dec 21 – Dec 25, 2026",
+  weekStart: "2026-12-21",
+  weekEnd: "2026-12-25",
+  headline:
+    "PCE/GDP Wed then Christmas. Consumer Confidence Tue. Thin year-end. No multi-day into holiday.",
+  htfBias:
+    "Prior week (Dec 14–18) tape stayed under Oct 26–30 seed PWL after soft NFP -6k, FOMC +25bp to 4.00-4.25% unanimous, soft CPI -0.1% m/m / core +0.2%, PPI -0.1% / core +0.4%, in-line Retail, soft claims. Opens after under-PWL (prior NQ ~25,550–27,724 / ES ~6,862–7,277). This-week so far none yet. Jan hike odds ~84-86% 25bp (CME FedWatch / futures Dec 20). Soft prints so far do not invalidate under-PWL. Do not invent CWH/CWL.",
+  po3: "Mon range-build. Tue Confidence manipulates. Wed PCE/GDP distributes. Thu claims early close. Fri holiday closed.",
+  macro:
+    "Mon no high-impact. Tue CB Consumer Confidence (Dec) 10:00 + Richmond Fed 10:00. Wed PCE/Personal Income (Nov) 08:30 + GDP Q3 3rd 08:30 + Durable Goods 08:30 + New Home Sales 10:00. Thu claims 08:30 (early close). Fri Christmas closed. Jan hike odds ~84-86% 25bp (CME FedWatch / futures Dec 20). Live CWH/CWL from bars. Prior week NQ ~25,550–27,724 / ES ~6,862–7,277 under seed PWL 29,904 / 7,707.25.",
+  asymmetry:
+    "A+ into the Wed prints. Flatten before PCE/GDP unless already BE. No carry into Christmas. blake_mech longs stay paper.",
+  nq: {
+    settle: 26600,
+    rangeLo: 25550,
+    rangeHi: 27724,
+    pwh: 31095,
+    pwl: 29904,
+    eq: 30500,
+    drawUp: "Prior seed 31,095 then next BSL — only if tape is already there",
+    drawDown: "Prior-week lows under ~25,550 then next SSL",
+    note: "PWH/PWL = Oct 26–30 seed (already broken). Prior week (Dec 14–18) NQ ~25,550–27,724. Live CWH/CWL from bars. Do not hardcode a take into the seed.",
+  },
+  es: {
+    settle: 7070,
+    rangeLo: 6862,
+    rangeHi: 7277,
+    pwh: 7848.5,
+    pwl: 7707.25,
+    eq: 7778,
+    drawUp: "Prior seed 7,848.50",
+    drawDown: "Prior-week lows under ~6,862 then next SSL",
+    note: "PWH/PWL = Oct 26–30 seed. Prior week ES ~6,862–7,277. Live CWH/CWL from bars. No fake live prints.",
+  },
+  filters: [
+    "±15 min: PCE/GDP Wed 08:30 · Confidence Tue 10:00",
+    "No entry 8:00–8:45 on Wed. Flatten before 8:15 on Wed.",
+    "Early close Thu. Closed Fri. No multi-day into holiday.",
+  ],
+  ops: [
+    "A+ only into Wed prints. Stand otherwise.",
+    "Flatten into Christmas. Thin is not HTF.",
+  ],
+  outcomes: [
+    { p: 45, name: "Soft PCE after under-PWL", detail: "Two-way under seed. Best PATH post-second impulse." },
+    { p: 35, name: "Hot PCE", detail: "Draw lower. SMT short if ES holds relative." },
+    { p: 20, name: "Thin holiday squeeze", detail: "Raid then fade. No chase into closed Friday." },
+  ],
+  days: [
+    {
+      date: "2026-12-21",
+      weekday: "Mon",
+      dailyBias: "Range-build / selective",
+      kind: "range_build",
+      news: [],
+      likelyTape: "No high-impact. Opens under seed PWL after prior week under-PWL tape. Range-build likely.",
+      trade: "Stand unless clean A+ raid + MSS. No multi-day.",
+      skipIf: "No structure. Thin Globex not HTF.",
+      pathNote: "Sunday under-PWL story holds. Live CWH/CWL from bars.",
+    },
+    {
+      date: "2026-12-22",
+      weekday: "Tue",
+      dailyBias: "Selective / Confidence",
+      kind: "selective",
+      news: [
+        { timeEt: "10:00", name: "Conference Board Consumer Confidence (Dec)", impact: "medium", note: "" },
+        { timeEt: "10:00", name: "Richmond Fed Manufacturing (Dec)", impact: "medium", note: "" },
+      ],
+      likelyTape: "Confidence medium. Under-PWL selective holds.",
+      trade: "A+ only after 10:15 if clean. Stand otherwise.",
+      skipIf: "No MSS. Do not chase.",
+      pathNote: "Sunday under-PWL holds. Live CWH/CWL from bars.",
+    },
+    {
+      date: "2026-12-23",
+      weekday: "Wed",
+      dailyBias: "A+ into PCE/GDP",
+      kind: "a_plus_only",
+      news: [
+        { timeEt: "08:30", name: "PCE / Personal Income & Outlays (Nov)", impact: "high", note: "" },
+        { timeEt: "08:30", name: "GDP (Q3 third estimate)", impact: "high", note: "" },
+        { timeEt: "08:30", name: "Durable Goods Orders (Nov)", impact: "medium", note: "" },
+        { timeEt: "10:00", name: "New Home Sales (Nov)", impact: "medium", note: "" },
+      ],
+      likelyTape: "PCE/GDP cluster. Under-PWL. Flatten into holiday after.",
+      trade: "A+ only on clean post-print second impulse + MSS. Flatten by 10:30 unless BE.",
+      skipIf: "No MSS after print. Do not carry into Thu/Fri.",
+      pathNote: "Sunday under-PWL holds into the print. Live CWH/CWL from bars. No multi-day.",
+    },
+    {
+      date: "2026-12-24",
+      weekday: "Thu",
+      dailyBias: "Early close / stand",
+      kind: "holiday",
+      news: [
+        { timeEt: "08:30", name: "Initial Jobless Claims", impact: "medium", note: "" },
+      ],
+      likelyTape: "Claims then early close. Thin.",
+      trade: "Stand. Flatten any open. No new entries after 10:00.",
+      skipIf: "Any new risk. Thin is not a setup.",
+      pathNote: "Holiday thin. Live CWH/CWL from bars. Flatten into weekend/closed Friday.",
+    },
+    {
+      date: "2026-12-25",
+      weekday: "Fri",
+      dailyBias: "Closed / holiday",
+      kind: "holiday",
+      news: [],
+      likelyTape: "Christmas. Markets closed.",
+      trade: "Stand. No PATH.",
+      skipIf: "Any entry. Closed.",
+      pathNote: "Holiday closed. Flatten was required into Thu.",
+    },
+  ],
+};
+
+const WEEK_PLANS: WeekPlan[] = [WEEK_DEC21_DEC25, WEEK_DEC14_DEC18, WEEK_DEC7_DEC11, WEEK_NOV30_DEC4, WEEK_NOV23_NOV27, WEEK_NOV16_NOV20, WEEK_NOV9_NOV13, WEEK_NOV2_NOV6, WEEK_OCT26_OCT30];
 
 function addDays(dateKey: string, n: number): string {
   const [y, m, d] = dateKey.split("-").map(Number);
