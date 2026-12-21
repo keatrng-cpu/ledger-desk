@@ -2,17 +2,18 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `8056eb4`. Fetched origin. Local main matches origin.
+HEAD `71c526e`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `c116c1e`. 2 commit(s) landed after it.
-Bookmark after this run: `claude` → `8056eb4`.
+Bookmark was `8056eb4`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `71c526e`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `71c526e` | 2026-12-21T14:07 | NOW/DECISIONS: Dec 21 09:05 ET premarket repeat firing | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `8056eb4` | 2026-12-21T13:15 | fix(week-ahead): restamp Dec 21-25 prior-week ranges and Jan hike odds | M src/lib/trading/week-ahead.ts |
 | `4cc6de9` | 2026-12-21T13:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `c116c1e` | 2026-12-21T13:08 | NOW/DECISIONS: Dec 21 08:05 ET premarket run, surface Dec 18 plan-file-guard bypass | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
@@ -27,7 +28,6 @@ Bookmark after this run: `claude` → `8056eb4`.
 | `ccb70ad` | 2026-12-18T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `bc094d2` | 2026-12-18T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `6f32167` | 2026-12-18T14:07 | Dec 18 09:05 ET premarket repeat firing: canary clean, Grok Thu-rally range refresh noted, no notification | M ai/DECISIONS.md, M ai/NOW.md |
-| `909712b` | 2026-12-18T13:20 | week-ahead: refresh Dec 14-18 live range notes after Thu rally | M src/lib/trading/week-ahead.ts |
 
 ## New files in those commits
 
