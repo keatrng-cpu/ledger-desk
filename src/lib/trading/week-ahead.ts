@@ -479,7 +479,7 @@ export const WEEK_NOV16_NOV20: WeekPlan = {
   asymmetry:
     "A+ into the prints. Flatten before weekend. blake_mech longs stay paper.",
   nq: {
-    settle: 26600,
+    settle: 28118,
     rangeLo: 25200,
     rangeHi: 31095,
     pwh: 31095,
@@ -1087,33 +1087,33 @@ export const WEEK_DEC21_DEC25: WeekPlan = {
   headline:
     "PCE/GDP Wed then Christmas. Consumer Confidence Tue. Thin year-end. No multi-day into holiday.",
   htfBias:
-    "Prior week (Dec 14–18) tape stayed under Oct 26–30 seed PWL after soft NFP -6k, FOMC +25bp to 4.00-4.25% unanimous, soft CPI -0.1% m/m / core +0.2%, PPI -0.1% / core +0.4%, in-line Retail, soft claims. Opens after under-PWL (prior NQ ~25,550–27,724 / ES ~6,862–7,277). This-week so far none yet. Jan hike odds ~84-86% 25bp (CME FedWatch / futures Dec 20). Soft prints so far do not invalidate under-PWL. Do not invent CWH/CWL.",
+    "Prior week (Dec 14–18) rallied hard into Quad Witching after soft NFP -6k, FOMC +25bp to 4.00-4.25% unanimous, soft CPI -0.1% m/m / core +0.2%, PPI -0.1% / core +0.4%, in-line Retail, soft claims. Prior week NQ ~25,550–28,153 / ES ~6,922–7,384, still well under Oct 26–30 seed PWL. This-week so far early Mon NQ ~27,989–28,342 / ES ~7,355–7,411+. Jan hike odds ~82-84% 25bp (CME FedWatch / futures Dec 21). Soft prior prints do not invalidate under-PWL. Do not invent CWH/CWL.",
   po3: "Mon range-build. Tue Confidence manipulates. Wed PCE/GDP distributes. Thu claims early close. Fri holiday closed.",
   macro:
-    "Mon no high-impact. Tue CB Consumer Confidence (Dec) 10:00 + Richmond Fed 10:00. Wed PCE/Personal Income (Nov) 08:30 + GDP Q3 3rd 08:30 + Durable Goods 08:30 + New Home Sales 10:00. Thu claims 08:30 (early close). Fri Christmas closed. Jan hike odds ~84-86% 25bp (CME FedWatch / futures Dec 20). Live CWH/CWL from bars. Prior week NQ ~25,550–27,724 / ES ~6,862–7,277 under seed PWL 29,904 / 7,707.25.",
+    "Mon no high-impact. Tue CB Consumer Confidence (Dec) 10:00 + Richmond Fed 10:00. Wed PCE/Personal Income (Nov) 08:30 + GDP Q3 3rd 08:30 + Durable Goods 08:30 + New Home Sales 10:00. Thu claims 08:30 (early close). Fri Christmas closed. Jan hike odds ~82-84% 25bp (CME FedWatch / futures Dec 21). Live CWH/CWL from bars. Prior week NQ ~25,550–28,153 / ES ~6,922–7,384 under seed PWL 29,904 / 7,707.25.",
   asymmetry:
     "A+ into the Wed prints. Flatten before PCE/GDP unless already BE. No carry into Christmas. blake_mech longs stay paper.",
   nq: {
     settle: 26600,
     rangeLo: 25550,
-    rangeHi: 27724,
+    rangeHi: 28153,
     pwh: 31095,
     pwl: 29904,
     eq: 30500,
     drawUp: "Prior seed 31,095 then next BSL — only if tape is already there",
     drawDown: "Prior-week lows under ~25,550 then next SSL",
-    note: "PWH/PWL = Oct 26–30 seed (already broken). Prior week (Dec 14–18) NQ ~25,550–27,724. Live CWH/CWL from bars. Do not hardcode a take into the seed.",
+    note: "PWH/PWL = Oct 26–30 seed (already broken). Prior week (Dec 14–18) NQ ~25,550–28,153. Live CWH/CWL from bars. Do not hardcode a take into the seed.",
   },
   es: {
-    settle: 7070,
-    rangeLo: 6862,
-    rangeHi: 7277,
+    settle: 7372,
+    rangeLo: 6922,
+    rangeHi: 7384,
     pwh: 7848.5,
     pwl: 7707.25,
     eq: 7778,
     drawUp: "Prior seed 7,848.50",
-    drawDown: "Prior-week lows under ~6,862 then next SSL",
-    note: "PWH/PWL = Oct 26–30 seed. Prior week ES ~6,862–7,277. Live CWH/CWL from bars. No fake live prints.",
+    drawDown: "Prior-week lows under ~6,922 then next SSL",
+    note: "PWH/PWL = Oct 26–30 seed. Prior week ES ~6,922–7,384. Live CWH/CWL from bars. No fake live prints.",
   },
   filters: [
     "±15 min: PCE/GDP Wed 08:30 · Confidence Tue 10:00",
