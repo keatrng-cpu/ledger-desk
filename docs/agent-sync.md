@@ -2,17 +2,19 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `71c526e`. Fetched origin. Local main matches origin.
+HEAD `e5b8d4b`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `8056eb4`. 1 commit(s) landed after it.
-Bookmark after this run: `claude` → `71c526e`.
+Bookmark was `71c526e`. 2 commit(s) landed after it.
+Bookmark after this run: `claude` → `e5b8d4b`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `e5b8d4b` | 2026-12-21T15:07 | NOW/DECISIONS: Dec 21 10:05 ET mid-session discipline run | M ai/DECISIONS.md, M ai/NOW.md |
+| `ff11098` | 2026-12-21T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `71c526e` | 2026-12-21T14:07 | NOW/DECISIONS: Dec 21 09:05 ET premarket repeat firing | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `8056eb4` | 2026-12-21T13:15 | fix(week-ahead): restamp Dec 21-25 prior-week ranges and Jan hike odds | M src/lib/trading/week-ahead.ts |
 | `4cc6de9` | 2026-12-21T13:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
@@ -26,8 +28,6 @@ Bookmark after this run: `claude` → `71c526e`.
 | `17ef2ec` | 2026-12-18T15:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `cf908d1` | 2026-12-18T15:07 | NOW/DECISIONS: Dec 18 10:05 ET mid-session discipline run | M ai/DECISIONS.md, M ai/NOW.md |
 | `ccb70ad` | 2026-12-18T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `bc094d2` | 2026-12-18T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `6f32167` | 2026-12-18T14:07 | Dec 18 09:05 ET premarket repeat firing: canary clean, Grok Thu-rally range refresh noted, no notification | M ai/DECISIONS.md, M ai/NOW.md |
 
 ## New files in those commits
 
