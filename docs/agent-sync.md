@@ -2,17 +2,18 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `2821984`. Fetched origin. Local main matches origin.
+HEAD `c116c1e`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `cf908d1`. 7 commit(s) landed after it.
-Bookmark after this run: `claude` → `2821984`.
+Bookmark was `2821984`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `c116c1e`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `c116c1e` | 2026-12-21T13:08 | NOW/DECISIONS: Dec 21 08:05 ET premarket run, surface Dec 18 plan-file-guard bypass | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `2821984` | 2026-12-20T22:19 | Sunday restamp: add Dec 21–25 week plan, news calendar, month prose | M src/data/news-calendar.json, M src/lib/trading/month-ahead.ts, M src/lib/trading/week-ahead.ts |
 | `6e5f7c0` | 2026-12-18T16:48 | Merge pull request #107 from keatrng-cpu/fix/plan-files-restore-1218 | — |
 | `34c7c00` | 2026-12-18T16:37 | Restore week-ahead.ts + week-prints.json from 17ef2ec4; add Dec 18 UMich final + Current Account rows | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
@@ -27,7 +28,6 @@ Bookmark after this run: `claude` → `2821984`.
 | `909712b` | 2026-12-18T13:20 | week-ahead: refresh Dec 14-18 live range notes after Thu rally | M src/lib/trading/week-ahead.ts |
 | `2139471` | 2026-12-18T13:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `8aea9c7` | 2026-12-18T13:08 | NOW.md: bump HEAD ref after agent-sync bookmark commit | M ai/NOW.md |
-| `d4332b4` | 2026-12-18T13:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 
 ## New files in those commits
 
