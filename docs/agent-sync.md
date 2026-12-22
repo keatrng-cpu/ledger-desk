@@ -2,17 +2,19 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `de8cd07`. Fetched origin. Local main matches origin.
+HEAD `e537145`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `84a1631`. 1 commit(s) landed after it.
-Bookmark after this run: `claude` → `de8cd07`.
+Bookmark was `de8cd07`. 2 commit(s) landed after it.
+Bookmark after this run: `claude` → `e537145`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `e537145` | 2026-12-22T13:15 | week-ahead: refresh Dec 21-25 prose for live range and Jan hike odds | M src/lib/trading/week-ahead.ts |
+| `eedda2c` | 2026-12-22T13:06 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `de8cd07` | 2026-12-22T13:06 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `84a1631` | 2026-12-22T13:06 | NOW/DECISIONS: Dec 22 08:05 ET premarket run | M ai/DECISIONS.md, M ai/NOW.md |
 | `bb742d1` | 2026-12-21T15:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
@@ -26,8 +28,6 @@ Bookmark after this run: `claude` → `de8cd07`.
 | `6e5f7c0` | 2026-12-18T16:48 | Merge pull request #107 from keatrng-cpu/fix/plan-files-restore-1218 | — |
 | `34c7c00` | 2026-12-18T16:37 | Restore week-ahead.ts + week-prints.json from 17ef2ec4; add Dec 18 UMich final + Current Account rows | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
 | `d74458d` | 2026-12-18T15:51 | Restamp Dec 18: UMich 56.4, CA -$361.4B. Under-PWL holds. No stamp series today. | M src/data/week-prints.json |
-| `9034640` | 2026-12-18T15:51 | Restamp Dec 18 prints: UMich 56.4, Current Account -$361.4B. No ISM/JOLTS/ADP/claims/NFP today. | M src/data/week-prints.json |
-| `9709b0f` | 2026-12-18T15:51 | Restamp Dec 18: UMich 56.4, Current Account -$361.4B. Under-PWL holds (NQ ~27.4k-28.1k vs seed PWL 29,904). No ISM/JOLTS/ADP/claims/NFP today. | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
 
 ## New files in those commits
 
