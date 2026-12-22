@@ -2,17 +2,19 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `e5b8d4b`. Fetched origin. Local main matches origin.
+HEAD `84a1631`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `71c526e`. 2 commit(s) landed after it.
-Bookmark after this run: `claude` → `e5b8d4b`.
+Bookmark was `bb742d1`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `84a1631`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `84a1631` | 2026-12-22T13:06 | NOW/DECISIONS: Dec 22 08:05 ET premarket run | M ai/DECISIONS.md, M ai/NOW.md |
+| `bb742d1` | 2026-12-21T15:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `e5b8d4b` | 2026-12-21T15:07 | NOW/DECISIONS: Dec 21 10:05 ET mid-session discipline run | M ai/DECISIONS.md, M ai/NOW.md |
 | `ff11098` | 2026-12-21T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `71c526e` | 2026-12-21T14:07 | NOW/DECISIONS: Dec 21 09:05 ET premarket repeat firing | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
@@ -26,8 +28,6 @@ Bookmark after this run: `claude` → `e5b8d4b`.
 | `9034640` | 2026-12-18T15:51 | Restamp Dec 18 prints: UMich 56.4, Current Account -$361.4B. No ISM/JOLTS/ADP/claims/NFP today. | M src/data/week-prints.json |
 | `9709b0f` | 2026-12-18T15:51 | Restamp Dec 18: UMich 56.4, Current Account -$361.4B. Under-PWL holds (NQ ~27.4k-28.1k vs seed PWL 29,904). No ISM/JOLTS/ADP/claims/NFP today. | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
 | `17ef2ec` | 2026-12-18T15:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `cf908d1` | 2026-12-18T15:07 | NOW/DECISIONS: Dec 18 10:05 ET mid-session discipline run | M ai/DECISIONS.md, M ai/NOW.md |
-| `ccb70ad` | 2026-12-18T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 
 ## New files in those commits
 
