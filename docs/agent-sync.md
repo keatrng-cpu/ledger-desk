@@ -2,17 +2,19 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `e537145`. Fetched origin. Local main matches origin.
+HEAD `3a283d1`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `de8cd07`. 2 commit(s) landed after it.
-Bookmark after this run: `claude` → `e537145`.
+Bookmark was `e537145`. 2 commit(s) landed after it.
+Bookmark after this run: `claude` → `3a283d1`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `3a283d1` | 2026-12-22T15:16 | NOW/DECISIONS: Dec 22 10:15 ET mid-session discipline run | M ai/DECISIONS.md, M ai/NOW.md |
+| `db163e1` | 2026-12-22T14:17 | NOW/DECISIONS: Dec 22 09:15 ET premarket repeat firing | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `e537145` | 2026-12-22T13:15 | week-ahead: refresh Dec 21-25 prose for live range and Jan hike odds | M src/lib/trading/week-ahead.ts |
 | `eedda2c` | 2026-12-22T13:06 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `de8cd07` | 2026-12-22T13:06 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
@@ -26,8 +28,6 @@ Bookmark after this run: `claude` → `e537145`.
 | `c116c1e` | 2026-12-21T13:08 | NOW/DECISIONS: Dec 21 08:05 ET premarket run, surface Dec 18 plan-file-guard bypass | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `2821984` | 2026-12-20T22:19 | Sunday restamp: add Dec 21–25 week plan, news calendar, month prose | M src/data/news-calendar.json, M src/lib/trading/month-ahead.ts, M src/lib/trading/week-ahead.ts |
 | `6e5f7c0` | 2026-12-18T16:48 | Merge pull request #107 from keatrng-cpu/fix/plan-files-restore-1218 | — |
-| `34c7c00` | 2026-12-18T16:37 | Restore week-ahead.ts + week-prints.json from 17ef2ec4; add Dec 18 UMich final + Current Account rows | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
-| `d74458d` | 2026-12-18T15:51 | Restamp Dec 18: UMich 56.4, CA -$361.4B. Under-PWL holds. No stamp series today. | M src/data/week-prints.json |
 
 ## New files in those commits
 
