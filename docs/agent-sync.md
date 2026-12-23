@@ -2,17 +2,18 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `e19caa9`. Fetched origin. Local main matches origin.
+HEAD `1a52019`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `3a283d1`. 5 commit(s) landed after it.
-Bookmark after this run: `claude` → `e19caa9`.
+Bookmark was `e19caa9`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `1a52019`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `1a52019` | 2026-12-23T13:17 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `e19caa9` | 2026-12-23T13:17 | NOW/DECISIONS: Dec 23 08:15 ET premarket run, flagged imminent PCE/GDP cluster | M ai/DECISIONS.md, M ai/NOW.md |
 | `06ad51c` | 2026-12-23T13:10 | week-ahead: refresh Dec 21-25 range notes to Mon–early Wed | M src/lib/trading/week-ahead.ts |
 | `4df3e2b` | 2026-12-22T21:52 | Restamp Dec 22: CB Consumer Confidence 92.2 soft; under-PWL holds (NQ/ES still well under seed PWL). No ISM/JOLTS/ADP/claims/NFP today. | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
@@ -27,7 +28,6 @@ Bookmark after this run: `claude` → `e19caa9`.
 | `bb742d1` | 2026-12-21T15:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `e5b8d4b` | 2026-12-21T15:07 | NOW/DECISIONS: Dec 21 10:05 ET mid-session discipline run | M ai/DECISIONS.md, M ai/NOW.md |
 | `ff11098` | 2026-12-21T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `71c526e` | 2026-12-21T14:07 | NOW/DECISIONS: Dec 21 09:05 ET premarket repeat firing | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 
 ## New files in those commits
 

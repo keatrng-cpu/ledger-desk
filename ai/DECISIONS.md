@@ -1061,3 +1061,6 @@ No notification — repeat firing, the only change since 08:05 ET is an informat
 
 ## 2026-12-23 — Premarket 08:15 ET run
 Canary clean (week-ahead.ts 1330 lines, month-ahead.ts 814 lines). Fired 15 min ahead of the 08:30 ET PCE/GDP/Durable Goods cluster (high-impact, from news-calendar.json + week-ahead.ts Wed entry). Flagged that the plan's own filter ("Flatten before 8:15 on Wed") landed exactly at firing time, with no live gateway/position feed to check it from this session. Asked the trader directly. Sent a push notification given the time-sensitivity.
+
+## 2026-12-23 — Premarket 09:05 ET repeat firing
+Canary clean (week-ahead.ts 1330 lines, month-ahead.ts 814 lines). `agent-sync.mjs --agent claude` run: bookmark already at HEAD (`1a52019`) from the prior task's push, nothing new to read. The 08:30 ET PCE/GDP/Durable Goods cluster had already printed by this 09:05 firing, and the plan's own "flatten before 8:15 on Wed" deadline had already passed too — no live gateway/position feed this session to say what price actually did or whether anything is still open. The time-critical version of this same brief was already pushed at the 08:15 ET run; this firing added no new fact, so no repeat notification sent.
