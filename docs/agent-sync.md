@@ -2,17 +2,22 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `3a283d1`. Fetched origin. Local main matches origin.
+HEAD `e19caa9`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `e537145`. 2 commit(s) landed after it.
-Bookmark after this run: `claude` → `3a283d1`.
+Bookmark was `3a283d1`. 5 commit(s) landed after it.
+Bookmark after this run: `claude` → `e19caa9`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `e19caa9` | 2026-12-23T13:17 | NOW/DECISIONS: Dec 23 08:15 ET premarket run, flagged imminent PCE/GDP cluster | M ai/DECISIONS.md, M ai/NOW.md |
+| `06ad51c` | 2026-12-23T13:10 | week-ahead: refresh Dec 21-25 range notes to Mon–early Wed | M src/lib/trading/week-ahead.ts |
+| `4df3e2b` | 2026-12-22T21:52 | Restamp Dec 22: CB Consumer Confidence 92.2 soft; under-PWL holds (NQ/ES still well under seed PWL). No ISM/JOLTS/ADP/claims/NFP today. | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
+| `2e8002a` | 2026-12-22T15:51 | Restamp Dec 22: CB Consumer Confidence 92.2 soft; under-PWL holds (NQ/ES still well under seed PWL). No ISM/JOLTS/ADP/claims/NFP today. | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
+| `2844d38` | 2026-12-22T15:17 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `3a283d1` | 2026-12-22T15:16 | NOW/DECISIONS: Dec 22 10:15 ET mid-session discipline run | M ai/DECISIONS.md, M ai/NOW.md |
 | `db163e1` | 2026-12-22T14:17 | NOW/DECISIONS: Dec 22 09:15 ET premarket repeat firing | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `e537145` | 2026-12-22T13:15 | week-ahead: refresh Dec 21-25 prose for live range and Jan hike odds | M src/lib/trading/week-ahead.ts |
@@ -23,11 +28,6 @@ Bookmark after this run: `claude` → `3a283d1`.
 | `e5b8d4b` | 2026-12-21T15:07 | NOW/DECISIONS: Dec 21 10:05 ET mid-session discipline run | M ai/DECISIONS.md, M ai/NOW.md |
 | `ff11098` | 2026-12-21T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `71c526e` | 2026-12-21T14:07 | NOW/DECISIONS: Dec 21 09:05 ET premarket repeat firing | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
-| `8056eb4` | 2026-12-21T13:15 | fix(week-ahead): restamp Dec 21-25 prior-week ranges and Jan hike odds | M src/lib/trading/week-ahead.ts |
-| `4cc6de9` | 2026-12-21T13:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `c116c1e` | 2026-12-21T13:08 | NOW/DECISIONS: Dec 21 08:05 ET premarket run, surface Dec 18 plan-file-guard bypass | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
-| `2821984` | 2026-12-20T22:19 | Sunday restamp: add Dec 21–25 week plan, news calendar, month prose | M src/data/news-calendar.json, M src/lib/trading/month-ahead.ts, M src/lib/trading/week-ahead.ts |
-| `6e5f7c0` | 2026-12-18T16:48 | Merge pull request #107 from keatrng-cpu/fix/plan-files-restore-1218 | — |
 
 ## New files in those commits
 
