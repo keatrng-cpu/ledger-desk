@@ -2,17 +2,19 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `f6b46d0`. Fetched origin. Local main matches origin.
+HEAD `2ea0a23`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `1a52019`. 1 commit(s) landed after it.
-Bookmark after this run: `claude` → `f6b46d0`.
+Bookmark was `dfdeb14`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `2ea0a23`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `2ea0a23` | 2026-12-23T15:06 | NOW/DECISIONS: Dec 23 10:05 ET mid-session discipline run, A+-only + entry/scale rules restated | M ai/DECISIONS.md, M ai/NOW.md |
+| `dfdeb14` | 2026-12-23T14:06 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `f6b46d0` | 2026-12-23T14:06 | NOW/DECISIONS: Dec 23 09:05 ET premarket repeat firing, no new info since 08:15 run | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `1a52019` | 2026-12-23T13:17 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `e19caa9` | 2026-12-23T13:17 | NOW/DECISIONS: Dec 23 08:15 ET premarket run, flagged imminent PCE/GDP cluster | M ai/DECISIONS.md, M ai/NOW.md |
@@ -26,8 +28,6 @@ Bookmark after this run: `claude` → `f6b46d0`.
 | `eedda2c` | 2026-12-22T13:06 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `de8cd07` | 2026-12-22T13:06 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `84a1631` | 2026-12-22T13:06 | NOW/DECISIONS: Dec 22 08:05 ET premarket run | M ai/DECISIONS.md, M ai/NOW.md |
-| `bb742d1` | 2026-12-21T15:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `e5b8d4b` | 2026-12-21T15:07 | NOW/DECISIONS: Dec 21 10:05 ET mid-session discipline run | M ai/DECISIONS.md, M ai/NOW.md |
 
 ## New files in those commits
 
