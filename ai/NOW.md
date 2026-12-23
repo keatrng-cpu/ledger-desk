@@ -1,15 +1,17 @@
 # NOW — ledger-desk current truth
-**As of:** 2026-12-22 10:15 ET · **Maintainer:** Claude (session-partner) · **Repo:** `keatrng-cpu/ledger-desk`
-**Tree:** HEAD `db163e1` (agent-sync bookmark updated this run). **Canary clean at HEAD — week-ahead.ts 1329 lines, month-ahead.ts 814 lines, no truncation.**
+**As of:** 2026-12-23 08:15 ET · **Maintainer:** Claude (session-partner) · **Repo:** `keatrng-cpu/ledger-desk`
+**Tree:** HEAD `06ad51c`. **Canary clean — week-ahead.ts 1330 lines, month-ahead.ts 814 lines, no truncation.**
 > Current truth only. History is `ai/DECISIONS.md`. Keep under 150 lines.
-## Mid-session discipline (10:15 ET) — Tue Dec 22
-Canary clean. `agent-sync --agent claude` showed 1 new commit since the `e537145` bookmark: `db163e1` (Claude, prior run's own NOW/DECISIONS update) — docs only, no code.
-A+-only confirmed live (past 10:00 ET). Delivered: entry rule (rest limit at CE, measured +0.047R/card, nine variants all worse), scale rule (50% off T1 / stop to BE / runner to T2, +0.50R/t on 122 filled plans; banking at +1R −0.42R/t, BE-at-+1R −0.07, trailing −0.30).
-Asked the open-position question (no live gateway/position feed available to this session; `src/data/trade-log.json` has only one historical row from 2026-09-23, nothing dated today) — awaiting trader answer, not something this session can see on its own.
-No live tape/gateway this session — narration only. Not notified — routine mid-session firing, no integrity or risk finding, nothing yet to escalate.
-## Today — Tue Dec 22, Selective/Confidence (10:00 ET Consumer Confidence + Richmond Fed, both medium)
-Per `week-ahead.ts` (`WEEK_DEC21_DEC25`, Tue entry). This-week range above prior-week high (NQ ~27,770-28,342 / ES ~7,368-7,435); Oct 26-30 seed PWH/PWL (29,904/7,707.25) still unbroken — under-PWL story holds on the seed. Week's big print: **Wed PCE/GDP/Durable Goods 08:30 ET** — flatten before it unless already BE; no carry into Christmas (Fri closed). Next job: ~11:00 ET close-out per routine cadence (trade-log ask + unfilled-plan-dies-at-close reminder).
+
+## Premarket (08:15 ET) — Wed Dec 23
+Canary clean, no agent-sync run yet this task (read-only brief, no code touched).
+**Time-critical:** fired 15 min before the 08:30 ET PCE/GDP/Durable Goods cluster (all `news-calendar.json` + `week-ahead.ts` Wed entry, `WEEK_DEC21_DEC25`). Plan's own filter: "No entry 8:00-8:45 on Wed. Flatten before 8:15 on Wed." — deadline landed at firing time. No live gateway/position feed this session, so asked the trader directly whether anything is open and flat. Notified (push) given the timing.
+Today: A+ into PCE/GDP only (`a_plus_only`), flatten by 10:30 unless BE, no carry into Thu/Fri. 10:00 ET New Home Sales (medium) also today.
+
+## This week — Dec 21-25 (`WEEK_DEC21_DEC25`)
+This-week range above prior-week high (NQ ~27,578-28,342 / ES ~7,344-7,435); Oct 26-30 seed PWH/PWL (29,904/7,707.25) still unbroken, under-PWL story holds. Tue Confidence 92.2 soft miss, printed, didn't invalidate under-PWL. Wed (today) PCE/GDP/Durable Goods 08:30 ET is the week's big print — flatten before it unless already BE. Thu early close (claims 08:30). Fri Christmas closed, no multi-day into it.
+
 ## Last decisions
-## 2026-12-22 — NY AM 08:05 ET premarket run, canary clean, Tue Confidence/Richmond brief delivered
-## 2026-12-22 — NY AM 09:15 ET premarket repeat firing, read Grok's live-range/hike-odds prose refresh (e537145), re-briefed, no notification
+## 2026-12-23 — Premarket 08:15 ET run, canary clean, flagged imminent PCE/GDP + plan's own 8:15 flatten deadline, asked open-position question, notified
 ## 2026-12-22 — NY AM 10:15 ET mid-session discipline run, A+-only reminder + entry/scale rules, asked open-position question, no notification
+## 2026-12-22 — NY AM 09:15 ET premarket repeat firing, read Grok's live-range/hike-odds prose refresh (e537145), re-briefed, no notification
