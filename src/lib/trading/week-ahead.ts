@@ -1087,10 +1087,10 @@ export const WEEK_DEC21_DEC25: WeekPlan = {
   headline:
     "PCE/GDP Wed then Christmas. Consumer Confidence Tue. Thin year-end. No multi-day into holiday.",
   htfBias:
-    "Prior week (Dec 14–18) rallied hard into Quad Witching after soft NFP -6k, FOMC +25bp to 4.00-4.25% unanimous, soft CPI -0.1% m/m / core +0.2%, PPI -0.1% / core +0.4%, in-line Retail, soft claims. Prior week NQ ~25,550–28,153 / ES ~6,922–7,384, still well under Oct 26–30 seed PWL. This-week so far (Mon + early Tue) NQ ~27,770–28,342 / ES ~7,368–7,435 (above prior-week high). Jan hike odds ~84-86% 25bp (CME FedWatch / futures Dec 22). Soft prior prints do not invalidate under-PWL. Do not invent CWH/CWL.",
+    "Prior week (Dec 14–18) rallied hard into Quad Witching after soft NFP -6k, FOMC +25bp to 4.00-4.25% unanimous, soft CPI -0.1% m/m / core +0.2%, PPI -0.1% / core +0.4%, in-line Retail, soft claims. Prior week NQ ~25,550–28,153 / ES ~6,922–7,384, still well under Oct 26–30 seed PWL. This-week so far (Mon–early Wed) NQ ~27,578–28,342 / ES ~7,344–7,435 (above prior-week high). Jan hike odds ~84-86% 25bp (CME FedWatch / futures Dec 22-23). Soft prior prints do not invalidate under-PWL. Do not invent CWH/CWL.",
   po3: "Mon range-build. Tue Confidence manipulates. Wed PCE/GDP distributes. Thu claims early close. Fri holiday closed.",
   macro:
-    "Mon no high-impact. Tue CB Consumer Confidence (Dec) 10:00 + Richmond Fed 10:00. Wed PCE/Personal Income (Nov) 08:30 + GDP Q3 3rd 08:30 + Durable Goods 08:30 + New Home Sales 10:00. Thu claims 08:30 (early close). Fri Christmas closed. Jan hike odds ~84-86% 25bp (CME FedWatch / futures Dec 22). Live CWH/CWL from bars. This-week range so far NQ ~27,770–28,342 / ES ~7,368–7,435 (above prior-week high); prior week NQ ~25,550–28,153 / ES ~6,922–7,384 under seed PWL 29,904 / 7,707.25.",
+    "Mon no high-impact. Tue CB Consumer Confidence (Dec) 10:00 + Richmond Fed 10:00. Wed PCE/Personal Income (Nov) 08:30 + GDP Q3 3rd 08:30 + Durable Goods 08:30 + New Home Sales 10:00. Thu claims 08:30 (early close). Fri Christmas closed. Jan hike odds ~84-86% 25bp (CME FedWatch / futures Dec 22). Live CWH/CWL from bars. This-week range so far NQ ~27,578–28,342 / ES ~7,344–7,435 (above prior-week high); prior week NQ ~25,550–28,153 / ES ~6,922–7,384 under seed PWL 29,904 / 7,707.25.",
   asymmetry:
     "A+ into the Wed prints. Flatten before PCE/GDP unless already BE. No carry into Christmas. blake_mech longs stay paper.",
   nq: {
