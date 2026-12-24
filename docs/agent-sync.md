@@ -2,17 +2,19 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `7dcc2cd`. Fetched origin. Local main matches origin.
+HEAD `4bb0d4b`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `0b0b17c`. 1 commit(s) landed after it.
-Bookmark after this run: `claude` → `7dcc2cd`.
+Bookmark was `4bb0d4b`. 15 commit(s) landed after it.
+Bookmark after this run: `claude` → `4bb0d4b`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `4bb0d4b` | 2026-12-24T13:15 | week-ahead: restamp Dec 23 PCE/GDP/Durable/claims/NHS actuals; move claims to Wed early release; update this-week NQ/ES range notes to 27,578–28,342 / 7,344–7,466; hike odds ~85-86% | M src/data/news-calendar.json, M src/lib/trading/week-ahead.ts |
+| `a27583a` | 2026-12-24T13:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `7dcc2cd` | 2026-12-24T13:07 | NOW/DECISIONS: Dec 24 08:05 ET premarket run, canary clean, agent-sync caught up 5 commits (PR #108 Dec 23 PCE/GDP restore+actuals), reported today's holiday/early-close plan | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `0b0b17c` | 2026-12-23T16:53 | Merge pull request #108 from keatrng-cpu/fix/plan-files-restore-1223 | — |
 | `c7d96c7` | 2026-12-23T16:40 | Restore week-ahead.ts + week-prints.json from dd92925f; add verified Dec 23 PCE, GDP, durable goods, claims, new home sales rows | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
@@ -26,8 +28,6 @@ Bookmark after this run: `claude` → `7dcc2cd`.
 | `e19caa9` | 2026-12-23T13:17 | NOW/DECISIONS: Dec 23 08:15 ET premarket run, flagged imminent PCE/GDP cluster | M ai/DECISIONS.md, M ai/NOW.md |
 | `06ad51c` | 2026-12-23T13:10 | week-ahead: refresh Dec 21-25 range notes to Mon–early Wed | M src/lib/trading/week-ahead.ts |
 | `4df3e2b` | 2026-12-22T21:52 | Restamp Dec 22: CB Consumer Confidence 92.2 soft; under-PWL holds (NQ/ES still well under seed PWL). No ISM/JOLTS/ADP/claims/NFP today. | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
-| `2e8002a` | 2026-12-22T15:51 | Restamp Dec 22: CB Consumer Confidence 92.2 soft; under-PWL holds (NQ/ES still well under seed PWL). No ISM/JOLTS/ADP/claims/NFP today. | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
-| `2844d38` | 2026-12-22T15:17 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 
 ## New files in those commits
 
