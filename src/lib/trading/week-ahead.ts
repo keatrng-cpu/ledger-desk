@@ -1087,10 +1087,10 @@ export const WEEK_DEC21_DEC25: WeekPlan = {
   headline:
     "PCE/GDP Wed then Christmas. Consumer Confidence Tue. Thin year-end. No multi-day into holiday.",
   htfBias:
-    "Prior week (Dec 14–18) rallied hard into Quad Witching after soft NFP -6k, FOMC +25bp to 4.00-4.25% unanimous, soft CPI -0.1% m/m / core +0.2%, PPI -0.1% / core +0.4%, in-line Retail, soft claims. Prior week NQ ~25,550–28,153 / ES ~6,922–7,384, still well under Oct 26–30 seed PWL. This-week so far (Mon–early Wed) NQ ~27,578–28,342 / ES ~7,344–7,435 (above prior-week high). Jan hike odds ~84-86% 25bp (CME FedWatch / futures Dec 22-23). Soft prior prints do not invalidate under-PWL. Do not invent CWH/CWL.",
-  po3: "Mon range-build. Tue Confidence manipulates. Wed PCE/GDP distributes. Thu claims early close. Fri holiday closed.",
+    "Prior week (Dec 14–18) rallied hard into Quad Witching after soft NFP -6k, FOMC +25bp to 4.00-4.25% unanimous, soft CPI -0.1% m/m / core +0.2%, PPI -0.1% / core +0.4%, in-line Retail, soft claims. Prior week NQ ~25,550–28,153 / ES ~6,922–7,384, still well under Oct 26–30 seed PWL. This-week (Mon–Thu early) NQ ~27,578–28,342 / ES ~7,344–7,466 (above prior-week high). Jan hike odds ~85-86% 25bp (CME FedWatch / futures Dec 23-24). Soft prior prints do not invalidate under-PWL. Do not invent CWH/CWL.",
+  po3: "Mon range-build. Tue Confidence manipulates. Wed PCE/GDP/claims distributes. Thu early close. Fri holiday closed.",
   macro:
-    "Mon no high-impact. Tue CB Consumer Confidence (Dec) 10:00 + Richmond Fed 10:00. Wed PCE/Personal Income (Nov) 08:30 + GDP Q3 3rd 08:30 + Durable Goods 08:30 + New Home Sales 10:00. Thu claims 08:30 (early close). Fri Christmas closed. Jan hike odds ~84-86% 25bp (CME FedWatch / futures Dec 22). Live CWH/CWL from bars. This-week range so far NQ ~27,578–28,342 / ES ~7,344–7,435 (above prior-week high); prior week NQ ~25,550–28,153 / ES ~6,922–7,384 under seed PWL 29,904 / 7,707.25.",
+    "Mon no high-impact. Tue CB Consumer Confidence (Dec) 10:00 + Richmond Fed 10:00. Wed PCE/Personal Income (Nov) 08:30 + GDP Q3 3rd 08:30 + Durable Goods 08:30 + claims (early) 08:30 + New Home Sales 10:00. Thu early close (claims already printed). Fri Christmas closed. Jan hike odds ~85-86% 25bp (CME FedWatch / futures Dec 23-24). Live CWH/CWL from bars. This-week range so far NQ ~27,578–28,342 / ES ~7,344–7,466 (above prior-week high); prior week NQ ~25,550–28,153 / ES ~6,922–7,384 under seed PWL 29,904 / 7,707.25.",
   asymmetry:
     "A+ into the Wed prints. Flatten before PCE/GDP unless already BE. No carry into Christmas. blake_mech longs stay paper.",
   nq: {
@@ -1162,28 +1162,28 @@ export const WEEK_DEC21_DEC25: WeekPlan = {
       dailyBias: "A+ into PCE/GDP",
       kind: "a_plus_only",
       news: [
-        { timeEt: "08:30", name: "PCE / Personal Income & Outlays (Nov)", impact: "high", note: "" },
-        { timeEt: "08:30", name: "GDP (Q3 third estimate)", impact: "high", note: "" },
-        { timeEt: "08:30", name: "Durable Goods Orders (Nov)", impact: "medium", note: "" },
-        { timeEt: "10:00", name: "New Home Sales (Nov)", impact: "medium", note: "" },
+        { timeEt: "08:30", name: "PCE / Personal Income & Outlays (Nov)", impact: "high", note: "Printed PCE +0.1% m/m / +3.8% y/y; core +0.2% / +3.4%", actual: "PCE +0.1% m/m / +3.8% y/y; core +0.2% m/m / +3.4% y/y; income +0.3%; spending +0.4%", vs: "exp ~0.1% / 3.7% headline, 0.2% / 3.4% core" },
+        { timeEt: "08:30", name: "GDP (Q3 third estimate)", impact: "high", note: "Printed +4.3%", actual: "+4.3% SAAR", vs: "exp +4.3% / prev +4.3%" },
+        { timeEt: "08:30", name: "Durable Goods Orders (Nov)", impact: "medium", note: "Printed -1.6%", actual: "-1.6%; ex-transportation -0.2%", vs: "exp ~-0.5% to -0.6% / prev +0.2%" },
+        { timeEt: "08:30", name: "Initial Jobless Claims", impact: "medium", note: "Printed 181k (early)", actual: "181k", vs: "exp ~190k / prev 181k" },
+        { timeEt: "10:00", name: "New Home Sales (Nov)", impact: "medium", note: "Printed 562k", actual: "562k SAAR", vs: "exp ~650k / prev 632k rev" },
       ],
-      likelyTape: "PCE/GDP cluster. Under-PWL. Flatten into holiday after.",
+      likelyTape: "PCE in-line/softish, GDP unrevised 4.3%, Durable miss, claims 181k soft. Under-PWL. Flatten into holiday after.",
       trade: "A+ only on clean post-print second impulse + MSS. Flatten by 10:30 unless BE.",
       skipIf: "No MSS after print. Do not carry into Thu/Fri.",
-      pathNote: "Sunday under-PWL holds into the print. Live CWH/CWL from bars. No multi-day.",
+      pathNote: "Sunday under-PWL holds into the print. Live CWH/CWL from bars. No multi-day. Claims released early.",
+      printed: true,
     },
     {
       date: "2026-12-24",
       weekday: "Thu",
       dailyBias: "Early close / stand",
       kind: "holiday",
-      news: [
-        { timeEt: "08:30", name: "Initial Jobless Claims", impact: "medium", note: "" },
-      ],
-      likelyTape: "Claims then early close. Thin.",
+      news: [],
+      likelyTape: "Early close. Thin. Claims already printed Wed 181k.",
       trade: "Stand. Flatten any open. No new entries after 10:00.",
       skipIf: "Any new risk. Thin is not a setup.",
-      pathNote: "Holiday thin. Live CWH/CWL from bars. Flatten into weekend/closed Friday.",
+      pathNote: "Holiday thin. Live CWH/CWL from bars. Flatten into weekend/closed Friday. Claims printed early Wed.",
     },
     {
       date: "2026-12-25",
