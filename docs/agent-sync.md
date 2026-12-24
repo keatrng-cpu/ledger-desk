@@ -2,17 +2,19 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `05933ea`. Fetched origin. Local main matches origin.
+HEAD `b95d49f`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `4bb0d4b`. 1 commit(s) landed after it.
-Bookmark after this run: `claude` → `05933ea`.
+Bookmark was `9a93a2e`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `b95d49f`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `b95d49f` | 2026-12-24T15:07 | NOW/DECISIONS: Dec 24 10:05 ET mid-session discipline run, canary clean, agent-sync no-op, flagged today as full stand/flatten holiday day, notified | M ai/DECISIONS.md, M ai/NOW.md |
+| `9a93a2e` | 2026-12-24T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `05933ea` | 2026-12-24T14:07 | NOW/DECISIONS: Dec 24 09:05 ET premarket repeat firing, agent-sync caught up 2 commits (claims moved to Wed, Thu news now empty), no notification | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `4bb0d4b` | 2026-12-24T13:15 | week-ahead: restamp Dec 23 PCE/GDP/Durable/claims/NHS actuals; move claims to Wed early release; update this-week NQ/ES range notes to 27,578–28,342 / 7,344–7,466; hike odds ~85-86% | M src/data/news-calendar.json, M src/lib/trading/week-ahead.ts |
 | `a27583a` | 2026-12-24T13:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
@@ -26,8 +28,6 @@ Bookmark after this run: `claude` → `05933ea`.
 | `dfdeb14` | 2026-12-23T14:06 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `f6b46d0` | 2026-12-23T14:06 | NOW/DECISIONS: Dec 23 09:05 ET premarket repeat firing, no new info since 08:15 run | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `1a52019` | 2026-12-23T13:17 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `e19caa9` | 2026-12-23T13:17 | NOW/DECISIONS: Dec 23 08:15 ET premarket run, flagged imminent PCE/GDP cluster | M ai/DECISIONS.md, M ai/NOW.md |
-| `06ad51c` | 2026-12-23T13:10 | week-ahead: refresh Dec 21-25 range notes to Mon–early Wed | M src/lib/trading/week-ahead.ts |
 
 ## New files in those commits
 
