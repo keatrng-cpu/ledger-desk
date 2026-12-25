@@ -2,17 +2,19 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `dd94e16`. Fetched origin. Local main matches origin.
+HEAD `afff855`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `c697f4d`. 2 commit(s) landed after it.
-Bookmark after this run: `claude` → `dd94e16`.
+Bookmark was `dd94e16`. 2 commit(s) landed after it.
+Bookmark after this run: `claude` → `afff855`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `afff855` | 2026-12-25T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
+| `3d2188a` | 2026-12-25T14:06 | NOW/DECISIONS: Dec 25 09:05 ET premarket repeat firing, canary clean, agent-sync caught up Grok's cosmetic Thu-close range restamp, confirmed holiday closure unchanged, no notification | M ai/DECISIONS.md, M ai/NOW.md |
 | `dd94e16` | 2026-12-25T13:14 | week-ahead: restamp Dec 21-25 range through Thu early close | M src/lib/trading/week-ahead.ts |
 | `b388cde` | 2026-12-25T13:06 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `c697f4d` | 2026-12-25T13:06 | NOW/DECISIONS: Dec 25 08:05 ET premarket run, canary clean, agent-sync caught up 3 commits (all prior run's own), confirmed full Christmas closure (kind: holiday, Stand. No PATH.), no notification | M ai/DECISIONS.md, M ai/NOW.md |
@@ -26,8 +28,6 @@ Bookmark after this run: `claude` → `dd94e16`.
 | `a27583a` | 2026-12-24T13:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `7dcc2cd` | 2026-12-24T13:07 | NOW/DECISIONS: Dec 24 08:05 ET premarket run, canary clean, agent-sync caught up 5 commits (PR #108 Dec 23 PCE/GDP restore+actuals), reported today's holiday/early-close plan | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `0b0b17c` | 2026-12-23T16:53 | Merge pull request #108 from keatrng-cpu/fix/plan-files-restore-1223 | — |
-| `c7d96c7` | 2026-12-23T16:40 | Restore week-ahead.ts + week-prints.json from dd92925f; add verified Dec 23 PCE, GDP, durable goods, claims, new home sales rows | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
-| `683b276` | 2026-12-23T15:52 | Fix week-prints with real Dec 23 actuals | M src/data/week-prints.json |
 
 ## New files in those commits
 
