@@ -2,17 +2,21 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `b95d49f`. Fetched origin. Local main matches origin.
+HEAD `c697f4d`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `9a93a2e`. 1 commit(s) landed after it.
-Bookmark after this run: `claude` → `b95d49f`.
+Bookmark was `62e86fa`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `c697f4d`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `c697f4d` | 2026-12-25T13:06 | NOW/DECISIONS: Dec 25 08:05 ET premarket run, canary clean, agent-sync caught up 3 commits (all prior run's own), confirmed full Christmas closure (kind: holiday, Stand. No PATH.), no notification | M ai/DECISIONS.md, M ai/NOW.md |
+| `62e86fa` | 2026-12-24T21:51 | restamp: 2026-12-24 no high-impact prints (claims already Wed) | M src/data/week-prints.json |
+| `9fda8c1` | 2026-12-24T15:50 | restamp: 2026-12-24 no high-impact prints (claims already Wed) | M src/data/week-prints.json |
+| `9961207` | 2026-12-24T15:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `b95d49f` | 2026-12-24T15:07 | NOW/DECISIONS: Dec 24 10:05 ET mid-session discipline run, canary clean, agent-sync no-op, flagged today as full stand/flatten holiday day, notified | M ai/DECISIONS.md, M ai/NOW.md |
 | `9a93a2e` | 2026-12-24T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `05933ea` | 2026-12-24T14:07 | NOW/DECISIONS: Dec 24 09:05 ET premarket repeat firing, agent-sync caught up 2 commits (claims moved to Wed, Thu news now empty), no notification | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
@@ -24,10 +28,6 @@ Bookmark after this run: `claude` → `b95d49f`.
 | `683b276` | 2026-12-23T15:52 | Fix week-prints with real Dec 23 actuals | M src/data/week-prints.json |
 | `d093ddb` | 2026-12-23T15:52 | Restamp Wed Dec 23 prints: PCE core +0.2%/3.4%, GDP +4.3%, claims 181k. Under-PWL holds. Claims calendar moved to 23. | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
 | `dd92925` | 2026-12-23T15:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `2ea0a23` | 2026-12-23T15:06 | NOW/DECISIONS: Dec 23 10:05 ET mid-session discipline run, A+-only + entry/scale rules restated | M ai/DECISIONS.md, M ai/NOW.md |
-| `dfdeb14` | 2026-12-23T14:06 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `f6b46d0` | 2026-12-23T14:06 | NOW/DECISIONS: Dec 23 09:05 ET premarket repeat firing, no new info since 08:15 run | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
-| `1a52019` | 2026-12-23T13:17 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 
 ## New files in those commits
 
