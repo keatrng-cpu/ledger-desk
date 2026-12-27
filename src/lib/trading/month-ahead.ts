@@ -543,10 +543,10 @@ export const MONTH_DEC_2026: MonthPlan = {
   headline:
     "FOMC then CPI then PCE. Not a clean trend. News is liquidity, not a directional call.",
   thesis:
-    "Conditional two-way. Nov NFP printed soft (-6k, UR 4.0%). Dec 9 FOMC +25bp to 4.00-4.25% unanimous; CPI Nov -0.1% m/m / core +0.2%; PPI -0.1% / core +0.4%; Retail in-line. Opens after post-FOMC/CPI/PPI under-PWL. PCE/GDP Wed Dec 23 next.",
+    "Conditional two-way. Nov NFP printed soft (-6k, UR 4.0%). Dec 9 FOMC +25bp to 4.00-4.25% unanimous; CPI Nov -0.1% m/m / core +0.2%; PPI -0.1% / core +0.4%; Retail in-line. Opens after post-FOMC/CPI/PPI under-PWL. PCE Nov +0.1% m/m / core +0.2%; GDP Q3 3rd unrevised +4.3%. Still under-PWL into year-end.",
   htfBias:
     "Prior weeks cash stayed under Oct 26–30 seed PWL (Nov 30–Dec 4 NQ ~26,883–27,737). ES similarly under. Soft NFP does not invalidate under-PWL. Do not invent CMH/CML.",
-  fed: "Funds 4.00–4.25% after Dec 9 +25bp unanimous (12-0). SEP end-2027 median 4.6%. Jan 26–27 next decision. CME FedWatch / futures Dec 20 ~84-86% further 25bp. Base case another 25bp. PCE/GDP Wed Dec 23 is the next inflation look.",
+  fed: "Funds 4.00–4.25% after Dec 9 +25bp unanimous (12-0). SEP end-2027 median 4.6%. Jan 26–27 next decision. CME FedWatch / futures Dec 25-27 ~86% further 25bp. Base case another 25bp. Minutes Wed Dec 30 next look at Dec path.",
   seasonality:
     "December tendency is mixed into year-end. Not a setup. Size down into FOMC and CPI. Demand A / A+.",
   nq: {
@@ -672,7 +672,154 @@ export const MONTH_DEC_2026: MonthPlan = {
   ],
 };
 
-const MONTH_PLANS: MonthPlan[] = [MONTH_DEC_2026, MONTH_NOV_2026, MONTH_OCT_2026, MONTH_SEP_2026];
+
+/** January 2027 — labor then CPI then FOMC. Visible from Sun Dec 27. */
+export const MONTH_JAN_2027: MonthPlan = {
+  id: "2027-01",
+  monthLabel: "January 2027",
+  monthStart: "2027-01-01",
+  monthEnd: "2027-01-31",
+  headline:
+    "Labor then CPI then FOMC. Not a clean trend. News is liquidity, not a directional call.",
+  thesis:
+    "Conditional two-way. Dec PCE softish +0.1% m/m / core +0.2%, GDP unrevised +4.3%. Under Oct seed PWL into year-end. Jan 8 NFP then Jan 13 CPI then Jan 27 FOMC. Do not invent CMH/CML.",
+  htfBias:
+    "Prior cash stayed under Oct 26–30 seed PWL. Soft prior prints do not invalidate under-PWL. Do not invent CMH/CML.",
+  fed: "Funds 4.00–4.25% after Dec 9 +25bp unanimous (12-0). Jan 26–27 next decision. CME FedWatch / futures Dec 25-27 ~86% further 25bp. Base case another 25bp. NFP/CPI are the next looks.",
+  seasonality:
+    "January tendency mixed after year-end. Not a setup. Size down into NFP, CPI, FOMC. Demand A / A+.",
+  nq: {
+    settle: 28270,
+    pwh: 31095,
+    pwl: 29904,
+    ath: 31095,
+    eq: 30500,
+    drawUp: "Prior seed 31,095 then next BSL — only if tape is already there. Do not pre-buy.",
+    drawDown: "Prior-week lows under ~27,578 then next SSL if that goes.",
+    note: "PWH/PWL = Oct 26–30 seed. Live CMH/CML from bars. Prior month plans left untouched.",
+  },
+  es: {
+    settle: 7494,
+    pwh: 7848.5,
+    pwl: 7707.25,
+    ath: 7848.5,
+    eq: 7778,
+    drawUp: "Prior seed 7,848.50",
+    drawDown: "Prior-week lows under ~7,344 then next SSL",
+    note: "PWH/PWL = Oct 26–30 seed. Live CMH/CML from bars. No fake live prints.",
+  },
+  liqNq: {
+    bsl: ["Prior seed 31,095"],
+    irl: ["EQ ~30,500"],
+    ssl: ["Prior-week lows ~27,578", "Seed PWL 29,904"],
+  },
+  liqEs: {
+    bsl: ["Prior seed 7,848.50"],
+    irl: ["Seed settle ~7,494"],
+    ssl: ["Prior-week lows ~7,344"],
+  },
+  rules: [
+    "One book per day. MNQ or ES, not both same bias.",
+    "Judas 9:30–9:45 ET every day. No entry 8:15–9:00 on NFP / CPI. Flatten before 13:45 on FOMC.",
+    "After 10:00 ET, A+ only on event days.",
+    "blake_mech longs stay paper / B+ until WR recovers.",
+    "Primary: mechanical + SMT/TJR companion.",
+    "PATH floor 0.65. Month cap ~9 — after 9, A+ only or stand. 6–9 is the cap not the goal.",
+    "Soft-data longs you skipped that paid are still process wins.",
+    "A+ size 2% until A+ sample n≥20 and WR≥65%.",
+  ],
+  ops: [
+    "8:20 CDT brief.",
+  ],
+  phases: [
+    {
+      id: "holiday_cpi",
+      label: "Holiday open",
+      start: "2027-01-01",
+      end: "2027-01-02",
+      character: "New Year's closed then thin reopen. No HTF.",
+      dailyBias: "Stand. Thin Globex not HTF.",
+      pathQuota: "0. Stand.",
+      book: "None. Flatten.",
+      strategy: "Fri closed. Mon thin. No PATH. Do not treat Asia/Globex as HTF.",
+      skipIf: "Any entry. Thin is not a setup.",
+      blackouts: "Fri closed",
+    },
+    {
+      id: "labor",
+      label: "Labor",
+      start: "2027-01-04",
+      end: "2027-01-08",
+      character: "ISM mfg / JOLTS Tue. ADP Wed. ISM svc Thu. NFP Fri. News is liquidity.",
+      dailyBias: "A+ into the prints. Selective otherwise.",
+      pathQuota: "A+ into NFP. Normal PATH if range clean.",
+      book: "MNQ primary. Use live CMH/CML.",
+      strategy:
+        "Tue ISM Mfg + JOLTS 10:00. Wed ADP 8:15. Thu ISM Svc 10:00. Fri NFP 8:30. Same 8:00–8:45 blackout on NFP. Mechanical after second impulse only.",
+      skipIf: "No MSS after print. Do not carry into CPI.",
+      blackouts: "Tue 10:00 · Wed 8:15 · Fri 8:30",
+    },
+    {
+      id: "digest",
+      label: "Digest",
+      start: "2027-01-11",
+      end: "2027-01-12",
+      character: "Post-NFP quiet before CPI. Mechanical if range clean.",
+      dailyBias: "Normal PATH if NFP resolved the range. Two-way if not.",
+      pathQuota: "Normal PATH. Do not force the month quota.",
+      book: "MNQ primary. Use post-event CMH/CML.",
+      strategy: "Quiet. Claims Thu. If NFP resolved, HTF draw is that extreme. Else still inside prior box.",
+      skipIf: "No clean raid. Do not swing into CPI.",
+      blackouts: "Thu 8:30 claims (medium)",
+    },
+    {
+      id: "holiday_cpi",
+      label: "CPI",
+      start: "2027-01-13",
+      end: "2027-01-15",
+      character: "CPI Wed then PPI Thu then Retail Fri. Inflation look.",
+      dailyBias: "A+ into the prints. No multi-day into FOMC.",
+      pathQuota: "A+ only.",
+      book: "MNQ primary.",
+      strategy:
+        "Wed CPI Dec 8:30. Thu PPI 8:30. Fri Retail 8:30. Same 8:00–8:45 blackout. Mechanical after second impulse only. Flatten into weekend.",
+      skipIf: "No MSS after print. Do not carry into FOMC week.",
+      blackouts: "Wed 8:30 CPI · Thu 8:30 PPI · Fri 8:30 retail",
+    },
+    {
+      id: "fomc",
+      label: "FOMC",
+      start: "2027-01-25",
+      end: "2027-01-28",
+      character: "FOMC decision Wed. GDP/PCE Thu. Thin into decision.",
+      dailyBias: "A+ into the decision. Flatten before 13:45 Wed.",
+      pathQuota: "A+ only.",
+      book: "MNQ primary.",
+      strategy:
+        "Wed FOMC 14:00 + presser 14:30. Thu GDP Q4 adv + PCE Dec 8:30. Flatten before 13:45 Wed. Mechanical after second impulse only. No multi-day.",
+      skipIf: "Anything open at 13:45 Wed. No MSS after print.",
+      blackouts: "Wed 13:45–15:00 · Thu 8:30",
+    },
+  ],
+  outcomes: [
+    {
+      p: 40,
+      name: "Hawkish labor + hot CPI",
+      detail: "Hike odds up. NQ draws lower under prior PWL. SMT short if ES holds.",
+    },
+    {
+      p: 35,
+      name: "In-line stack",
+      detail: "Two-way under prior PWL. Best PATH: post-NFP or post-CPI second impulse.",
+    },
+    {
+      p: 25,
+      name: "Soft labor + soft CPI",
+      detail: "Squeeze. Raid lows then squeeze. Long only SSL in discount + MSS. Do not buy strength.",
+    },
+  ],
+};
+const MONTH_PLANS: MonthPlan[] = [MONTH_JAN_2027, MONTH_DEC_2026, MONTH_NOV_2026, MONTH_OCT_2026, MONTH_SEP_2026];
 
 export function resolveMonthAhead(now = new Date()): MonthAheadRead | null {
   const dateKey = etDateKey(now);

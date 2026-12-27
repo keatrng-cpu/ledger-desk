@@ -640,5 +640,89 @@
     "timeEt": "08:30",
     "name": "Initial Jobless Claims",
     "impact": "medium"
+  },
+  {
+    "date": "2026-12-28",
+    "timeEt": "08:30",
+    "name": "Advance Goods Trade Balance (Nov)",
+    "impact": "medium"
+  },
+  {
+    "date": "2026-12-28",
+    "timeEt": "10:30",
+    "name": "Dallas Fed Manufacturing (Dec)",
+    "impact": "medium"
+  },
+  {
+    "date": "2026-12-30",
+    "timeEt": "14:00",
+    "name": "FOMC Minutes (Dec 8-9)",
+    "impact": "high"
+  },
+  {
+    "date": "2026-12-31",
+    "timeEt": "08:30",
+    "name": "Initial Jobless Claims",
+    "impact": "medium"
+  },
+  {
+    "date": "2027-01-05",
+    "timeEt": "10:00",
+    "name": "ISM Manufacturing PMI (Dec)",
+    "impact": "high"
+  },
+  {
+    "date": "2027-01-05",
+    "timeEt": "10:00",
+    "name": "JOLTS Job Openings (Nov)",
+    "impact": "high"
+  },
+  {
+    "date": "2027-01-06",
+    "timeEt": "08:15",
+    "name": "ADP Employment (Dec)",
+    "impact": "high"
+  },
+  {
+    "date": "2027-01-07",
+    "timeEt": "10:00",
+    "name": "ISM Services PMI (Dec)",
+    "impact": "high"
+  },
+  {
+    "date": "2027-01-08",
+    "timeEt": "08:30",
+    "name": "NFP / Employment Situation (Dec)",
+    "impact": "high"
+  },
+  {
+    "date": "2027-01-13",
+    "timeEt": "08:30",
+    "name": "CPI (Dec)",
+    "impact": "high"
+  },
+  {
+    "date": "2027-01-14",
+    "timeEt": "08:30",
+    "name": "PPI (Dec)",
+    "impact": "high"
+  },
+  {
+    "date": "2027-01-15",
+    "timeEt": "08:30",
+    "name": "Retail Sales (Dec)",
+    "impact": "high"
+  },
+  {
+    "date": "2027-01-27",
+    "timeEt": "14:00",
+    "name": "FOMC Rate Decision (Jan)",
+    "impact": "high"
+  },
+  {
+    "date": "2027-01-28",
+    "timeEt": "08:30",
+    "name": "GDP (Q4 advance) + PCE (Dec)",
+    "impact": "high"
   }
 ]

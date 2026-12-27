@@ -1199,7 +1199,117 @@ export const WEEK_DEC21_DEC25: WeekPlan = {
   ],
 };
 
-const WEEK_PLANS: WeekPlan[] = [WEEK_DEC21_DEC25, WEEK_DEC14_DEC18, WEEK_DEC7_DEC11, WEEK_NOV30_DEC4, WEEK_NOV23_NOV27, WEEK_NOV16_NOV20, WEEK_NOV9_NOV13, WEEK_NOV2_NOV6, WEEK_OCT26_OCT30];
+
+export const WEEK_DEC28_JAN1: WeekPlan = {
+  id: "2026-12-28",
+  weekLabel: "Dec 28 – Jan 1, 2027",
+  weekStart: "2026-12-28",
+  weekEnd: "2027-01-01",
+  headline:
+    "Thin year-end. FOMC Minutes Wed. Claims Thu. Closed Fri New Year's. No HTF.",
+  htfBias:
+    "Prior week (Dec 21–25) NQ ~27,578–28,389 / ES ~7,344–7,500 after soft PCE +0.1% m/m / core +0.2%, GDP unrevised +4.3%, Durable -1.6%, claims 181k. Still well under Oct 26–30 seed PWL (NQ 29,904 / ES 7,707.25). Jan hike odds ~86% 25bp (CME FedWatch / futures Dec 25-27). Soft prior prints do not invalidate under-PWL. Do not invent CWH/CWL.",
+  po3: "Mon range-build on advance trade. Tue quiet. Wed Minutes manipulate. Thu claims distribute. Fri closed.",
+  macro:
+    "Mon Advance Goods Trade Balance (Nov) 08:30 + Dallas Fed Manufacturing 10:30. Tue Case-Shiller / FHFA 09:00 (medium). Wed FOMC Minutes (Dec 8-9) 14:00. Thu Initial Jobless Claims 08:30. Fri New Year's Day closed. Jan hike odds ~86% 25bp (CME FedWatch / futures Dec 25-27). Live CWH/CWL from bars. Prior-week range NQ ~27,578–28,389 / ES ~7,344–7,500 under seed PWL.",
+  asymmetry:
+    "A+ only into Minutes or clean post-claims. Flatten into year-end. No multi-day. blake_mech longs stay paper.",
+  nq: {
+    settle: 28270,
+    rangeLo: 27578,
+    rangeHi: 28389,
+    pwh: 31095,
+    pwl: 29904,
+    eq: 30500,
+    drawUp: "Prior seed 31,095 then next BSL — only if tape is already there",
+    drawDown: "Prior-week lows under ~27,578 then next SSL",
+    note: "PWH/PWL = Oct 26–30 seed (already broken). Prior week (Dec 21–25) NQ ~27,578–28,389. Live CWH/CWL from bars. Do not hardcode a take into the seed.",
+  },
+  es: {
+    settle: 7494,
+    rangeLo: 7344,
+    rangeHi: 7500,
+    pwh: 7848.5,
+    pwl: 7707.25,
+    eq: 7778,
+    drawUp: "Prior seed 7,848.50",
+    drawDown: "Prior-week lows under ~7,344 then next SSL",
+    note: "PWH/PWL = Oct 26–30 seed. Prior week ES ~7,344–7,500. Live CWH/CWL from bars. No fake live prints.",
+  },
+  filters: [
+    "±15 min: FOMC Minutes Wed 14:00 · Claims Thu 08:30",
+    "No entry 13:45–14:15 on Wed. Flatten before 13:45 on Wed.",
+    "Thin year-end. Closed Fri. No HTF from Globex.",
+    "PATH floor 0.65. A+ only or stand.",
+  ],
+  days: [
+    {
+      date: "2026-12-28",
+      weekday: "Mon",
+      dailyBias: "Range-build / selective",
+      kind: "range_build",
+      news: [
+        { timeEt: "08:30", name: "Advance Goods Trade Balance (Nov)", impact: "medium", note: "Early look" },
+        { timeEt: "10:30", name: "Dallas Fed Manufacturing (Dec)", impact: "medium", note: "Regional" },
+      ],
+      likelyTape: "Thin. Advance trade may set early range. Under-PWL selective.",
+      trade: "Selective after 10:00 if clean raid + MSS. Stand otherwise.",
+      skipIf: "No MSS. Do not chase thin.",
+      pathNote: "Sunday under-PWL holds. Live CWH/CWL from bars. Thin is not a setup.",
+    },
+    {
+      date: "2026-12-29",
+      weekday: "Tue",
+      dailyBias: "Quiet / selective",
+      kind: "selective",
+      news: [
+        { timeEt: "09:00", name: "Case-Shiller / FHFA House Prices", impact: "medium", note: "Housing" },
+      ],
+      likelyTape: "Quiet year-end. Two-way under prior range.",
+      trade: "A+ only on clean structure. Stand otherwise.",
+      skipIf: "No clean raid. Thin not HTF.",
+      pathNote: "Live CWH/CWL from bars. Under-PWL holds.",
+    },
+    {
+      date: "2026-12-30",
+      weekday: "Wed",
+      dailyBias: "A+ into Minutes",
+      kind: "a_plus_only",
+      news: [
+        { timeEt: "14:00", name: "FOMC Minutes (Dec 8-9)", impact: "high", note: "Three weeks after +25bp unanimous" },
+      ],
+      likelyTape: "Minutes may reprice Jan path. Under-PWL. Flatten into year-end after.",
+      trade: "A+ only on clean post-14:00 second impulse + MSS. Flatten by 15:00 unless BE.",
+      skipIf: "No MSS after minutes. Do not carry into Thu/Fri.",
+      pathNote: "Sunday under-PWL holds. Live CWH/CWL from bars. No multi-day.",
+    },
+    {
+      date: "2026-12-31",
+      weekday: "Thu",
+      dailyBias: "Claims / stand",
+      kind: "selective",
+      news: [
+        { timeEt: "08:30", name: "Initial Jobless Claims", impact: "medium", note: "Weekly" },
+      ],
+      likelyTape: "Last cash day of 2026. Thin. Claims noise.",
+      trade: "Selective post-claims if clean. Flatten by 12:00. No new after 11:00.",
+      skipIf: "Any new risk after 12:00. Thin is not a setup.",
+      pathNote: "Year-end thin. Live CWH/CWL from bars. Flatten into closed Friday.",
+    },
+    {
+      date: "2027-01-01",
+      weekday: "Fri",
+      dailyBias: "Closed / holiday",
+      kind: "holiday",
+      news: [],
+      likelyTape: "New Year's Day. Markets closed.",
+      trade: "Stand. No PATH.",
+      skipIf: "Any entry. Closed.",
+      pathNote: "Holiday closed. Flatten was required into Thu.",
+    },
+  ],
+};
+const WEEK_PLANS: WeekPlan[] = [WEEK_DEC28_JAN1, WEEK_DEC21_DEC25, WEEK_DEC14_DEC18, WEEK_DEC7_DEC11, WEEK_NOV30_DEC4, WEEK_NOV23_NOV27, WEEK_NOV16_NOV20, WEEK_NOV9_NOV13, WEEK_NOV2_NOV6, WEEK_OCT26_OCT30];
 
 function addDays(dateKey: string, n: number): string {
   const [y, m, d] = dateKey.split("-").map(Number);
