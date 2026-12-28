@@ -1102,3 +1102,8 @@ Canary clean (week-ahead.ts 1330 lines, month-ahead.ts 814 lines). `agent-sync.m
 
 ## 2026-12-25 — Mid-session 10:05 ET discipline run (Christmas, full closure)
 Scheduled routine fired at the 10:00 ET mid-session slot. Canary clean (week-ahead.ts 1330 lines, month-ahead.ts 814 lines). agent-sync no-op (no new commits since 09:05 run). Confirmed today's plan (week-ahead.ts:1188-1196, WEEK_DEC21_DEC25, 2026-12-25) is a full market closure — "Closed / holiday", trade "Stand. No PATH.", skipIf "Any entry. Closed." — distinct from Thursday's early-close day. Since no session opened, the A+-only / entry-rest / scale-at-T1 discipline reminders have nothing to attach to; asked the standing open-position question instead, noting Thursday's required flatten should leave nothing open. No notification sent — same holiday-closure fact already surfaced in the 08:05 and 09:05 runs today.
+
+### 2026-12-28 — Premarket run resumes live trading after holiday closure
+- Status: ADOPTED · Decided by: Claude (session-partner, scheduled run) · Source: trig_01JCCv8xJnjHCUq7JLqUBgVD firing 2026-12-28 13:05 UTC
+- Decision: Read Grok's Sunday restamp (`9e836da`, WEEK_DEC28_JAN1 + Jan 2027 MonthPlan) via agent-sync before reporting; confirmed canary clean (week-ahead.ts 1440 lines, month-ahead.ts 961 lines); reported today (Mon Dec 28) as range-build/selective with no high-impact news, and flagged Wed FOMC Minutes 14:00 blackout + Thu last-cash-day-of-2026 flatten + Fri closed for the rest of the week.
+- Why: First live session after the Dec 25 holiday closure — new WeekPlan is now in force and the trader needs today's constraints before the session, not a repeat of the closure-week status.
