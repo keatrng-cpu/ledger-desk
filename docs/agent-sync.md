@@ -2,17 +2,19 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `8a6e3d1`. Fetched origin. Local main matches origin.
+HEAD `601356d`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `9e836da`. 2 commit(s) landed after it.
-Bookmark after this run: `claude` → `8a6e3d1`.
+Bookmark was `e252399`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `601356d`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `601356d` | 2026-12-28T14:06 | NOW/DECISIONS: Dec 28 09:05 ET premarket repeat firing, canary clean, no new info vs 08:05 run, no notification | M ai/DECISIONS.md, M ai/NOW.md |
+| `e252399` | 2026-12-28T13:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `8a6e3d1` | 2026-12-28T13:07 | NOW/DECISIONS: Dec 28 08:05 ET premarket run, first trading day back, WEEK_DEC28_JAN1 in force, canary clean, notified | M ai/DECISIONS.md, M ai/NOW.md |
 | `f371107` | 2026-12-28T13:06 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `9e836da` | 2026-12-27T22:17 | Sunday restamp: add Dec 28–Jan 1 week plan + Jan 2027 month plan | M src/data/news-calendar.json, M src/lib/trading/month-ahead.ts, M src/lib/trading/week-ahead.ts |
@@ -26,8 +28,6 @@ Bookmark after this run: `claude` → `8a6e3d1`.
 | `b388cde` | 2026-12-25T13:06 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `c697f4d` | 2026-12-25T13:06 | NOW/DECISIONS: Dec 25 08:05 ET premarket run, canary clean, agent-sync caught up 3 commits (all prior run's own), confirmed full Christmas closure (kind: holiday, Stand. No PATH.), no notification | M ai/DECISIONS.md, M ai/NOW.md |
 | `62e86fa` | 2026-12-24T21:51 | restamp: 2026-12-24 no high-impact prints (claims already Wed) | M src/data/week-prints.json |
-| `9fda8c1` | 2026-12-24T15:50 | restamp: 2026-12-24 no high-impact prints (claims already Wed) | M src/data/week-prints.json |
-| `9961207` | 2026-12-24T15:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 
 ## New files in those commits
 
