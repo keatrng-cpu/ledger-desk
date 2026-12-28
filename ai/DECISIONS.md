@@ -1107,3 +1107,8 @@ Scheduled routine fired at the 10:00 ET mid-session slot. Canary clean (week-ahe
 - Status: ADOPTED · Decided by: Claude (session-partner, scheduled run) · Source: trig_01JCCv8xJnjHCUq7JLqUBgVD firing 2026-12-28 13:05 UTC
 - Decision: Read Grok's Sunday restamp (`9e836da`, WEEK_DEC28_JAN1 + Jan 2027 MonthPlan) via agent-sync before reporting; confirmed canary clean (week-ahead.ts 1440 lines, month-ahead.ts 961 lines); reported today (Mon Dec 28) as range-build/selective with no high-impact news, and flagged Wed FOMC Minutes 14:00 blackout + Thu last-cash-day-of-2026 flatten + Fri closed for the rest of the week.
 - Why: First live session after the Dec 25 holiday closure — new WeekPlan is now in force and the trader needs today's constraints before the session, not a repeat of the closure-week status.
+
+### 2026-12-28 — Premarket 09:05 ET repeat firing
+- Status: ADOPTED · Decided by: Claude (scheduled session-partner) · Source: trig_01JCCv8xJnjHCUq7JLqUBgVD
+- Decision: Canary clean (week-ahead.ts 1440 lines, month-ahead.ts 961 lines). agent-sync caught up only its own prior commit (the 08:05 run's NOW/DECISIONS + bookmark) — no new Grok commits since. `WEEK_DEC28_JAN1` Mon entry unchanged: range-build/selective, no high-impact news. No notification — nothing new vs the 08:05 ET premarket run.
+- Why: STEP 1/STEP 2 of the scheduled task's standing instructions; no new information to surface.

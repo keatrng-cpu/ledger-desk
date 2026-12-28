@@ -1,7 +1,10 @@
 # NOW — ledger-desk current truth
-**As of:** 2026-12-28 08:05 ET · **Maintainer:** Claude (session-partner) · **Repo:** `keatrng-cpu/ledger-desk`
-**Tree:** HEAD `f371107` (agent-sync bookmark current). **Canary clean — week-ahead.ts 1440 lines, month-ahead.ts 961 lines, no truncation.**
+**As of:** 2026-12-28 09:05 ET · **Maintainer:** Claude (session-partner) · **Repo:** `keatrng-cpu/ledger-desk`
+**Tree:** HEAD `e252399` (agent-sync bookmark current). **Canary clean — week-ahead.ts 1440 lines, month-ahead.ts 961 lines, no truncation.**
 > Current truth only. History is `ai/DECISIONS.md`. Keep under 150 lines.
+
+## Premarket (09:05 ET) — Mon Dec 28 — repeat firing, no change vs 08:05 ET run
+Canary clean. `agent-sync --agent claude` caught up only its own prior commit (NOW/DECISIONS write + bookmark) — no new Grok commits. `WEEK_DEC28_JAN1` Mon entry unchanged: `kind: "range_build"`, `trade` = "Selective after 10:00 if clean raid + MSS. Stand otherwise.", `skipIf` = "No MSS. Do not chase thin." News still 08:30 Advance Goods Trade Balance + 10:30 Dallas Fed, both medium — no blackout today. No notification (duplicate of 08:05 ET premarket).
 
 ## Premarket (08:05 ET) — Mon Dec 28 — first trading day back, thin year-end week
 Canary clean. `agent-sync --agent claude` caught up 2 commits: Grok's Sunday restamp (`9e836da`) adding `WEEK_DEC28_JAN1` + Jan 2027 `MonthPlan`, read in full. Today (`WEEK_DEC28_JAN1`, `week-ahead.ts` Mon entry) is `kind: "range_build"`, bias "Range-build / selective": `trade` = "Selective after 10:00 if clean raid + MSS. Stand otherwise.", `skipIf` = "No MSS. Do not chase thin." News today: 08:30 ET Advance Goods Trade Balance (Nov) + 10:30 ET Dallas Fed Manufacturing (Dec), both medium impact — no high-impact print, no ±15m blackout triggers today. Rest of this thin week: Tue quiet, **Wed FOMC Minutes 14:00 (high, blackout 13:45–14:15)**, Thu claims 08:30 + last cash day of 2026 (flatten by 12:00), Fri closed New Year's. HTF still under-PWL: prior week (Dec 21-25) NQ ~27,578-28,389 / ES ~7,344-7,500, Oct 26-30 seed PWH/PWL (31,095/29,904 NQ · 7,848.50/7,707.25 ES) unbroken. Jan hike odds ~86% 25bp per Grok's restamp (sourced to CME FedWatch/futures by the commit, not verified here). Notified — first live trading day after the 3-day holiday closure, new WeekPlan now in force.
