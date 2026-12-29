@@ -2,17 +2,19 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `50d64b7`. Fetched origin. Local main matches origin.
+HEAD `457f4d2`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `e21da6f`. 1 commit(s) landed after it.
-Bookmark after this run: `claude` → `50d64b7`.
+Bookmark was `9ce05aa`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `457f4d2`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `457f4d2` | 2026-12-29T13:07 | NOW/DECISIONS: Dec 29 08:05 ET premarket run, canary clean, Tue quiet/selective, no high-impact news, notified | M ai/DECISIONS.md, M ai/NOW.md |
+| `9ce05aa` | 2026-12-28T15:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `50d64b7` | 2026-12-28T15:06 | NOW/DECISIONS: Dec 28 10:05 ET mid-session discipline run, canary clean, agent-sync no-op, restated A+-only/entry/scale rules, asked open-position question, notified | M ai/DECISIONS.md, M ai/NOW.md |
 | `e21da6f` | 2026-12-28T14:06 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `601356d` | 2026-12-28T14:06 | NOW/DECISIONS: Dec 28 09:05 ET premarket repeat firing, canary clean, no new info vs 08:05 run, no notification | M ai/DECISIONS.md, M ai/NOW.md |
@@ -26,8 +28,6 @@ Bookmark after this run: `claude` → `50d64b7`.
 | `8f138cb` | 2026-12-25T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `afff855` | 2026-12-25T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `3d2188a` | 2026-12-25T14:06 | NOW/DECISIONS: Dec 25 09:05 ET premarket repeat firing, canary clean, agent-sync caught up Grok's cosmetic Thu-close range restamp, confirmed holiday closure unchanged, no notification | M ai/DECISIONS.md, M ai/NOW.md |
-| `dd94e16` | 2026-12-25T13:14 | week-ahead: restamp Dec 21-25 range through Thu early close | M src/lib/trading/week-ahead.ts |
-| `b388cde` | 2026-12-25T13:06 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 
 ## New files in those commits
 
