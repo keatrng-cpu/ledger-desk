@@ -768,5 +768,12 @@
     "actual": "-0.6% m/m; +1.5% y/y",
     "vs": "exp -0.1% m/m (Econoday consensus) / prev 0.0% first-print, +0.1% rev (FHFA Sep)",
     "note": "FHFA House Price Index, October 2026, Dec 29 09:00 ET. Seasonally adjusted monthly index -0.6% (Sep revised up to +0.1% from 0.0%); +1.5% YoY. Below Econoday consensus -0.1% MoM (range -0.2% to +0.1%). Next HPI release Jan 26, 2027. Source: https://www.fhfa.gov/news/news-release/fhfa-house-price-index-down-0.6-percent-in-october-up-1.5-percent-from-last-year"
+  },
+  {
+    "date": "2026-12-30",
+    "name": "FOMC Minutes (Dec 8-9)",
+    "actual": "Almost all: further hikes likely appropriate",
+    "vs": "Dec +25bp unanimous 12-0 to 4.00-4.25%; Jan odds ~85%",
+    "note": "Fed official 14:00 ET. Almost all participants judged further increases would likely be appropriate under baseline. Couple saw merit in 50bp Dec. No date for next. Jan hike odds ~85% unchanged (CME FedWatch). No ISM/JOLTS/ADP/claims/NFP today. Chicago PMI 53.9 vs ~56.6 medium, not stamped."
   }
 ]

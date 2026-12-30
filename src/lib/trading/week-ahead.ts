@@ -1284,15 +1284,16 @@ export const WEEK_DEC28_JAN1: WeekPlan = {
     {
       date: "2026-12-30",
       weekday: "Wed",
-      dailyBias: "A+ into Minutes",
+      dailyBias: "A+ into Minutes / selective",
       kind: "a_plus_only",
       news: [
-        { timeEt: "14:00", name: "FOMC Minutes (Dec 8-9)", impact: "high", note: "Three weeks after +25bp unanimous" },
+        { timeEt: "14:00", name: "FOMC Minutes (Dec 8-9)", impact: "high", note: "Printed: almost all further hikes appropriate", actual: "Almost all: further hikes likely appropriate", vs: "Dec +25bp 12-0; Jan odds ~85% unchanged" },
       ],
-      likelyTape: "Minutes may reprice Jan path. Under-PWL. Flatten into year-end after.",
+      likelyTape: "Minutes hawkish (almost all more hikes) but Jan odds unchanged ~85%. Session NQ ~27.8k-28.2k under seed PWL 29,904. Under-PWL holds. Thin year-end.",
       trade: "A+ only on clean post-14:00 second impulse + MSS. Flatten by 15:00 unless BE.",
-      skipIf: "No MSS after minutes. Do not carry into Thu/Fri.",
-      pathNote: "Sunday under-PWL holds. Live CWH/CWL from bars. No multi-day.",
+      skipIf: "No MSS after minutes. Do not carry into Thu/Fri. No HTF trend.",
+      pathNote: "Sunday under-PWL holds. Live CWH/CWL from bars. No multi-day. Tape did not invalidate.",
+      printed: true,
     },
     {
       date: "2026-12-31",
