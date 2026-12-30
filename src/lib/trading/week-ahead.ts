@@ -1208,10 +1208,10 @@ export const WEEK_DEC28_JAN1: WeekPlan = {
   headline:
     "Thin year-end. FOMC Minutes Wed. Claims Thu. Closed Fri New Year's. No HTF.",
   htfBias:
-    "Prior week (Dec 21–25) NQ ~27,578–28,389 / ES ~7,344–7,500 after soft PCE +0.1% m/m / core +0.2%, GDP unrevised +4.3%, Durable -1.6%, claims 181k. Still well under Oct 26–30 seed PWL (NQ 29,904 / ES 7,707.25). Jan hike odds ~83-85% 25bp (updated Dec 29; previously ~86%, CME FedWatch / futures Dec 25-27). Soft prior prints do not invalidate under-PWL. Do not invent CWH/CWL.",
+    "Prior week (Dec 21–25) NQ ~27,578–28,389 / ES ~7,344–7,500 after soft PCE +0.1% m/m / core +0.2%, GDP unrevised +4.3%, Durable -1.6%, claims 181k. Still well under Oct 26–30 seed PWL (NQ 29,904 / ES 7,707.25). Jan hike odds ~86% 25bp (CME FedWatch / futures Dec 25-27). Soft prior prints do not invalidate under-PWL. Do not invent CWH/CWL.",
   po3: "Mon range-build on advance trade. Tue quiet. Wed Minutes manipulate. Thu claims distribute. Fri closed.",
   macro:
-    "Mon Advance Goods Trade Balance (Nov) 08:30 printed -162.7B + Dallas Fed Manufacturing 10:30 printed -1.9. Tue Case-Shiller / FHFA 09:00 (medium). Wed FOMC Minutes (Dec 8-9) 14:00. Thu Initial Jobless Claims 08:30. Fri New Year's Day closed. Jan hike odds ~83-85% 25bp (updated Dec 29; previously ~86%, CME FedWatch / futures Dec 25-27). Live CWH/CWL from bars. Prior-week range NQ ~27,578–28,389 / ES ~7,344–7,500 under seed PWL.",
+    "Mon Advance Goods Trade Balance (Nov) 08:30 + Dallas Fed Manufacturing 10:30. Tue Case-Shiller / FHFA 09:00 (medium). Wed FOMC Minutes (Dec 8-9) 14:00. Thu Initial Jobless Claims 08:30. Fri New Year's Day closed. Jan hike odds ~86% 25bp (CME FedWatch / futures Dec 25-27). Live CWH/CWL from bars. Prior-week range NQ ~27,578–28,389 / ES ~7,344–7,500 under seed PWL.",
   asymmetry:
     "A+ only into Minutes or clean post-claims. Flatten into year-end. No multi-day. blake_mech longs stay paper.",
   nq: {
@@ -1242,6 +1242,17 @@ export const WEEK_DEC28_JAN1: WeekPlan = {
     "Thin year-end. Closed Fri. No HTF from Globex.",
     "PATH floor 0.65. A+ only or stand.",
   ],
+  ops: [
+    "Mon/Tue stand unless clean raid + MSS. Thin is not a setup.",
+    "Wed flatten before 13:45; A+ only on clean post-14:00 second impulse + MSS.",
+    "Thu claims; selective post-claims if clean. Flatten by 12:00.",
+    "Fri closed. Flatten into year-end. No multi-day.",
+  ],
+  outcomes: [
+    { p: 45, name: "Two-way under PWL into Minutes", detail: "Thin year-end. Tape stays under seed PWL. Best PATH post-14:00 second impulse." },
+    { p: 35, name: "Hawkish Minutes reprice", detail: "Minutes reprice the Jan path. Draw lower. Stand unless A+." },
+    { p: 20, name: "Thin year-end squeeze", detail: "Raid then fade. No chase into closed Friday." },
+  ],
   days: [
     {
       date: "2026-12-28",
@@ -1249,8 +1260,8 @@ export const WEEK_DEC28_JAN1: WeekPlan = {
       dailyBias: "Range-build / selective",
       kind: "range_build",
       news: [
-        { timeEt: "08:30", name: "Advance Goods Trade Balance (Nov)", impact: "medium", note: "Early look. Printed -162.7B" },
-        { timeEt: "10:30", name: "Dallas Fed Manufacturing (Dec)", impact: "medium", note: "Regional. Printed -1.9" },
+        { timeEt: "08:30", name: "Advance Goods Trade Balance (Nov)", impact: "medium", note: "Early look" },
+        { timeEt: "10:30", name: "Dallas Fed Manufacturing (Dec)", impact: "medium", note: "Regional" },
       ],
       likelyTape: "Thin. Advance trade may set early range. Under-PWL selective.",
       trade: "Selective after 10:00 if clean raid + MSS. Stand otherwise.",

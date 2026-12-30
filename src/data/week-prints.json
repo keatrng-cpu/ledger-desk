@@ -744,15 +744,29 @@
   {
     "date": "2026-12-28",
     "name": "Advance Goods Trade Balance (Nov)",
-    "actual": "-162.7B",
-    "vs": "not recorded",
-    "note": "Value recovered from the commit message of 71a11dea (Dec 29). Not independently reverified."
+    "actual": "-$162.7B",
+    "vs": "exp -$150.0B (Econoday consensus) / prev -$149.5B first-print, -$149.7B rev (Census Oct)",
+    "note": "Census Bureau Advance Economic Indicators Report, November 2026, Dec 28 08:30 ET. Advance goods deficit widened $13.0B from revised Oct $149.7B. Goods exports $210.9B (-$6.6B); goods imports $373.6B (+$6.5B). Advance wholesale inventories +0.2%; advance retail inventories -0.1%. Wider than Econoday consensus -$150.0B (range -$159.6B to -$145.5B). Source: https://www.census.gov/econ/indicators/current/"
   },
   {
     "date": "2026-12-28",
     "name": "Dallas Fed Manufacturing (Dec)",
     "actual": "-1.9",
-    "vs": "not recorded",
-    "note": "Value recovered from the commit message of 71a11dea (Dec 29). Not independently reverified."
+    "vs": "exp +5.0 (investingLive) / prev 6.8 (Dallas Fed Nov)",
+    "note": "Dallas Fed Texas Manufacturing Outlook Survey, December 2026, Dec 28 10:30 ET. General business activity index fell to -1.9 from 6.8, first negative reading since April. Production index 20.2 (from 4.4); new orders 5.1 (from -1.0); employment 8.0 (from 11.6). Below +5.0 expected per investingLive. Source: https://www.dallasfed.org/research/surveys/tmos/2026/2612"
+  },
+  {
+    "date": "2026-12-29",
+    "name": "Case-Shiller Home Prices (Oct)",
+    "actual": "20-City +2.4% y/y; National +1.9% y/y",
+    "vs": "exp 20-City +2.4% y/y (Econoday consensus) / prev 20-City +2.6% y/y (Sep); National prev +2.1% y/y",
+    "note": "S&P Dow Jones Indices, S&P Cotality Case-Shiller Indices, October 2026, Dec 29 09:00 ET. 20-City Composite +2.4% YoY (from 2.6%); U.S. National NSA +1.9% YoY (from 2.1%); 10-City +3.4% YoY. National -0.4% MoM NSA, +0.1% MoM SA; 20-City +0.2% MoM SA. 20-City YoY in line with Econoday consensus 2.4%. Source: https://www.prnewswire.com/news-releases/sp-cotality-case-shiller-index-reports-annual-gain-in-october-2026-302976109.html"
+  },
+  {
+    "date": "2026-12-29",
+    "name": "FHFA House Price Index (Oct)",
+    "actual": "-0.6% m/m; +1.5% y/y",
+    "vs": "exp -0.1% m/m (Econoday consensus) / prev 0.0% first-print, +0.1% rev (FHFA Sep)",
+    "note": "FHFA House Price Index, October 2026, Dec 29 09:00 ET. Seasonally adjusted monthly index -0.6% (Sep revised up to +0.1% from 0.0%); +1.5% YoY. Below Econoday consensus -0.1% MoM (range -0.2% to +0.1%). Next HPI release Jan 26, 2027. Source: https://www.fhfa.gov/news/news-release/fhfa-house-price-index-down-0.6-percent-in-october-up-1.5-percent-from-last-year"
   }
 ]
