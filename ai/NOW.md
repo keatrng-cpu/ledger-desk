@@ -1,6 +1,6 @@
 # NOW — ledger-desk current truth
-**As of:** 2026-12-31 9:05 AM ET · **Maintainer:** Claude (session-partner), updated by Graph Keeper · **Repo:** `keatrng-cpu/ledger-desk`
-**Tree:** checked at `93e4139`. **Plan-file incident stays resolved.** `week-ahead.ts` (1,452 lines) and `month-ahead.ts` (961 lines) both well clear of the truncation threshold; last 8 commits show the Dec 30 FOMC Minutes actual restamp landed cleanly on top of the PR #109 recovery. No restore needed.
+**As of:** 2026-12-31 10:05 AM ET · **Maintainer:** Claude (session-partner), updated by Graph Keeper · **Repo:** `keatrng-cpu/ledger-desk`
+**Tree:** checked at `9ca7b3d`. **Plan-file incident stays resolved.** `week-ahead.ts` (1,452 lines) and `month-ahead.ts` (961 lines) both well clear of the truncation threshold; last 8 commits show the Dec 30 FOMC Minutes actual restamp landed cleanly on top of the PR #109 recovery. No restore needed. Mid-session (10:05 ET) canary re-check: still clean, no new Grok activity since the 09:05 ET bookmark.
 
 > Current truth only. History is `ai/DECISIONS.md`. Keep under 150 lines.
 
