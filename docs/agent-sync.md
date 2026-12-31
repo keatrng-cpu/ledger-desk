@@ -2,17 +2,18 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `9ca7b3d`. Fetched origin. Local main matches origin.
+HEAD `2b78384`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `47f556c`. 1 commit(s) landed after it.
-Bookmark after this run: `claude` → `9ca7b3d`.
+Bookmark was `9ca7b3d`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `2b78384`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `2b78384` | 2026-12-31T15:07 | NOW/DECISIONS: Dec 31 10:05 ET mid-session discipline run, canary clean | M ai/DECISIONS.md, M ai/NOW.md, M docs/agent-sync.json, M docs/agent-sync.md |
 | `9ca7b3d` | 2026-12-31T14:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `47f556c` | 2026-12-31T14:07 | NOW/DECISIONS: Dec 31 09:05 ET premarket run, canary clean | M ai/DECISIONS.md, M ai/NOW.md |
 | `93e4139` | 2026-12-30T21:51 | Restamp Dec 30: FOMC Minutes actual (almost all further hikes), under-PWL holds, Jan odds unchanged ~85% | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
@@ -27,7 +28,6 @@ Bookmark after this run: `claude` → `9ca7b3d`.
 | `eb04b9e` | 2026-12-30T07:59 | Restore week-ahead.ts + week-prints.json from 9e836da; add Dec 28 Advance Trade and Dallas Fed prints and Dec 29 Jan hike odds | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
 | `d7e6810` | 2026-12-30T13:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `bb0edff` | 2026-12-30T13:07 | NOW/DECISIONS: Dec 30 08:05 ET premarket run, canary STILL BROKEN (23h, into day 2), reported today's FOMC Minutes 14:00 plan from last-known-good + news-calendar cross-check, notified again | M ai/DECISIONS.md, M ai/NOW.md |
-| `3b87736` | 2026-12-29T15:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 
 ## New files in those commits
 
