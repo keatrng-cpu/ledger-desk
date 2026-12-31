@@ -1,15 +1,13 @@
 # NOW — ledger-desk current truth
-**As of:** 2026-12-30 1:35 PM CT · **Maintainer:** Claude (session-partner), updated by Graph Keeper · **Repo:** `keatrng-cpu/ledger-desk`
-**Tree:** checked at `6469c591`. **Plan-file incident resolved.** Both `src/lib/trading/week-ahead.ts` (1,451 lines) and `src/data/week-prints.json` (110 entries) are restored on `main`, and CI `check` passed on `6469c591`. Use the live plan files.
+**As of:** 2026-12-31 9:05 AM ET · **Maintainer:** Claude (session-partner), updated by Graph Keeper · **Repo:** `keatrng-cpu/ledger-desk`
+**Tree:** checked at `93e4139`. **Plan-file incident stays resolved.** `week-ahead.ts` (1,452 lines) and `month-ahead.ts` (961 lines) both well clear of the truncation threshold; last 8 commits show the Dec 30 FOMC Minutes actual restamp landed cleanly on top of the PR #109 recovery. No restore needed.
 
 > Current truth only. History is `ai/DECISIONS.md`. Keep under 150 lines.
 
-## Plan files — restored by PR #109
-PR [#109](https://github.com/keatrng-cpu/ledger-desk/pull/109) merged at 10:17 AM CT on Dec 30, restoring the files emptied by the Dec 29 restamps. It added the required `ops` and `outcomes` for `WEEK_DEC28_JAN1` and four sourced print rows for Dec 28 and Dec 29.
+## Today — Thu Dec 31, 2026 (last cash day of 2026)
+`WEEK_DEC28_JAN1` day entry: **Claims / stand (selective)**. Initial Jobless Claims 08:30 ET, impact **medium** (confirmed in `news-calendar.json` — only release today, not high-impact, so the ±15m hard blackout is not mandatory, but the desk's own ops note is stricter anyway). Trade: selective post-claims only if clean. **Flatten by 12:00 ET. No new entries after 11:00 ET.** Skip-if: any new risk after 12:00, or thin tape alone. Fri Jan 1 is a full holiday closure — nothing carries over.
 
-Do not rerun the previous recovery command (`git checkout 9e836da -- src/lib/trading/week-ahead.ts src/data/week-prints.json`). That commit predates the additions in PR #109, and restoring it now would remove them.
+Context from yesterday (Wed Dec 30): FOMC Minutes (Dec 8–9) printed hawkish ("almost all further hikes likely appropriate") but Jan 26–27 hike odds held ~85–86% unchanged. Tape stayed under the seed PWL (NQ 29,904 / ES 7,707.25) through the print — under-PWL bias holds into year-end.
 
-Open risk: direct API restamps can still overwrite these files, because `plan-file-guard.mjs` in CI detects a bad write only after it reaches `main`. Patch the existing plan files and run `node scripts/plan-file-guard.mjs --worktree` before pushing.
-
-## This week — Dec 28-Jan1 (`WEEK_DEC28_JAN1`, thin year-end, closed Fri), all times ET
-Mon range-build/selective (done). Tue quiet/selective (done, no high-impact). **Wed (today) FOMC Minutes 14:00 — no entry 13:45–14:15 and flatten before 13:45; A+ only on a clean post-14:00 second impulse + MSS; flatten by 15:00 unless BE; no carry into Thu/Fri** (confirmed in `news-calendar.json`: 2026-12-30 14:00 ET FOMC Minutes, high impact; no other high-impact print today). Thu Initial Jobless Claims 08:30, last cash day of 2026, flatten by 12:00, no new after 11:00. Fri New Year's Day fully closed. No multi-day holds this week per `asymmetry`. blake_mech longs stay paper per standing rule.
+## Open risk (standing)
+Direct API restamps can still overwrite `week-ahead.ts` / `week-prints.json`, because `plan-file-guard.mjs` in CI only catches a bad write after it reaches `main`. Patch the existing plan files and run `node scripts/plan-file-guard.mjs --worktree` before pushing.

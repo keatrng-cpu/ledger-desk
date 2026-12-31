@@ -1155,3 +1155,9 @@ Pushed a notification: canary still broken + proximity to Minutes.
 
 ## 2026-12-30 — Graph Keeper: record restoration of plan files
 Updated `ai/NOW.md` to record that PR #109 (merge `6469c591`) restored `src/lib/trading/week-ahead.ts` and `src/data/week-prints.json`, with CI passing. Removed the obsolete restore command because it would discard the additions from that PR, and added the existing 13:45–14:15 ET entry restriction and pre-13:45 flatten requirement from the live week plan. No trading data or rules changed.
+
+## 2026-12-31 — Premarket 09:05 ET run
+Canary clean: `week-ahead.ts` 1,452 lines, `month-ahead.ts` 961 lines, both well above the 200-line truncation floor. `git log -8` shows the Dec 30 FOMC Minutes actual restamp (`93e4139`) landed cleanly on top of the PR #109 recovery — no truncation, no restore needed. First clean canary after four prior firings reported the incident.
+Reported today (Thu Dec 31, last cash day of 2026) from the live `WEEK_DEC28_JAN1` day entry, cross-checked against `news-calendar.json` (one entry for today: Initial Jobless Claims 08:30 ET, impact medium — not high, so the ±15m hard blackout isn't mandatory, though the day's own ops note is stricter regardless): dailyBias "Claims / stand", trade = selective post-claims only if clean, flatten by 12:00 ET, no new entries after 11:00 ET, skipIf any new risk after 12:00 or thin tape alone. Noted Fri Jan 1 is a full holiday closure so nothing carries over, and that yesterday's hawkish Minutes left Jan hike odds (~85–86%) and the under-PWL bias unchanged.
+Restated CLAUDE.md session constraints: Judas 09:30–09:45 blocked until resolved (needs sub-15m tape), news blackout ±15m (high-impact only), one book/day never same bias, max 2/killzone, daily halt 2% / weekly 5%, A+-only after 10:00 ET unless already in a trade.
+No notification pushed — canary passed and nothing needs the trader's attention before the open.
