@@ -1301,12 +1301,13 @@ export const WEEK_DEC28_JAN1: WeekPlan = {
       dailyBias: "Claims / stand",
       kind: "selective",
       news: [
-        { timeEt: "08:30", name: "Initial Jobless Claims", impact: "medium", note: "Weekly" },
+        { timeEt: "08:30", name: "Initial Jobless Claims", impact: "medium", note: "Printed 188k", actual: "188k", vs: "exp ~185-188k / prev 182k rev" },
       ],
-      likelyTape: "Last cash day of 2026. Thin. Claims noise.",
+      likelyTape: "Claims 188k in-line to mild miss (exp ~185-188k, prev 182k rev). Session stayed well under seed PWL (NQ 29,904 / ES 7,707.25). Thin year-end. Under-PWL holds; no PWH/PWL take.",
       trade: "Selective post-claims if clean. Flatten by 12:00. No new after 11:00.",
       skipIf: "Any new risk after 12:00. Thin is not a setup.",
-      pathNote: "Year-end thin. Live CWH/CWL from bars. Flatten into closed Friday.",
+      pathNote: "Sunday under-PWL holds. Live CWH/CWL from bars. Claims mild; tape did not invalidate. Flatten into closed Friday.",
+      printed: true,
     },
     {
       date: "2027-01-01",
