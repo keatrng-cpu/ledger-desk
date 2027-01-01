@@ -1,6 +1,6 @@
 # NOW — ledger-desk current truth
-**As of:** 2027-01-01 09:05 AM ET · **Maintainer:** Claude (session-partner), updated by Graph Keeper · **Repo:** `keatrng-cpu/ledger-desk`
-**Tree:** checked at `37b61ab`. **Plan-file incident stays resolved.** `week-ahead.ts` (1,453 lines) and `month-ahead.ts` (961 lines) both well clear of the truncation threshold; last 8 commits show the Jan 1 08:05 ET holiday check-in landed cleanly on the Dec 31 claims-actual restamp chain. No restore needed. Canary re-check at 09:05 ET Jan 1: still clean.
+**As of:** 2027-01-01 10:05 AM ET · **Maintainer:** Claude (session-partner), updated by Graph Keeper · **Repo:** `keatrng-cpu/ledger-desk`
+**Tree:** checked at `2d9e949`. **Plan-file incident stays resolved.** `week-ahead.ts` (1,453 lines) and `month-ahead.ts` (961 lines) both well clear of the truncation threshold; last 8 commits show the Jan 1 09:05 ET holiday check-in landed cleanly on the 08:05 ET chain. No restore needed. Canary re-check at 10:05 ET Jan 1: still clean. `agent-sync` shows no new Grok commits since the last check.
 
 > Current truth only. History is `ai/DECISIONS.md`. Keep under 150 lines.
 
