@@ -2,17 +2,19 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `cd0a988`. Fetched origin. Local main matches origin.
+HEAD `fe6172d`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `a29a078`. 1 commit(s) landed after it.
-Bookmark after this run: `claude` → `cd0a988`.
+Bookmark was `cd0a988`. 2 commit(s) landed after it.
+Bookmark after this run: `claude` → `fe6172d`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `fe6172d` | 2027-01-01T14:06 | NOW/DECISIONS: Jan 1 09:05 ET holiday check-in (repeat), canary clean, no session | M ai/DECISIONS.md, M ai/NOW.md |
+| `37b61ab` | 2027-01-01T13:06 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `cd0a988` | 2027-01-01T13:06 | NOW/DECISIONS: Jan 1 08:05 ET holiday check-in, canary clean, no session | M ai/DECISIONS.md, M ai/NOW.md |
 | `a29a078` | 2026-12-31T21:51 | Restamp Dec 31 claims actual 188k; plan holds under-PWL | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
 | `8ca1b9c` | 2026-12-31T15:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
@@ -26,8 +28,6 @@ Bookmark after this run: `claude` → `cd0a988`.
 | `cdfef8c` | 2026-12-30T09:39 | Merge remote-tracking branch 'origin/main' into fix/plan-files-restore-1230 | — |
 | `7d6c609` | 2026-12-30T15:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `109f871` | 2026-12-30T15:07 | NOW/DECISIONS: Dec 30 10:05 ET mid-session run, canary STILL BROKEN (~26h unrestored, fifth straight firing, now ~4h from Minutes), gave A+-only-live/entry/scale discipline reminders, asked open-position question, notified again | M ai/DECISIONS.md, M ai/NOW.md |
-| `256b706` | 2026-12-30T14:08 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `dfe10e8` | 2026-12-30T14:07 | NOW/DECISIONS: Dec 30 09:05 ET premarket run, canary STILL BROKEN (25h, third firing, into Minutes day itself), reported today's FOMC Minutes 14:00 plan from last-known-good + news-calendar cross-check, notified again | M ai/DECISIONS.md, M ai/NOW.md |
 
 ## New files in those commits
 
