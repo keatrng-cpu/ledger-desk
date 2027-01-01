@@ -1,6 +1,6 @@
 # NOW — ledger-desk current truth
-**As of:** 2027-01-01 08:05 AM ET · **Maintainer:** Claude (session-partner), updated by Graph Keeper · **Repo:** `keatrng-cpu/ledger-desk`
-**Tree:** checked at `a29a078`. **Plan-file incident stays resolved.** `week-ahead.ts` (1,453 lines) and `month-ahead.ts` (961 lines) both well clear of the truncation threshold; last 8 commits show the Dec 31 claims-actual restamp (188k) landed cleanly on top of the Dec 30 FOMC restamp and PR #109 recovery. No restore needed. Canary re-check at 08:05 ET Jan 1: still clean.
+**As of:** 2027-01-01 09:05 AM ET · **Maintainer:** Claude (session-partner), updated by Graph Keeper · **Repo:** `keatrng-cpu/ledger-desk`
+**Tree:** checked at `37b61ab`. **Plan-file incident stays resolved.** `week-ahead.ts` (1,453 lines) and `month-ahead.ts` (961 lines) both well clear of the truncation threshold; last 8 commits show the Jan 1 08:05 ET holiday check-in landed cleanly on the Dec 31 claims-actual restamp chain. No restore needed. Canary re-check at 09:05 ET Jan 1: still clean.
 
 > Current truth only. History is `ai/DECISIONS.md`. Keep under 150 lines.
 
