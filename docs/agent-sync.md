@@ -2,17 +2,19 @@
 
 Grok and Claude share one `main`. Read this before editing. Regenerate it with `node scripts/agent-sync.mjs --agent grok` or `--agent claude`.
 
-HEAD `fe6172d`. Fetched origin. Local main matches origin.
+HEAD `1727819`. Fetched origin. Local main matches origin.
 
 ## Since claude last looked
 
-Bookmark was `cd0a988`. 2 commit(s) landed after it.
-Bookmark after this run: `claude` → `fe6172d`.
+Bookmark was `2d9e949`. 1 commit(s) landed after it.
+Bookmark after this run: `claude` → `1727819`.
 
 ## Last 15 commits
 
 | SHA | When (UTC) | What | Files |
 |---|---|---|---|
+| `1727819` | 2027-01-01T15:06 | NOW/DECISIONS: Jan 1 10:05 ET holiday check-in (third repeat), canary clean, no session | M ai/DECISIONS.md, M ai/NOW.md |
+| `2d9e949` | 2027-01-01T14:06 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `fe6172d` | 2027-01-01T14:06 | NOW/DECISIONS: Jan 1 09:05 ET holiday check-in (repeat), canary clean, no session | M ai/DECISIONS.md, M ai/NOW.md |
 | `37b61ab` | 2027-01-01T13:06 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
 | `cd0a988` | 2027-01-01T13:06 | NOW/DECISIONS: Jan 1 08:05 ET holiday check-in, canary clean, no session | M ai/DECISIONS.md, M ai/NOW.md |
@@ -26,8 +28,6 @@ Bookmark after this run: `claude` → `fe6172d`.
 | `6469c59` | 2026-12-30T10:17 | Merge pull request #109 from keatrng-cpu/fix/plan-files-restore-1230 | — |
 | `e7c5783` | 2026-12-30T09:53 | Restore week-ahead.ts + week-prints.json from 31785ad3; add ops/outcomes to WEEK_DEC28_JAN1; add verified Dec 28/29 prints | M src/data/week-prints.json, M src/lib/trading/week-ahead.ts |
 | `cdfef8c` | 2026-12-30T09:39 | Merge remote-tracking branch 'origin/main' into fix/plan-files-restore-1230 | — |
-| `7d6c609` | 2026-12-30T15:07 | agent-sync: bookmark claude post-push | M docs/agent-sync.json, M docs/agent-sync.md |
-| `109f871` | 2026-12-30T15:07 | NOW/DECISIONS: Dec 30 10:05 ET mid-session run, canary STILL BROKEN (~26h unrestored, fifth straight firing, now ~4h from Minutes), gave A+-only-live/entry/scale discipline reminders, asked open-position question, notified again | M ai/DECISIONS.md, M ai/NOW.md |
 
 ## New files in those commits
 
